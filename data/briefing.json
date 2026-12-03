@@ -1,82 +1,82 @@
 {
   "title": "Daily Intelligence Briefing",
-  "published_at": "2026-12-01T21:48:52.569043+00:00",
+  "published_at": "2026-12-03T02:54:55.143032+00:00",
   "timezone": "Asia/Kolkata",
   "sections": [
     {
       "category": "Finance & Global Economy",
       "stories": [
         {
-          "headline": "Vale Sets Sights on Joining Copper’s Exclusive Million-Ton Club",
-          "what_happened": "Vale SA is seeking to join an elite group of million-ton copper producers that includes BHP Group, Freeport-McMoRan Inc. and Chile’s Codelco.",
+          "headline": "India Share Sales Pick Up Despite RBI Rate Hike Fears",
+          "what_happened": "Share sales have totaled about $36 billion so far this year, but they’re still $9 billion short of the $45 billion peak in 2024.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-01/vale-sets-sights-on-joining-copper-s-exclusive-million-ton-club",
-          "source_published_at": "2026-12-01T21:30:19+00:00"
+          "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-03/india-share-sales-pick-up-despite-rbi-rate-hike-fears",
+          "source_published_at": "2026-12-03T02:38:00+00:00"
         },
         {
-          "headline": "Marvell Raises Revenue Outlook as AI Chip Stocks Extend Three-Day Rally | Closing Bell",
-          "what_happened": "Comprehensive cross-platform coverage of the U.S. market close on Bloomberg Television, Bloomberg Radio, and YouTube with Romaine Bostick, Carol Massar and Tim Stenovec. (Source: Bloomberg)",
+          "headline": "$60 Billion Money Manager Investcorp on Japan's Appeal",
+          "what_happened": "Mohammed Alardhi, executive chairman of Investcorp, one of the Middle East's biggest alternative asset managers with over $60 billion in assets under management, explains why Japan is attractive for investors. He spoke at Bloomberg Invest Tokyo 2026. (Source: Bloomberg)",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/videos/2026-12-01/marvell-raises-revenue-outlook-closing-bell-video",
-          "source_published_at": "2026-12-01T21:25:03+00:00"
+          "source_url": "https://www.bloomberg.com/news/videos/2026-12-03/-60-billion-money-manager-investcorp-on-japan-s-appeal-video",
+          "source_published_at": "2026-12-03T02:25:15+00:00"
         },
         {
-          "headline": "Zoltan Pozsar Says the AI Trade Is Getting Tapered",
-          "what_happened": "The industry is built on a pile of promises.",
+          "headline": "Hong Kong Asset Manager Sees Shift in Japan Investment",
+          "what_happened": "Speaking on the sidelines of the Bloomberg Invest Tokyo 2026 summit, Chen Ding, CEO of CSOP Asset Management, says Japan has moved from a tactical investment to a constructive market opportunity amid corporate governance reforms and the positioning of Japanese companies in AI-related trades. (Source: Bloomberg)",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-01/zoltan-pozsar-says-the-ai-trade-is-getting-tapered",
-          "source_published_at": "2026-12-01T21:22:20+00:00"
+          "source_url": "https://www.bloomberg.com/news/videos/2026-12-03/hong-kong-asset-manager-sees-shift-in-japan-investment-video",
+          "source_published_at": "2026-12-03T02:08:54+00:00"
         },
         {
-          "headline": "Chile Central Bank Chief Says She’ll Resign in February",
-          "what_happened": "Chile central bank chief Rosanna Costa submitted her resignation and will leave the post on February 3, the monetary authority said in a statement Tuesday.",
+          "headline": "Vietnam Trade Surplus Narrows as US Trade Talks Hang in Balance, Inflation Slows",
+          "what_happened": "Vietnam’s exports jumped the most in two decades and imports surged, underscoring the economy’s reliance on trade as it seeks to lock in a deal with the US and avert higher tariffs. Inflation slowed much more than expected.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-01/chile-central-bank-chief-says-she-ll-resign-in-february",
-          "source_published_at": "2026-12-01T21:10:35+00:00"
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/vietnam-trade-surplus-narrows-as-us-trade-talks-hang-in-balance-inflation-slows",
+          "source_published_at": "2026-12-03T02:08:32+00:00"
         },
         {
-          "headline": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-          "what_happened": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+          "headline": "Malaysian Students to Retake Major Exams Following Papers Leak",
+          "what_happened": "Malaysia’s national secondary-school exams, involving more than 400,000 students, will require retakes in papers across six subjects after a leak, according to local media.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Bloomberg Markets",
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/malaysian-students-to-retake-major-exams-following-papers-leak",
+          "source_published_at": "2026-12-03T02:00:33+00:00"
+        },
+        {
+          "headline": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+          "what_happened": "The Nvidia boss is set to be questioned again in a US Senate hearing on Thursday.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "BBC Business",
-          "source_url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-          "source_published_at": "2026-12-01T21:10:26+00:00"
+          "source_url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+          "source_published_at": "2026-12-03T01:39:46+00:00"
         },
         {
-          "headline": "NYC Approves Bonds to Raze and Rebuild Chelsea Public Housing",
-          "what_happened": "A New York City agency approved the first in a series of bond sales to rebuild an aging 2,000-unit public-housing complex in Manhattan’s Chelsea neighborhood.",
+          "headline": "Investors Must Diversify Beyond AI Trade, Says CIO of Investment Firm Nuveen",
+          "what_happened": "Saira Malik, chief investment officer of multitrillion-dollar money manager Nuveen, says diversification is now essential and expects market resilience to continue in 2027. She advises investors to remain selective within technology, focusing on companies that can ease AI-related bottlenecks. (Source: Bloomberg)",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-01/nyc-approves-bonds-to-raze-and-rebuild-chelsea-public-housing",
-          "source_published_at": "2026-12-01T20:09:57+00:00"
+          "source_url": "https://www.bloomberg.com/news/videos/2026-12-03/investors-must-diversify-beyond-ai-trade-nuveen-cio-video",
+          "source_published_at": "2026-12-03T01:37:59+00:00"
         },
         {
-          "headline": "CD&R’s Cornerstone Eyes Chapter 11 to Execute Restructuring Plan",
-          "what_happened": "Cornerstone Building Brands Inc. is weighing filing for bankruptcy as part of a deal with lenders that would slash the embattled company’s debt load and raise fresh cash, according to people with knowledge of the matter.",
+          "headline": "Big Take: The Future of Berkshire Hathaway and Buffett’s Billions",
+          "what_happened": "Legendary investor and CEO Warren Buffett has passed away at 96. He shaped generations of investors and left billions to charity — which his adult children will now need to disperse. Plus, what comes next for Berkshire Hathaway. (Source: Bloomberg)",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-01/cd-r-s-cornerstone-eyes-chapter-11-to-execute-restructuring-plan",
-          "source_published_at": "2026-12-01T20:07:04+00:00"
-        },
-        {
-          "headline": "South Africa Central Bank Moves to Unlock Billions for Short-Term Funding",
-          "what_happened": "South Africa’s central bank plans to speed up efforts to free up hundreds of billions of rand in assets, making it easier for financial institutions to borrow and lend in short-term funding markets.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-01/south-africa-central-bank-to-free-up-billions-to-boost-short-term-funding",
-          "source_published_at": "2026-12-01T20:02:27+00:00"
+          "source_url": "https://www.bloomberg.com/news/videos/2026-12-03/big-take-the-future-of-berkshire-hathaway-and-buffett-s-billions",
+          "source_published_at": "2026-12-03T01:19:18+00:00"
         }
       ]
     },
@@ -84,76 +84,76 @@
       "category": "Indian Share Market",
       "stories": [
         {
-          "headline": "Market Trading Guide: Castrol India, Signature Global among 4 stocks to buy for Wednesday",
-          "what_happened": "Indian markets begin December cautiously ahead of the RBI policy decision. Market experts recommend four stocks—Signature Global, Castrol India, GE Shipping and Piramal Pharma—citing improving technical indicators, bullish momentum and potential upside from current levels.",
+          "headline": "Warren Buffett: The investing genius who built a $1 trillion empire",
+          "what_happened": "Warren Buffett, a legendary investor and CEO of Berkshire Hathaway, has died at the age of 96. He led Berkshire Hathaway for over six decades, transforming it into a trillion-dollar conglomerate. Buffett was known for his disciplined investment strategies and commitment to philanthropy, particularly through the Giving Pledge. He recently stepped down from his role, becoming chairman emeritus while his son took over.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-castrol-india-signature-global-among-4-stocks-to-buy-for-wednesday/slideshow/136339075.cms",
-          "source_published_at": "2026-12-01T15:47:02+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/warren-buffett-legendary-investor-and-oracle-of-omaha-goes-quiet/articleshow/136397375.cms",
+          "source_published_at": "2026-12-03T02:12:37+00:00"
         },
         {
-          "headline": "Singapore Airlines to inject up to $936 million into Air India to maintain stake",
-          "what_happened": "Singapore Airlines has approved a significant capital injection into Air India to maintain its stake in the airline. This capital infusion aims to support Air India's efforts in raising up to 300 billion rupees in equity. The Indian carrier previously announced a record annual loss, prompting the need for fresh equity funding. Singapore Airlines will fund the investment through its internal resources, ensuring the strategic partnership continues.",
+          "headline": "Gold eases after rally as focus shifts to US payrolls report",
+          "what_happened": "Gold prices dropped 0.4% while investors are anticipating the upcoming US nonfarm payrolls report. The report is expected to influence the Federal Reserve's interest-rate decisions for the near future. Economists predict that the Fed may raise interest rates at its meeting next week. Market participants are assessing the impact of recent US employment data on monetary policy. Other precious metals like silver, platinum, and palladium also experienced slight declines recently.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/companies/singapore-airlines-to-inject-up-to-936-million-into-air-india-to-maintain-stake/articleshow/136337669.cms",
-          "source_published_at": "2026-12-01T15:08:51+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-eases-after-rally-as-focus-shifts-to-us-payrolls-report/articleshow/136397270.cms",
+          "source_published_at": "2026-12-03T02:01:00+00:00"
         },
         {
-          "headline": "S&P 500, Nasdaq rise as AI stocks extend rebound, kicking off December higher",
-          "what_happened": "In a surprising turn, US stocks showcased their resilience as AI stocks regained confidence following last month's major selloff. The Dow Jones, S&P 500, and Nasdaq Composite celebrated gains, marking a resurgence in investor enthusiasm. However, challenges including financing and regulatory worries persist for the AI sector as key meetings draw near. BlackRock's upgrade of U.S. equities to overweight indicates promising investment opportunities ahead.",
+          "headline": "Dollar climbs as traders bet on US growth, interest rate hikes",
+          "what_happened": "The US dollar has surged to a 21-month high, driven by inflation and strong economic growth expectations. Market forecasts suggest the Federal Reserve will implement three interest rate hikes by mid-next year. The dollar's strength has affected other currencies, particularly the euro and yen, which have faced significant pressure. The Australian and New Zealand dollars have shown minor resilience amid improving market conditions.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-500-nasdaq-open-higher-as-ai-stocks-continue-to-recover/articleshow/136336814.cms",
-          "source_published_at": "2026-12-01T15:07:29+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-climbs-as-traders-bet-on-us-growth-interest-rate-hikes/articleshow/136397240.cms",
+          "source_published_at": "2026-12-03T01:57:44+00:00"
         },
         {
-          "headline": "Sebi extends technology governance, cybersecurity framework to MII subsidiaries from April 2027",
-          "what_happened": "The Securities and Exchange Board of India has introduced new technology governance regulations for subsidiaries of market infrastructure institutions, effective April 1, 2027. This initiative is designed to improve technology risk management within the securities market framework. The established IT and Cybersecurity measures will now apply to these subsidiaries, ensuring thorough oversight. Certain exemptions may be available under specific conditions, while clearing corporations will continue under their existing regulatory frameworks.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-extends-technology-governance-cybersecurity-framework-to-mii-subsidiaries-from-april-2027/articleshow/136334523.cms",
-          "source_published_at": "2026-12-01T13:54:03+00:00"
-        },
-        {
-          "headline": "Nasdaq, S&P 500 hit two-week highs as AI stocks stabilise: Stock Market Highlights",
+          "headline": "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade higher",
           "what_happened": "Read the original report for details.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-meta-tesla-nvidia-anthropic-amazon-amd-broadcom-fed-rate-hike-treasury-yield-news-1-december-2026/liveblog/136333379.cms",
-          "source_published_at": "2026-12-01T13:21:22+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-jio-platforms-bse-share-price-03-december-2026/liveblog/136396931.cms",
+          "source_published_at": "2026-12-03T01:38:36+00:00"
         },
         {
-          "headline": "Transparent margin models crucial for market participants to plan liquidity: SEBI Chairman",
-          "what_happened": "Greater transparency and predictability of margin models help market participants plan their liquidity requirements better, said Securities and Exchange Board of India (SEBI) Chairman Tuhin Kanta Pandey on Tuesday.",
+          "headline": "Global Market Today: Asian stocks post modest gains, oil advances",
+          "what_happened": "The rotation out of tech shares left the Nasdaq 100 Index 0.6% lower on Wednesday, while the S&P 500 was little changed. Caution persisted in early Asian trading as US equity-index futures declined after Salesforce Inc. issued a weaker-than-expected revenue forecast, sending its shares down 11% in extended trading. Contracts for the Nasdaq 100 Index slid as much as 0.8%.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/transparent-margin-models-crucial-for-market-participants-to-plan-liquidity-sebi-chairman/articleshow/136333050.cms",
-          "source_published_at": "2026-12-01T13:19:12+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-post-modest-gains-oil-advances/articleshow/136396125.cms",
+          "source_published_at": "2026-12-03T00:51:35+00:00"
         },
         {
-          "headline": "Varun Beverages settles disclosure violation case with Sebi; pays Rs 22 lakh",
-          "what_happened": "Varun Beverages Ltd has successfully resolved its case with the Securities and Exchange Board of India regarding disclosure matters. The firm agreed to a settlement of Rs 21.94 lakh in light of allegations concerning delays in providing information about terminated Share Purchase Agreements and regulatory notices. The company sought closure without acknowledging any wrongdoing, leading to the formal conclusion of the adjudication process once payment was made.",
+          "headline": "Nvidia CEO Jensen Huang admits AI chip smuggling to China",
+          "what_happened": "Answering questions from legislators in Washington, the Nvidia co-founder said \"he had seen reports that chip smuggling had occurred, and that he did not deny it,\" according to a readout from the House Foreign Affairs Committee. \"He referred to chip smuggling as a 'complex problem,'\" the panel said, noting that he refused to answer whether he stood by previous remarks that chip diversion doesn't exist.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/varun-beverages-settles-disclosure-violation-case-with-sebi-pays-rs-22-lakh/articleshow/136332921.cms",
-          "source_published_at": "2026-12-01T13:17:06+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-ceo-jensen-huang-admits-ai-chip-smuggling-to-china/articleshow/136396219.cms",
+          "source_published_at": "2026-12-03T00:30:00+00:00"
         },
         {
-          "headline": "Foreign inflows to India stocks should stretch into 2027, BlackRock Investment Institute says",
-          "what_happened": "BlackRock Investment Institute expects the recent return of foreign investors to Indian equities to continue into 2027, as resilient growth in Asia's third-largest economy provides a diversification opportunity for global funds heavily exposed to the AI theme.",
+          "headline": "Why Warren Buffett largely stayed away from India's booming economy",
+          "what_happened": "Warren Buffet's relationship with India's economy was largely limited throughout his career to limited investments and one visit. He made a notable $300 million investment in Paytm, which eventually incurred losses for Berkshire Hathaway. Despite few direct engagements, his most significant connection was with Ajit Jain, who significantly contributed to Berkshire's profits. Buffet viewed India as a promising market but encountered obstacles like strict regulations and high valuations.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/foreign-inflows-to-india-stocks-should-stretch-into-2027-blackrock-investment-institute-says/articleshow/136332808.cms",
-          "source_published_at": "2026-12-01T13:14:07+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/india-legacy-one-visit-the-paytm-loss-and-ajit-jain/articleshow/136395704.cms",
+          "source_published_at": "2026-12-03T00:29:29+00:00"
+        },
+        {
+          "headline": "Vietnam EV maker reports over $1 bn Q3 loss despite rising sales",
+          "what_happened": "Nasdaq-listed Vietnamese electric vehicle maker VinFast lost more than $1 billion in the third quarter despite soaring sales, it said on Wednesday, following a prolonged trend. The figures come after VinFast reported net losses of more than $1 billion for each of the last three quarters.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Economic Times Markets",
+          "source_url": "https://economictimes.indiatimes.com/markets/us-stocks/news/vietnam-ev-maker-reports-over-1-bn-q3-loss-despite-rising-sales/articleshow/136382910.cms",
+          "source_published_at": "2026-12-02T16:08:00+00:00"
         }
       ]
     },
@@ -161,76 +161,76 @@
       "category": "Technology & AI",
       "stories": [
         {
-          "headline": "Bolt moves in as Bird pulls scooters from dozens of cities",
-          "what_happened": "Bolt, the Estonian transportation company, appears to be stepping in and taking over some of Bird's permits in several U.S. cities.",
+          "headline": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+          "what_happened": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise more questions about Nvidia's impact on US national security - including about Huang's relationship with a customer whose executive was reportedly […]",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "The Verge",
+          "source_url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+          "source_published_at": "2026-12-03T02:27:25+00:00"
+        },
+        {
+          "headline": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+          "what_happened": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+          "source_published_at": "2026-12-03T02:10:36+00:00"
+        },
+        {
+          "headline": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+          "what_happened": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/",
-          "source_published_at": "2026-12-01T21:34:28+00:00"
+          "source_url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+          "source_published_at": "2026-12-03T01:44:59+00:00"
         },
         {
-          "headline": "SpaceX is planning to launch $19 billion of chips into space every year",
-          "what_happened": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-          "source_published_at": "2026-12-01T21:31:12+00:00"
-        },
-        {
-          "headline": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-          "what_happened": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-          "source_published_at": "2026-12-01T21:21:29+00:00"
-        },
-        {
-          "headline": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
-          "what_happened": "Mistral Multimodal Embed, internally called Clipstral, is a new open embedding model from the French AI company that maps images, videos, and text into a shared vector space. The article Mistral releases its first open multimodal embedding model and it rivals systems six times its size appeared first on The Decoder .",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "The Decoder",
-          "source_url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
-          "source_published_at": "2026-12-01T21:12:55+00:00"
-        },
-        {
-          "headline": "Anthropic seemed poised to end privacy — then its research dropped",
-          "what_happened": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the […]",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "The Verge",
-          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-          "source_published_at": "2026-12-01T21:07:43+00:00"
-        },
-        {
-          "headline": "There’s a lot of open-source robotics data all of a sudden",
-          "what_happened": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-          "source_published_at": "2026-12-01T20:50:04+00:00"
-        },
-        {
-          "headline": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-          "what_happened": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally shift the perception of Google Search […]",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "The Verge",
-          "source_url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-          "source_published_at": "2026-12-01T20:45:10+00:00"
-        },
-        {
-          "headline": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
-          "what_happened": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
+          "headline": "New Human Rights Complaint Targets OpenAI’s Emissions",
+          "what_happened": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Wired AI",
-          "source_url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
-          "source_published_at": "2026-12-01T20:42:45+00:00"
+          "source_url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+          "source_published_at": "2026-12-03T00:00:00+00:00"
+        },
+        {
+          "headline": "GameStop is auctioning off the ‘Game Informer Vault’",
+          "what_happened": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the company says includes \"more than 14,000 cataloged items spanning generations of video games and gaming culture.\" The price of the auction on eBay, as […]",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "The Verge",
+          "source_url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
+          "source_published_at": "2026-12-02T23:27:44+00:00"
+        },
+        {
+          "headline": "The iPhone Duo might have more hinge issues",
+          "what_happened": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that affected users contact Apple for a replacement for their $1,999 and up foldable phone. But users have run into other potential problems with the […]",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "The Verge",
+          "source_url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
+          "source_published_at": "2026-12-02T23:04:30+00:00"
+        },
+        {
+          "headline": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
+          "what_happened": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to gain traction in the foldables market.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+          "source_published_at": "2026-12-02T22:44:41+00:00"
+        },
+        {
+          "headline": "Google Meet’s new ‘Capturing’ badge shows a call is being recorded",
+          "what_happened": "Google is adding a big new \"Capturing\" badge to Meet calls to indicate when features like recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge in the top-right corner of the […]",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "The Verge",
+          "source_url": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
+          "source_published_at": "2026-12-02T22:02:39+00:00"
         }
       ]
     },
@@ -238,76 +238,76 @@
       "category": "Healthcare",
       "stories": [
         {
-          "headline": "Early-onset blood cancer linked to living near hazardous waste sites",
-          "what_happened": "As rates of early-onset cancer continue to rise, researchers are examining what might increase younger adults' risk of cancer. A new study by researchers at the Columbia University Mailman School of Public Health and the Herbert Irving Comprehensive Cancer Center (HICCC) suggests that exposure to hazardous waste and contamination and proximity to major waste sites can increase young adults' risk of leukemia and lymphoma. The study is published in JNCI Cancer Spectrum.",
+          "headline": "FDA approves Rinvoq for nonsegmental vitiligo in adults and children aged 12+",
+          "what_happened": "The U.S. Food and Drug Administration has approved AbbVie's Rinvoq (upadacitinib; 15 mg once daily) for the treatment of adult and pediatric patients ages 12 years and older with nonsegmental vitiligo (NSV).",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-early-onset-blood-cancer-linked.html",
-          "source_published_at": "2026-12-01T21:40:04+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-fda-rinvoq-nonsegmental-vitiligo-adults.html",
+          "source_published_at": "2026-12-03T02:40:04+00:00"
         },
         {
-          "headline": "Expert panel calls for reevaluation of vitamin D guidelines, citing gaps in scientific evidence",
-          "what_happened": "Are current vitamin D recommendations keeping pace with the latest science? A newly published review from a panel of vitamin D experts argues that existing guidelines may underestimate the body's vitamin D needs and calls for a fundamental reevaluation of how vitamin D deficiency is assessed, treated and prevented.",
+          "headline": "Q&A: What can the new AI tool ERIS2 tell us about our disease risk?",
+          "what_happened": "A team at the University of Virginia has created a new tool that uses artificial intelligence to predict how genetic mutations affect protein stability, a key factor in many human diseases. Researchers hope it will lead to quicker development of new treatments for complex diseases, the core mission of UVA's new Paul and Diane Manning Institute of Biotechnology.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-expert-panel-reevaluation-vitamin-d.html",
-          "source_published_at": "2026-12-01T21:40:01+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-qa-ai-tool-eris2-disease.html",
+          "source_published_at": "2026-12-03T02:00:04+00:00"
         },
         {
-          "headline": "How a gut–brain circuit makes room for more sugar",
-          "what_happened": "The gut and the brain have a constant dialogue going on when we eat, with the gut reporting to the brain what nutrients have arrived and the brain adjusting how much more to eat accordingly. However, the neural mechanisms underlying this communication are poorly understood.",
+          "headline": "2021 to 2023 saw modest increase in hearing aid use in seniors",
+          "what_happened": "For community-dwelling adults aged 71 years or older with audiometrically measured hearing loss, the proportion using hearing aids increased moderately from 2021 to 2023, with a larger increase among those with moderate or greater hearing loss, according to a research letter published online in the Annals of Internal Medicine.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-gutbrain-circuit-room-sugar.html",
-          "source_published_at": "2026-12-01T21:20:04+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-modest-aid-seniors.html",
+          "source_published_at": "2026-12-03T01:00:01+00:00"
         },
         {
-          "headline": "How jigsaw puzzles can help you de-stress, focus and even socialize",
-          "what_happened": "When he was young, Nicholas Ebelhack would complete jigsaw puzzles on a card table in his bedroom before catching his school bus.",
+          "headline": "New studies find higher COVID hospitalization rates in pregnant women, lingering symptoms after childbirth",
+          "what_happened": "Pregnant women without a recent COVID-19 vaccination were about four times more likely than nonpregnant women to be hospitalized with the virus after the emergency phase of the pandemic ended, according to a new study published in Obstetrics & Gynecology.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-jigsaw-puzzles-de-stress-focus.html",
-          "source_published_at": "2026-12-01T21:20:01+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-higher-covid-hospitalization-pregnant-women.html",
+          "source_published_at": "2026-12-03T00:40:11+00:00"
         },
         {
-          "headline": "Loneliness among adolescents linked to school life",
-          "what_happened": "Belonging, schoolwork pressure and classmates' support are all associated with loneliness among adolescents, according to research in the Centre for Health Services Studies, which also showed that 15-year-olds, girls and young people from less affluent families report higher levels of loneliness than their peers do.",
+          "headline": "Revealing how a type of cancer drug can cause unstable chromosomes",
+          "what_happened": "PARP inhibitors are a type of drug used to treat people with inherited breast, ovarian and prostate cancer caused by mutations in the BRCA1 or BRCA2 genes. They can form an important part of a person's treatment plan.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-loneliness-adolescents-linked-school-life.html",
-          "source_published_at": "2026-12-01T21:00:03+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-revealing-cancer-drug-unstable-chromosomes.html",
+          "source_published_at": "2026-12-03T00:40:04+00:00"
         },
         {
-          "headline": "A metabolic switch turns up the volume on lung cell communication during infection",
-          "what_happened": "Our lungs use a range of different cells to fight infections. These cells interact and change their behavior when a source of infection arrives—most importantly, to strike a balance between inflammation that helps fight infection and excessive inflammation that can do damage.",
+          "headline": "Can Care Orchestration Do For Ambience Healthcare What Ambient Scribing Couldn’t?",
+          "what_happened": "In an in-depth interview, Nikhil Buduma, CEO of Ambience, explained why the company is different from its competitors and how its deep integration with Epic, along with AI heft will make it thrive in health systems. The post Can Care Orchestration Do For Ambience Healthcare What Ambient Scribing Couldn’t? appeared first on MedCity News .",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "MedCity News",
+          "source_url": "https://medcitynews.com/2026/12/can-care-orchestration-do-for-ambience-healthcare-what-ambient-scribing-couldnt/",
+          "source_published_at": "2026-12-03T00:31:05+00:00"
+        },
+        {
+          "headline": "A 15-minute blood draw or 12 hours in the ER? Measuring how long cancer care visits last with greater precision",
+          "what_happened": "For patients diagnosed with cancer, one of the many unknowns is the time commitment associated with the different aspects of their treatment—from undergoing tests to having consultations with doctors and receiving therapies.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-metabolic-volume-lung-cell-communication.html",
-          "source_published_at": "2026-12-01T21:00:01+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-minute-blood-hours-er-cancer.html",
+          "source_published_at": "2026-12-03T00:20:04+00:00"
         },
         {
-          "headline": "Labcorp inks deal to buy select assets of Mako Medical",
-          "what_happened": "The deal positions Labcorp to combine Mako’s laboratory services and customer relationships with its national scale.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "MedTech Dive",
-          "source_url": "https://www.medtechdive.com/news/labcorp-inks-deal-to-buy-select-assets-of-mako-medical/875947/",
-          "source_published_at": "2026-12-01T20:59:00+00:00"
-        },
-        {
-          "headline": "What's 'normal' anyway? How AI could make your blood tests more meaningful",
-          "what_happened": "Provide a blood sample at the doctor's office, and you'll soon be presented with a page of horizontal green lines representing \"normal\" results and small dots showing where you fall in that range—if at all.",
+          "headline": "Adversity in childhood and adulthood linked to women's reproductive problems",
+          "what_happened": "Physical neglect during childhood and physical violence and sexual abuse during adulthood are associated with several painful and debilitating reproductive disorders in women, according to new research published in Human Reproduction.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-ai-blood-meaningful.html",
-          "source_published_at": "2026-12-01T20:40:03+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-adversity-childhood-adulthood-linked-women.html",
+          "source_published_at": "2026-12-03T00:10:04+00:00"
         }
       ]
     },
@@ -315,76 +315,76 @@
       "category": "Crypto Watch",
       "stories": [
         {
-          "headline": "Amazon Unveils Ergo, a Massive Open AI Model for Agentic Coding",
-          "what_happened": "Amazon’s new frontier model targets software engineering and autonomous workflows, offering open weights and high-speed inference on AWS Trainium3.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Decrypt",
-          "source_url": "https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding",
-          "source_published_at": "2026-12-01T21:46:03+00:00"
-        },
-        {
-          "headline": "Nvidia’s Jensen Huang Tells Congress He Didn’t Believe Alice Huang Was a Chinese Spy",
-          "what_happened": "In his first congressional appearance since being ousted and reinstated, the Nvidia CEO testified under oath that he never knowingly gave Alice Huang sensitive information.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Decrypt",
-          "source_url": "https://decrypt.co/384379/nvidia-jensen-huang-congress-didnt-believe-alice-huang-was-chinese-spy",
-          "source_published_at": "2026-12-01T20:57:25+00:00"
-        },
-        {
-          "headline": "Binance Kept an Executive Who Moved Money Linked to Drug Traffickers for Over a Year: NYT",
-          "what_happened": "José David Roa Santana traded hundreds of thousands of dollars with users sending funds to Tren de Aragua, the New York Times reported, yet Binance kept him on for more than a year after U.S. authorities flagged his account.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Decrypt",
-          "source_url": "https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt",
-          "source_published_at": "2026-12-01T20:36:03+00:00"
-        },
-        {
-          "headline": "Senate panel advances Trump’s SEC nominees Johnson and Levine to full Senate vote",
-          "what_happened": "The Senate Banking Committee voted to send President Donald Trump's commissioner picks at the SEC to a full Senate vote.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "The Block",
-          "source_url": "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324",
-          "source_published_at": "2026-12-01T20:32:43+00:00"
-        },
-        {
-          "headline": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
-          "what_happened": "Two nominees who worked on US crypto legislation could restore bipartisan leadership at the CFTC, but the agency still faces regulatory and staffing challenges.",
+          "headline": "California becomes 14th state to sue Kalshi over sports contracts",
+          "what_happened": "California is seeking to block Kalshi’s sports contracts statewide, adding to at least 13 other states that have already brought civil cases against the company.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Cointelegraph",
-          "source_url": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source_published_at": "2026-12-01T20:23:20+00:00"
+          "source_url": "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_published_at": "2026-12-03T01:41:54+00:00"
         },
         {
-          "headline": "Anthropic Found a Way to Break Cryptography. Here’s Why Nobody’s Panicking",
-          "what_happened": "Anthropic's AI found a theoretical attack on post-quantum crypto. But experts aren't worried... for now at least.",
+          "headline": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
+          "what_happened": "Yuga Labs CEO Michael Figge said the attack has pushed the amount of ApeCoin in circulation past its permanent fixed supply.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Cointelegraph",
+          "source_url": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_published_at": "2026-12-02T23:19:29+00:00"
+        },
+        {
+          "headline": "OpenAI’s GPT-6.2 Astra Cracked the UK’s Toughest Hacking Test in Five Hours for $50",
+          "what_happened": "The UK government’s toughest simulated hacking challenge took five months to build. OpenAI’s latest model beat it in just over five hours.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Decrypt",
-          "source_url": "https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking",
-          "source_published_at": "2026-12-01T20:16:02+00:00"
+          "source_url": "https://decrypt.co/384448/openai-gpt-6-2-astra-cracked-uk-toughest-hacking-test",
+          "source_published_at": "2026-12-02T22:46:05+00:00"
         },
         {
-          "headline": "Coinbase, Bitget and more react to Anthropic’s quantum research, urge crypto industry to keep testing cryptographic defenses",
-          "what_happened": "Coinbase says Anthropic's lattice cryptography research tests NIST post-quantum assumptions but poses no practical threat to Bitcoin or Ethereum.",
+          "headline": "Here’s what happened in crypto today",
+          "what_happened": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Cointelegraph",
+          "source_url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_published_at": "2026-12-02T22:18:54+00:00"
+        },
+        {
+          "headline": "NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries",
+          "what_happened": "The U.S. intelligence agency is accelerating its push for quantum-resistant security after AI companies privately disclosed cryptographic discoveries, though officials say existing encryption faces no immediate, widespread threat from AI.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Decrypt",
+          "source_url": "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
+          "source_published_at": "2026-12-02T22:16:02+00:00"
+        },
+        {
+          "headline": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
+          "what_happened": "The digital asset manager expects Bitcoin whale buying to remain subdued until late 2027 and asset tokenization to keep expanding.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Cointelegraph",
+          "source_url": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_published_at": "2026-12-02T22:04:48+00:00"
+        },
+        {
+          "headline": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs",
+          "what_happened": "The NSA is calling for immediate security upgrades after AI companies made new discoveries that could put existing cryptographic systems at risk.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Cointelegraph",
+          "source_url": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_published_at": "2026-12-02T21:46:10+00:00"
+        },
+        {
+          "headline": "‘Our focus right now is with the regulators,’ Ripple’s Alderoty says as crypto recalibrates its Washington strategy",
+          "what_happened": "Ripple Chief Legal Officer Stuart Alderoty said he is not rushing in with an agenda post-Clarity Act post November midterm elections.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "The Block",
-          "source_url": "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317",
-          "source_published_at": "2026-12-01T19:38:00+00:00"
-        },
-        {
-          "headline": "Canada Detects Suspected AI-Powered Cyberattacks on Government Networks, Confirms Data Theft",
-          "what_happened": "Canadian authorities may temporarily shut down public services to patch security vulnerabilities as investigators assess the damage from suspected AI-assisted cyberattacks.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Decrypt",
-          "source_url": "https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks",
-          "source_published_at": "2026-12-01T19:36:03+00:00"
+          "source_url": "https://www.theblock.co/news/regulation/2026-12-02-our-focus-now-with-regulators-ripples-alderoty-says-crypto-recalibrates-washington-strategy-449554",
+          "source_published_at": "2026-12-02T21:42:20+00:00"
         }
       ],
       "watchlist": [
