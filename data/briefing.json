@@ -1,88 +1,142 @@
 {
   "title": "Daily Intelligence Briefing",
-  "published_at": "2026-12-05T12:27:06.486587+00:00",
+  "published_at": "2026-12-06T12:23:09.059832+00:00",
   "timezone": "Asia/Kolkata",
   "sections": [
     {
       "category": "Finance & Global Economy",
       "stories": [
         {
-          "headline": "Keeping the UK’s Lights On Is Getting Harder and Costlier",
-          "what_happened": "Late last month, after the UK’s power grid operator declared electricity supplies were secure for the winter, the country’s energy minister privately pressed for evidence.",
+          "headline": "Business secretary warns against laws to slow AI development",
+          "what_happened": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-05/keeping-the-uk-s-lights-on-is-getting-harder-and-costlier",
-          "source_published_at": "2026-12-05T10:59:54+00:00"
+          "source_name": "BBC Business",
+          "source_url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+          "source_published_at": "2026-12-06T11:56:35+00:00"
         },
         {
-          "headline": "Indian-Flagged Tanker Attacked Off UAE Port, Crew Safe",
-          "what_happened": "An Indian-flagged tanker carrying crude oil was targeted by an unidentified projectile near the United Arab Emirates’ Fujairah port, raising fresh concerns over the safety of commercial shipping in the region.",
+          "headline": "Two British men freed after 18 years in Dubai prison",
+          "what_happened": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe",
-          "source_published_at": "2026-12-05T10:35:45+00:00"
+          "source_name": "BBC Business",
+          "source_url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+          "source_published_at": "2026-12-06T11:04:08+00:00"
         },
         {
-          "headline": "Philippines Central Bank Says May Raise Benchmark Rate Further",
-          "what_happened": "Philippines Central Bank Governor Eli Remolona said monetary authorities may raise the key interest rate further during a meeting later this month, but the extent will depend on how they view recent data.",
+          "headline": "China Regulator Pushes Return of 19.6 Billion Yuan in Firm Funds",
+          "what_happened": "China’s securities regulator said it pushed major shareholders of 37 listed companies to return more than 19.6 billion yuan ($2.9 billion) in improperly used corporate funds this year, as authorities tightened oversight of corporate governance.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-05/philippines-central-bank-says-may-raise-benchmark-rate-further",
-          "source_published_at": "2026-12-05T09:45:02+00:00"
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/china-regulator-pushes-return-of-19-6-billion-yuan-in-firm-funds",
+          "source_published_at": "2026-12-06T10:47:17+00:00"
         },
         {
-          "headline": "Investors Ditched Bullish European Stocks Call and Got Burned",
-          "what_happened": "Coming into 2026, global money managers were primed for a big rally in European stocks. Then the Iran war hit, oil prices soared and, nearly overnight, sentiment soured. Fearful that the energy spike would throttle the continent’s already fragile economies, they yanked billions of dollars from the region’s funds and plowed much of the cash into the booming AI trade in the US.",
+          "headline": "UK Homebuilder Selloff Nets Short Sellers £192 Million in a Week",
+          "what_happened": "Short sellers profited from a rout in UK homebuilders last week, as a series of company warnings and mounting concerns over the housing market weighed on the sector.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned",
-          "source_published_at": "2026-12-05T09:00:00+00:00"
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/uk-homebuilder-selloff-nets-short-sellers-192-million-in-a-week",
+          "source_published_at": "2026-12-06T09:50:53+00:00"
         },
         {
-          "headline": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
-          "what_happened": "Saudi Arabia will cut all crude prices for buyers in its biggest market in Asia for a third straight month, as profit from making fuels slumps and the Persian Gulf’s biggest producers seek to retain market share by keeping their barrels competitive.",
+          "headline": "Australia House Auctions Struggle as Property Downturn Deepens",
+          "what_happened": "Australia’s housing market continued to struggle, with fewer than half of homes put up for auction finding buyers for a fourth straight week, underscoring the deepening property downturn.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027",
-          "source_published_at": "2026-12-05T08:22:43+00:00"
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/australia-house-auctions-struggle-as-property-downturn-deepens",
+          "source_published_at": "2026-12-06T05:07:05+00:00"
         },
         {
-          "headline": "Oil Firm With Indian Roots Is Quietly Building a Nigerian Empire",
-          "what_happened": "A Nigerian oil company, founded by two brothers once at the center of one of India’s biggest corporate scandals, is rapidly expanding its reach across Africa’s top crude producer.",
+          "headline": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+          "what_happened": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-05/oil-firm-with-indian-roots-is-quietly-building-a-nigerian-empire",
-          "source_published_at": "2026-12-05T06:00:00+00:00"
+          "source_name": "BBC Business",
+          "source_url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+          "source_published_at": "2026-12-06T01:04:36+00:00"
         },
         {
-          "headline": "Cash-Strapped SpiceJet to Suspend Flights for Six Days",
-          "what_happened": "SpiceJet Ltd. is suspending scheduled flights for six days starting Saturday as the cash-strapped Indian carrier seeks to stabilize its operations and shore up finances.",
+          "headline": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
+          "what_happened": "For decades, Asian investors seeking exposure to US stocks have had to work around Wall Street’s schedule, rely on alternative trading venues, or make proxy bets through related Asian shares. That’s changing as major US exchanges extend trading to nearly 24 hours a day.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-05/cash-strapped-spicejet-to-suspend-flights-for-six-days",
-          "source_published_at": "2026-12-05T05:05:02+00:00"
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
+          "source_published_at": "2026-12-06T01:00:00+00:00"
         },
         {
-          "headline": "BofA’s Kiremidjian Sees Miami Finance Growth Filling New Towers",
-          "what_happened": "Miami’s breakneck growth since the pandemic that’s attracted hedge funds, asset managers and other financial professionals is set to continue in the coming years, according to a top Bank of America executive.",
+          "headline": "Do you need a back-up bank account? Why millions of people already have one",
+          "what_happened": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-05/bofa-s-kiremidjian-sees-miami-finance-growth-filling-new-towers",
-          "source_published_at": "2026-12-05T03:15:20+00:00"
+          "source_name": "BBC Business",
+          "source_url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+          "source_published_at": "2026-12-06T00:57:49+00:00"
         }
       ]
     },
     {
       "category": "Indian Share Market",
       "stories": [
+        {
+          "headline": "Bharti Airtel, Eternal among 8 largecap stocks Axis Securities sees rising up to 23%",
+          "what_happened": "Axis Securities remains positive on Indian equities, citing improving earnings and renewed FII buying. The brokerage has identified eight largecap stocks, including Bharti Airtel, Bajaj Finance and Eternal, with potential upside of up to 23% over 12 months.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Economic Times Markets",
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/bharti-airtel-eternal-among-8-largecap-stocks-axis-securities-sees-rising-up-to-23/slideshow/136496576.cms",
+          "source_published_at": "2026-12-06T08:49:50+00:00"
+        },
+        {
+          "headline": "SpiceJet Q4 Results: Net loss widens to Rs 705 crore; fundraise to put airline on ‘stable footing’, says MD Ajay Singh",
+          "what_happened": "In the March quarter of FY26, SpiceJet faced a standalone net loss of Rs 705 crore, a stark rise from losses of Rs 269 crore last quarter and Rs 325 crore from the same period last year. The airline attributes this downturn to soaring aviation fuel prices and geopolitical unrest. To counteract these challenges, it plans to secure Rs 5,500 crore while halting all scheduled flights until December 10, 2026.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Economic Times Markets",
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-posts-rs-1843-crore-net-loss-in-fy26-revenue-falls-12-yoy/articleshow/136495774.cms",
+          "source_published_at": "2026-12-06T07:51:41+00:00"
+        },
+        {
+          "headline": "2026 in crypto: What changed, what held up, and the road ahead for India",
+          "what_happened": "India's crypto debate must move beyond taxation and risk management to focus on building domestic digital asset businesses. Clear regulations, rationalised taxes and supervised blockchain experiments could help Indian founders retain more ownership, revenue and intellectual property.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Economic Times Markets",
+          "source_url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/2026-in-crypto-what-changed-what-held-up-and-the-road-ahead-for-india/articleshow/136495657.cms",
+          "source_published_at": "2026-12-06T07:43:04+00:00"
+        },
+        {
+          "headline": "Bitcoin plunges below $42,000 for the first time in 3 years on AI-driven encryption fears",
+          "what_happened": "Bitcoin plunged below $42,000 amid a broader crypto selloff driven by concerns over AI and quantum computing threats to digital asset security. Weak risk appetite, heavy liquidations and declining ETF demand added to the pressure, while analysts warned of further uncertainty.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Economic Times Markets",
+          "source_url": "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-tumbles-below-42000-on-ai-driven-encryption-fears/articleshow/136493011.cms",
+          "source_published_at": "2026-12-06T04:40:14+00:00"
+        },
+        {
+          "headline": "Wall Street's 23-hour trading shift: Opportunity or a risky bet?",
+          "what_happened": "Read the original report for details.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Economic Times Markets",
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/wall-streets-23-hour-trading-shift-opportunity-or-a-risky-bet/videoshow/136483222.cms",
+          "source_published_at": "2026-12-06T04:30:00+00:00"
+        },
+        {
+          "headline": "Empower India among 4 penny stocks that crashed up to 71% in six months",
+          "what_happened": "Four penny stocks from the BSE Smallcap index have fallen between 23% and 71% over six months. The stocks meet specific market capitalisation, share price and trading volume criteria.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Economic Times Markets",
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/empower-india-among-4-penny-stocks-that-crashed-up-to-71-in-six-months/slideshow/136493244.cms",
+          "source_published_at": "2026-12-06T04:27:33+00:00"
+        },
         {
           "headline": "Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling & Unanswered Questions",
           "what_happened": "Read the original report for details.",
@@ -100,60 +154,6 @@
           "source_name": "Economic Times Markets",
           "source_url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-big-money-makers-these-11-sampp-500-stocks-deliver-up-to-759-returns-in-2026/slideshow/136476634.cms",
           "source_published_at": "2026-12-05T09:34:37+00:00"
-        },
-        {
-          "headline": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
-          "what_happened": "4 stocks from the BSE 500 index advanced in all five consecutive sessions from November 30 to December 4, delivering cumulative returns ranging from 3% to 8%.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/136474250.cms",
-          "source_published_at": "2026-12-05T07:34:33+00:00"
-        },
-        {
-          "headline": "Coal India and Infosys among 5 stocks with highest dividend yield. Check details",
-          "what_happened": "Are you searching for stocks with the highest dividend yield? Here are the top 5 stocks which have the highest dividend yield, as reported by ETWealth. (Data as of November 26, 2026)",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/coal-india-and-infosys-among-5-stocks-with-highest-dividend-yield-check-details/slideshow/136474106.cms",
-          "source_published_at": "2026-12-05T07:27:14+00:00"
-        },
-        {
-          "headline": "Weekly Winners! These 7 Nifty 500 stocks delivered double-digit returns of up to 24%",
-          "what_happened": "According to ACE Equities data, HEG Advanced Materials led the pack with a 23.62% surge, followed by International Gemological Institute and Cyient.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-7-nifty-500-stocks-delivered-double-digit-returns-of-up-to-24/slideshow/136472869.cms",
-          "source_published_at": "2026-12-05T06:07:39+00:00"
-        },
-        {
-          "headline": "Natural gas remains range-bound despite seasonal demand surge",
-          "what_happened": "At the same time, weather-driven demand fluctuations, geopolitical uncertainties affecting gas flows, and changing LNG trade dynamics have prevented a significant downside move. Market participants have closely monitored winter weather forecasts in North America, Europe, and Northeast Asia, since temperature deviations remain the most important catalyst for short-term price movements.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/commodities/news/natural-gas-remains-range-bound-despite-seasonal-demand-surge/articleshow/136472420.cms",
-          "source_published_at": "2026-12-05T06:02:27+00:00"
-        },
-        {
-          "headline": "LG Electronics, Dr Lal PathLabs among 7 mid and small cap stocks Axis Securities is bullish on, with up to 31% upside. Do you own any?",
-          "what_happened": "The brokerage favours a selective approach, with a preference for stocks offering strong earnings visibility. Here are the seven mid and small cap stocks Axis is bullish on.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/lg-electronics-dr-lal-pathlabs-among-7-mid-and-small-cap-stocks-axis-securities-is-bullish-on-with-up-to-31-upside-do-you-own-any/slideshow/136472185.cms",
-          "source_published_at": "2026-12-05T05:29:46+00:00"
-        },
-        {
-          "headline": "In the wreckage of crypto, a warning for Wall Street’s tech boom",
-          "what_happened": "Wall Street is currently experiencing a downturn in technology stocks as fresh concerns about artificial intelligence arise. Investors are cautious about the potential profitability of AI investments and the recent decline in cryptocurrency prices. Market analysts indicate that vulnerabilities in digital security systems are drawing attention and raising questions. Major tech companies are urged to enhance encryption systems due to advances in quantum computing.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/us-stocks/news/in-the-wreckage-of-crypto-a-warning-for-wall-streets-tech-boom/articleshow/136471398.cms",
-          "source_published_at": "2026-12-05T05:07:39+00:00"
         }
       ]
     },
@@ -161,76 +161,76 @@
       "category": "Technology & AI",
       "stories": [
         {
-          "headline": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
-          "what_happened": "Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question. OpenAI researchers Dan Roberts and Mark Chen immediately denied the claim. The unsubstantiated rumors alone could put further pressure on an already battered Bitcoin market and tech stocks. The article OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption appeared first on The Decoder .",
+          "headline": "Tidal Is Building a Safe Haven From AI Music Slop",
+          "what_happened": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Wired AI",
+          "source_url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+          "source_published_at": "2026-12-06T12:00:00+00:00"
+        },
+        {
+          "headline": "Pangram's own CEO says people trust the AI detector more than they should",
+          "what_happened": "Even Pangram CEO Max Spero says the detector isn't perfectly accurate. Its weakest spot is mixed human-AI writing, where it got the classification right only 65 percent of the time in the company's own tests. That's a problem, because mixed writing is likely how most people use AI. The article Pangram's own CEO says people trust the AI detector more than they should appeared first on The Decoder .",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "The Decoder",
-          "source_url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
-          "source_published_at": "2026-12-05T10:50:03+00:00"
+          "source_url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+          "source_published_at": "2026-12-06T11:44:43+00:00"
         },
         {
-          "headline": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
-          "what_happened": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $50. GPT-5.6 Sol failed every time. The article OpenAI's latest AI models can now break into a complex simulated network without any human help appeared first on The Decoder .",
+          "headline": "AI models may be building Plato's vision of one shared factual world",
+          "what_happened": "Stanford researchers transferred internal signals between 12 language models from eight families without retraining them. A simple mathematical transformation let one model use another's lookup keys and even regain access to facts it had stored. The findings support the hypothesis that all the models tested share a compact, universal space for knowledge. The article AI models may be building Plato's vision of one shared factual world appeared first on The Decoder .",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "The Decoder",
-          "source_url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
-          "source_published_at": "2026-12-05T10:29:04+00:00"
+          "source_url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+          "source_published_at": "2026-12-06T11:10:17+00:00"
         },
         {
-          "headline": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
-          "what_happened": "Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competitors. Committee chair Liam Byrne is requesting the report again on a confidential basis and sees the dispute as evidence that new AI safety laws are needed. The article Anthropic refuses to give the UK Parliament an unredacted METR safety report appeared first on The Decoder .",
+          "headline": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+          "what_happened": "An OpenAI AI model reportedly disproved the generalized Poincaré conjecture, another Millennium Prize Problem. One proof approach has already been verified in the formal language Lean. Anthropic researcher Levent Alpöge appears to have reached similar results. The article An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up appeared first on The Decoder .",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "The Decoder",
-          "source_url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
-          "source_published_at": "2026-12-05T10:12:38+00:00"
+          "source_url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+          "source_published_at": "2026-12-06T09:57:43+00:00"
         },
         {
-          "headline": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-          "what_happened": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+          "headline": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+          "what_happened": "Ai2 trained its DR Tulu 2 research agent in a search environment that cost $17.52 to build instead of paying for a commercial search API. With just 4 billion parameters, the agent beat larger open rivals on nine of 10 tests and finished just behind Qwen3.5-397B, a model 100 times its size. The article A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web appeared first on The Decoder .",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-          "source_published_at": "2026-12-05T01:29:08+00:00"
+          "source_name": "The Decoder",
+          "source_url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+          "source_published_at": "2026-12-06T09:47:05+00:00"
         },
         {
-          "headline": "OpenAI’s annualized revenue reportedly hovers at $50B",
-          "what_happened": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+          "headline": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+          "what_happened": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-          "source_published_at": "2026-12-05T00:14:47+00:00"
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+          "source_published_at": "2026-12-05T22:46:47+00:00"
         },
         {
-          "headline": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-          "what_happened": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to […]",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "The Verge",
-          "source_url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-          "source_published_at": "2026-12-04T23:32:35+00:00"
-        },
-        {
-          "headline": "TSMC breaks ground on fifth Arizona chipmaking plant",
-          "what_happened": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The […]",
+          "headline": "Yo, one of the most pointless apps ever, is back",
+          "what_happened": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features, but […]",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "The Verge",
-          "source_url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-          "source_published_at": "2026-12-04T22:57:28+00:00"
+          "source_url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+          "source_published_at": "2026-12-05T20:55:57+00:00"
         },
         {
-          "headline": "Drugs aren’t good for everyone",
-          "what_happened": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs. […]",
+          "headline": "Fortnite launches its ‘next era’ with a new way to play",
+          "what_happened": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match, there will be a […]",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "The Verge",
-          "source_url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
-          "source_published_at": "2026-12-04T22:57:14+00:00"
+          "source_url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+          "source_published_at": "2026-12-05T20:33:04+00:00"
         }
       ]
     },
@@ -238,76 +238,76 @@
       "category": "Healthcare",
       "stories": [
         {
-          "headline": "Flu is surging across the US, fueled by shopping and holiday gatherings",
-          "what_happened": "Flu season is intensifying, with more than half the states reporting high levels of viral activity.",
+          "headline": "FDA grants breakthrough device designation to technology that tests cancer drugs on a child's own cancer cells",
+          "what_happened": "Children with hard-to-treat cancers are a step closer to treatments chosen for their own tumors. The U.S. Food and Drug Administration (FDA) has granted breakthrough device designation to First Ascent Biomedical's xDRIVE system, which is based on functional precision medicine technology developed by scientists at Florida International University (FIU) and licensed to the company.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-flu-surging-fueled-holiday.html",
-          "source_published_at": "2026-12-05T10:30:57+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-fda-grants-breakthrough-device-technology.html",
+          "source_published_at": "2026-12-06T01:30:03+00:00"
         },
         {
-          "headline": "These 4 superbugs are urgent threats to public health: Q&A with infectious disease expert",
-          "what_happened": "A recent report from the Centers for Disease Control and Prevention (CDC) flagged four superbugs—in this case, three bacteria resistant to antibiotics and a fungus resistant to antifungal drugs—as urgent threats to public health. It's the first Antimicrobial Resistance Threats Report published since before the COVID-19 pandemic, and it states the pathogens cause 9.7 million infections and more than 50,000 deaths in the U.S. per year.",
+          "headline": "Starting HPV vaccination at age 9 could help more children complete cancer-preventing vaccine series",
+          "what_happened": "Recommending HPV vaccination at ages 9 to 10 instead of 11 to 12 could significantly improve earlier vaccine completion rates and, in turn, help prevent HPV-related cancers, according to new research from the University of Colorado Anschutz.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-superbugs-urgent-threats-health-qa.html",
-          "source_published_at": "2026-12-05T04:20:02+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-hpv-vaccination-age-children-cancer.html",
+          "source_published_at": "2026-12-05T22:00:04+00:00"
         },
         {
-          "headline": "New tools could improve breast cancer detection and help doctors tailor treatment",
-          "what_happened": "Breast cancer remains one of the most devastating diseases worldwide. Approximately 1 in 8 women will be diagnosed with breast cancer during her lifetime, and the disease claims hundreds of thousands of lives each year.",
+          "headline": "Exposure to fine particulate matter from wildfires may be associated with breast cancer risk",
+          "what_happened": "Long-term exposure to fine particulate matter (PM₂.₅) generated from wildfires may be associated with a higher risk of breast cancer, according to a new study by researchers at the National Institutes of Health (NIH). The findings add to the growing evidence that wildfire smoke, an increasingly widespread source of air pollution, may have important consequences for long-term health.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-tools-breast-cancer-doctors-tailor.html",
-          "source_published_at": "2026-12-05T03:20:04+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-exposure-fine-particulate-wildfires-breast.html",
+          "source_published_at": "2026-12-05T19:00:08+00:00"
         },
         {
-          "headline": "Lung cancer survival in NSW has nearly doubled in the last 25 years. Here's what's changed",
-          "what_happened": "Lung cancer has long been one of Australia's deadliest cancers. But a new study reveals that more people are living longer after diagnosis than ever before, thanks to advancements such as earlier detection and progress in tobacco control.",
+          "headline": "Tracking bodies in motion to treat lower limb injuries",
+          "what_happened": "A pregnant woman walks into a lab, ready to volunteer for a research study. But instead of a prenatal checkup or a blood draw, she's there to have her every move recorded by researchers at Penn Medicine's Human Motion Lab. The woman's job, for the next 45 minutes or so? To perform gentle exercises while wearable sensors and motion capture technologies collect previously unobtainable data on the underlying causes of pregnancy-related foot pain.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-lung-cancer-survival-nsw-years.html",
-          "source_published_at": "2026-12-05T02:40:01+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-tracking-bodies-motion-limb-injuries.html",
+          "source_published_at": "2026-12-05T19:00:06+00:00"
         },
         {
-          "headline": "Lifestyle-linked disease rates are dropping among First Nations people",
-          "what_happened": "The rate of disease burden attributable to risk factors among First Nations people fell by 12% between 2011 and 2022, after accounting for population growth and aging, according to new modeling from the Australian Institute of Health and Welfare (AIHW).",
+          "headline": "Lab model puts both steps of HIV 'shock and kill' approach to the test",
+          "what_happened": "Researchers at Liverpool School of Tropical Medicine (LSTM) exploring the \"shock and kill\" method have brought a cure for HIV one step closer. Recent rollbacks in international aid funding have resulted in lower- and middle-income countries experiencing disruptions to the supply chains of antiretroviral therapy (ART), a highly effective treatment for preventing the development of AIDS in people living with HIV.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-lifestyle-linked-disease-nations-people.html",
-          "source_published_at": "2026-12-05T02:20:01+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-lab-hiv-approach.html",
+          "source_published_at": "2026-12-05T17:00:01+00:00"
         },
         {
-          "headline": "Global temperatures have soared to a new—and worrisome—record",
-          "what_happened": "Global warming has entered alarming new territory, scientists say. Average global temperatures have stayed more than 2 degrees Celsius (3.6 degrees Fahrenheit) above preindustrial levels for 12 straight days, the first streak of its kind on record, The New York Times reports.",
+          "headline": "The genetics of pain: Large-scale study uncovers new links across the genome",
+          "what_happened": "People can experience pain of varying intensity in different parts of their bodies and for longer or shorter periods. In addition, distinct individuals may experience and tolerate pain differently.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-global-temperatures-soared-worrisome.html",
-          "source_published_at": "2026-12-05T01:20:03+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-genetics-pain-large-scale-uncovers.html",
+          "source_published_at": "2026-12-05T15:00:01+00:00"
         },
         {
-          "headline": "Study explores vision health trends in diabetes over two decades",
-          "what_happened": "From 1997 to 2006, there was a decline in the prevalence of vision difficulty among U.S. adults with diabetes, followed by a period of stability through 2024, according to a study published online in JAMA Ophthalmology.",
+          "headline": "Expanding access to opioid treatment associated with hundreds of saved lives",
+          "what_happened": "Medications such as buprenorphine and methadone are known to substantially reduce the risk of overdose for people with opioid use disorder, but many people who could benefit don't receive them. A new study published in the International Journal of Drug Policy offers a look at what can happen at the population level when barriers to these treatments are broadly addressed.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-explores-vision-health-trends-diabetes.html",
-          "source_published_at": "2026-12-05T00:40:02+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-access-opioid-treatment-hundreds.html",
+          "source_published_at": "2026-12-05T13:00:08+00:00"
         },
         {
-          "headline": "Conflicts accelerate the rise of multidrug-resistant pathogens",
-          "what_happened": "Conflicts increase both the emergence and spread of pathogens that are resistant to antibiotics. This is largely due to their negative impact on health care systems: large numbers of wounded patients, unnecessary antibiotic use, limited hygiene measures and disrupted water supplies in conflict zones.",
+          "headline": "Whole‑body MRI scans are all over social media. Tempted? Maybe read this first",
+          "what_happened": "What do Kim Kardashian, Chris Hemsworth and Gwyneth Paltrow have in common? All three celebrities have promoted whole-body MRIs to healthy people.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-conflicts-multidrug-resistant-pathogens.html",
-          "source_published_at": "2026-12-04T23:30:01+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-wholebody-mri-scans-social-media.html",
+          "source_published_at": "2026-12-05T13:00:04+00:00"
         }
       ]
     },
@@ -315,76 +315,76 @@
       "category": "Crypto Watch",
       "stories": [
         {
-          "headline": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
-          "what_happened": "The suspect and his co-conspirators allegedly stole crypto from more than 50 Coinbase customers by impersonating support staff, federal prosecutors said.",
+          "headline": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+          "what_happened": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Decrypt",
+          "source_url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+          "source_published_at": "2026-12-06T11:37:58+00:00"
+        },
+        {
+          "headline": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+          "what_happened": "Regulations went into effect last December to address concerns about children’s health.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Cointelegraph",
-          "source_url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source_published_at": "2026-12-05T10:23:00+00:00"
+          "source_url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_published_at": "2026-12-06T10:40:00+00:00"
         },
         {
-          "headline": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
-          "what_happened": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later.",
+          "headline": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+          "what_happened": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Cointelegraph",
-          "source_url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source_published_at": "2026-12-05T07:46:00+00:00"
+          "source_url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_published_at": "2026-12-06T07:40:00+00:00"
         },
         {
-          "headline": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
-          "what_happened": "In today's newsletter, Standard Chartered cuts bitcoin price targets through 2030; Metaplanet could sell bitcoin worth over $320 million; and more.",
+          "headline": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+          "what_happened": "The labs said the U.S. government's post-quantum standards aren't affected and the weaknesses pose no immediate threat to the public.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "The Block",
-          "source_url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
-          "source_published_at": "2026-12-05T04:31:00+00:00"
+          "source_url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+          "source_published_at": "2026-12-05T21:31:28+00:00"
         },
         {
-          "headline": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
-          "what_happened": "Trump Media sent $25 million to cover a Blockchain.com margin call on its bitcoin-backed loan, Reuters reported.",
+          "headline": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+          "what_happened": "Experts have attributed most of the transfers to a single early miner and not Bitcoin's mysterious creator Satoshi Nakamoto.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "The Block",
-          "source_url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
-          "source_published_at": "2026-12-05T01:48:30+00:00"
+          "source_url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+          "source_published_at": "2026-12-05T19:26:21+00:00"
         },
         {
-          "headline": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
-          "what_happened": "Twenty One has acquired 521.14 BTC across four purchases since mid-November.",
+          "headline": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+          "what_happened": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Decrypt",
+          "source_url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+          "source_published_at": "2026-12-05T17:01:02+00:00"
+        },
+        {
+          "headline": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+          "what_happened": "The Bank Policy Institute, a nonpartisan research firm that represents leading banks, opposed Payward's application in a June comment letter.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "The Block",
-          "source_url": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
-          "source_published_at": "2026-12-04T22:50:41+00:00"
+          "source_url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+          "source_published_at": "2026-12-05T16:46:36+00:00"
         },
         {
-          "headline": "Why Metaplanet might sell Bitcoin to buy back its stock",
-          "what_happened": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.",
+          "headline": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
+          "what_happened": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Cointelegraph",
-          "source_url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source_published_at": "2026-12-04T22:46:06+00:00"
-        },
-        {
-          "headline": "Here’s what happened in crypto today",
-          "what_happened": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Cointelegraph",
-          "source_url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source_published_at": "2026-12-04T22:28:34+00:00"
-        },
-        {
-          "headline": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
-          "what_happened": "Strategy shares (MSTR) closed at $64.40 on Friday, down nearly 20% this week, as bitcoin fell below $49,000.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "The Block",
-          "source_url": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
-          "source_published_at": "2026-12-04T22:13:31+00:00"
+          "source_name": "Decrypt",
+          "source_url": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+          "source_published_at": "2026-12-05T16:01:02+00:00"
         }
       ],
       "watchlist": [
