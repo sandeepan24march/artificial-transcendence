@@ -1,82 +1,82 @@
 {
   "title": "Daily Intelligence Briefing",
-  "published_at": "2026-12-08T14:46:44.927693+00:00",
+  "published_at": "2026-12-09T17:11:29.427503+00:00",
   "timezone": "Asia/Kolkata",
   "sections": [
     {
       "category": "Finance & Global Economy",
       "stories": [
         {
-          "headline": "Russia's Oil Exports Rebound With Pacific ESPO Flows Fully Restored",
-          "what_happened": "Winter storms abated, allowing full week of uninterrupted shipments from Kozmino",
+          "headline": "Apollo’s Rowan Sees the Collapse of a ‘Whole Wave’ of Insurers",
+          "what_happened": "Apollo Global Management Inc. Chief Executive Officer Marc Rowan anticipates that a “whole wave” of insurance companies will collapse in 2027 as regulatory scrutiny intensifies.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-08/russia-s-oil-exports-rebound-with-pacific-espo-flows-fully-restored",
-          "source_published_at": "2026-12-08T14:43:19+00:00"
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-09/apollo-s-rowan-sees-the-collapse-of-a-whole-wave-of-insurers",
+          "source_published_at": "2026-12-09T17:04:11+00:00"
         },
         {
-          "headline": "Oil prices rise as Hormuz shipping risk outweighs surplus concern - Reuters",
-          "what_happened": "Oil prices rise as Hormuz shipping risk outweighs surplus concern Reuters",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Reuters Business (Google News RSS)",
-          "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5",
-          "source_published_at": "2026-12-08T14:02:22+00:00"
-        },
-        {
-          "headline": "AI Boom to Fuel $1.9 Trillion in Debt Through 2029, KBRA Says",
-          "what_happened": "Global borrowing to fund the artificial intelligence boom is expected to total $1.9 trillion over the next three years, according to Kroll Bond Rating Agency.",
+          "headline": "Brookfield, Apollo Say Power Is Bottleneck Slowing AI Buildout",
+          "what_happened": "Electricity supply is the biggest constraint on the AI infrastructure boom, according to executives from Brookfield Asset Management and Apollo Global Management Inc.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-08/ai-boom-to-fuel-1-9-trillion-in-debt-through-2029-kbra-says",
-          "source_published_at": "2026-12-08T14:00:00+00:00"
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-09/brookfield-apollo-say-power-is-bottleneck-slowing-ai-buildout",
+          "source_published_at": "2026-12-09T16:58:16+00:00"
         },
         {
-          "headline": "Saudi Arabia to Resume Oil Loadings From Mediterranean in Days",
-          "what_happened": "Saudi Arabia is preparing to resume crude loadings from a key Mediterranean export terminal in the next few days, offering some relief to European refiners grappling with a string of supply disruptions.",
+          "headline": "Van Saun: Economy is on a Good Trajectory",
+          "what_happened": "Citizens Financial CEO Bruce Van Saun joined Bloomberg Open Interest to talk about why another Fed rate hike is unlikely to change the economy’s trajectory. He also explains how banks are accelerating cybersecurity investment as AI raises new risks, and how Citizens is building its private bank. (Source: Bloomberg)",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-08/saudi-arabia-to-resume-oil-loadings-from-mediterranean-in-days",
-          "source_published_at": "2026-12-08T13:59:07+00:00"
+          "source_url": "https://www.bloomberg.com/news/videos/2026-12-09/van-saun-economy-is-on-a-good-trajectory-video",
+          "source_published_at": "2026-12-09T16:48:25+00:00"
         },
         {
-          "headline": "Brazilian Assets Slump as Lula’s Fiscal Plan Disappoints",
-          "what_happened": "Brazilian assets slumped on Tuesday as a fiscal package unveiled by President Luiz Inácio Lula da Silva’s government was seen as insufficient to address the country’s mounting fiscal problems.",
+          "headline": "US Existing Home Sales Plunge to Second Lowest on Record",
+          "what_happened": "Sales of existing US homes plummeted to the second lowest on record and prices eased, a consequence of high mortgage rates and weak buyer demand. Contract closings fell 6.2% in November to an annualized rate of 3.49 million, according to data released Wednesday by the National Association of Realtors. That was the weakest reading since July 2010. Melody Wright, CEO at Huringa, discusses the US housing market's affordability problem. (Source: Bloomberg)",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-08/brazilian-assets-slump-as-lula-s-fiscal-plan-disappoints",
-          "source_published_at": "2026-12-08T13:57:30+00:00"
+          "source_url": "https://www.bloomberg.com/news/videos/2026-12-09/us-existing-home-sales-plunge-to-second-lowest-on-record-video",
+          "source_published_at": "2026-12-09T16:48:07+00:00"
         },
         {
-          "headline": "'Knock louder!' - Parcel delivery firms may face stricter rules",
-          "what_happened": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "BBC Business",
-          "source_url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
-          "source_published_at": "2026-12-08T13:37:16+00:00"
-        },
-        {
-          "headline": "Retail Traders Ditch ‘YOLO’ Mindset With Fastest Exit Since 2017",
-          "what_happened": "Retail traders, once the most reliable buyers of dips, are showing signs of waning confidence in the stock market’s ability to rebound.",
+          "headline": "Oil Tanker Shuttling Shifts Toward Oman as Fujairah Risks Mount",
+          "what_happened": "A growing number of oil tankers are carrying out vital ship-to-ship cargo transfers away from the United Arab Emirates port of Fujairah, a sign that recent attacks on vessels there may be pressuring a key workaround for getting Middle East supplies to the global market.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-08/retail-traders-ditch-yolo-mindset-with-fastest-exit-since-2017",
-          "source_published_at": "2026-12-08T13:29:18+00:00"
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-09/oil-tanker-shuttling-shifts-toward-oman-as-fujairah-risks-mount",
+          "source_published_at": "2026-12-09T16:43:14+00:00"
         },
         {
-          "headline": "Chevron CEO Says Oil Market ‘Remains Very Fragile’",
-          "what_happened": "Chevron CEO Mike Wirth says the oil industry is seeing “some relief” on diesel and gasoline. He sees the overall market as “more balanced than it was earlier in the year, but it remains very fragile,” due to ongoing attacks in the Middle East. He speaks on “Bloomberg Surveillance.” (Source: Bloomberg)",
+          "headline": "FOMC Dot Plot May Tip Balance for US Stocks",
+          "what_happened": "The Federal Reserve is expected to raise interest rates for the second time this year as pressure builds on the central bank to signal how high rates may need to go to tame persistent inflation. Julia Coronado, President and Founder at MacroPolicy Perspectives, and Molly Pieroni, Partner at Yacktman Asset Management, discuss the markets amid a recent drawdown and equity volatility as well as expectations for today's Fed decision. (Source: Bloomberg)",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/videos/2026-12-08/chevron-ceo-says-oil-market-remains-very-fragile-video",
-          "source_published_at": "2026-12-08T13:23:36+00:00"
+          "source_url": "https://www.bloomberg.com/news/videos/2026-12-09/fomc-dot-plot-may-tip-balance-for-us-stocks-video",
+          "source_published_at": "2026-12-09T16:41:52+00:00"
+        },
+        {
+          "headline": "Fed Dissent Risk More About January Than December: Berro",
+          "what_happened": "Kelsey Berro, fixed income portfolio manager at JPMorgan Asset Management, says the risk of dissent at the Fed hinges on whether policymakers signal another rate hike in January. She expects most officials to favor a 25-basis-point increase and a more gradual pace of tightening. Berro speaks on “Bloomberg Surveillance.” (Source: Bloomberg)",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Bloomberg Markets",
+          "source_url": "https://www.bloomberg.com/news/videos/2026-12-09/fed-dissent-risk-more-about-january-than-december-berro-video",
+          "source_published_at": "2026-12-09T16:29:17+00:00"
+        },
+        {
+          "headline": "Copper Could Rebound After AI Selloff: Gower",
+          "what_happened": "Amy Gower, lead metals and mining strategist at Morgan Stanley, says copper prices could rebound if AI sentiment stabilizes after a sharp unwind in investor positioning. She sees supportive supply-demand fundamentals but warns that US tariff uncertainty remains a key risk. Gower speaks on “Bloomberg Surveillance.” (Source: Bloomberg)",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Bloomberg Markets",
+          "source_url": "https://www.bloomberg.com/news/videos/2026-12-09/copper-could-rebound-after-ai-selloff-gower-video",
+          "source_published_at": "2026-12-09T16:28:10+00:00"
         }
       ]
     },
@@ -84,76 +84,76 @@
       "category": "Indian Share Market",
       "stories": [
         {
-          "headline": "Tesla-SpaceX mega-merger falls through after months of talks. What went wrong?",
-          "what_happened": "Tesla and SpaceX have abandoned merger talks after failing to agree on valuation and deal terms. The collapse raises questions about Tesla's standalone growth prospects and Musk's broader AI ambitions.",
+          "headline": "Market Trading Guide: Eternal, Aether Industries among 4 stocks to buy on Thursday for healthy returns",
+          "what_happened": "​Indian markets remained volatile ahead of the expected Fed rate hike, with domestic institutional buying cushioning foreign outflows. Technical analysts recommend four stocks for Thursday: Aether Industries, Raymond, Eternal and HCL Technologies, citing bullish breakouts and strengthening momentum.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/tesla-spacex-mega-merger-falls-through-after-months-of-talks-what-went-wrong/slideshow/136562390.cms",
-          "source_published_at": "2026-12-08T12:59:30+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-aether-among-4-stocks-to-buy-on-thursday-for-healthy-returns/slideshow/136598585.cms",
+          "source_published_at": "2026-12-09T15:40:09+00:00"
         },
         {
-          "headline": "Piccadily Agro Industries among 8 stocks that hit 52-week lows and fell up to 20% in a month",
-          "what_happened": "Eight BSE 1000 stocks, including AAVAS Financiers, Chambal Fertilisers and DB Corp, touched fresh 52-week lows on Tuesday as the Sensex plunged over 800 points from its intraday high, highlighting continued weakness across several market segments.",
+          "headline": "SAIF, Elevation cash out Rs 2,000 cr from Paytm in another round of stake trimming",
+          "what_happened": "In addition, Elevation Capital, through its arm Elevation Capital FII Holdings Ltd, sold a little over 8.01 lakh shares, representing a 0.12 per cent stake in the fintech company, as per the data.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/piccadily-agro-industries-among-8-stocks-that-hit-52-week-lows-and-fell-up-to-20-in-a-month/slideshow/136562157.cms",
-          "source_published_at": "2026-12-08T12:38:41+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/saif-elevation-cash-out-rs-2000-cr-from-paytm-in-another-round-of-stake-trimming/articleshow/136598153.cms",
+          "source_published_at": "2026-12-09T15:37:54+00:00"
         },
         {
-          "headline": "Fibe IPO: Chiratae Ventures, Piramal Finance among investors eyeing big returns",
-          "what_happened": "Fibe, formerly EarlySalary, will launch its Rs 1,418 crore IPO on December 10, offering investors an exit opportunity. Early backers, including Chiratae Ventures and Eight Roads, stand to earn returns of up to 10 times.",
+          "headline": "NSE Social Stock Exchange raises Rs 50 crore for 19 projects",
+          "what_happened": "The National Stock Exchange (NSE) has raised Rs 50 crore through its Social Stock Exchange (NSE-SSE) to support 19 projects, marking a milestone in fundraising for social impact initiatives.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/ipos/fpos/fibe-ipo-chiratae-ventures-piramal-finance-among-investors-eyeing-big-returns/slideshow/136561022.cms",
-          "source_published_at": "2026-12-08T12:14:10+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/nse-social-stock-exchange-raises-rs-50-crore-for-19-projects/articleshow/136598110.cms",
+          "source_published_at": "2026-12-09T15:35:09+00:00"
         },
         {
-          "headline": "GQG Partners likely offloads Adani Power shares worth $1.35 billion: Report",
-          "what_happened": "In a significant market maneuver, GQG Partners Inc. offloaded close to 694 million shares of Adani Power for $1.35 billion, triggering a 5.5% decline in the stock’s value. This decline follows a remarkable surge of over threefold since GQG's entry in August 2023. Notably, twelve analysts still advocate for purchasing the stock, envisioning a rebound boosted by the anticipated rise in electricity tariffs, which could enhance Adani Power's profitability.",
+          "headline": "Sebi extends deadline to Jun 2027 for merchant bankers to implement SBU framework",
+          "what_happened": "The extension follows representations from merchant bankers highlighting challenges in implementing the SBU-related guidelines.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-likely-offloads-adani-power-shares-worth-1-35-billion-report/articleshow/136557400.cms",
-          "source_published_at": "2026-12-08T10:46:35+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-extends-deadline-to-jun-2027-for-merchant-bankers-to-implement-sbu-framework/articleshow/136598063.cms",
+          "source_published_at": "2026-12-09T15:32:55+00:00"
         },
         {
-          "headline": "Fed set for another 25-bps rate hike? Inflation worries, Trump pressure and what lies ahead",
-          "what_happened": "US Fed is likely to hike interest rates by 25 basis points on Wednesday, taking its benchmark rate to around 4.1%.",
+          "headline": "NSE to introduce F&O contracts on seven individual securities from December 30",
+          "what_happened": "The National Stock Exchange (NSE) will introduce futures and options (F&O) contracts on seven individual securities from December 30, 2026, subject to fulfilment of eligibility criteria under the December 2026 Quarter Sigma computation cycle.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/fed-set-for-another-25-bps-rate-hike-inflation-worries-trump-pressure-and-what-lies-ahead/slideshow/136557894.cms",
-          "source_published_at": "2026-12-08T10:41:07+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/nse-to-introduce-fo-contracts-on-seven-individual-securities-from-december-30/articleshow/136598014.cms",
+          "source_published_at": "2026-12-09T15:31:44+00:00"
         },
         {
-          "headline": "Rupee closes at one-week high on foreign inflows, exporter hedging",
-          "what_happened": "The Indian rupee closed at its strongest level in a week, influenced by foreign buying of local stocks. Dollar sales from foreign banks increased, aiding the rupee alongside lower oil prices below $90 per barrel. Policymakers are considering tax incentives to attract foreign investors to corporate debt. Meanwhile, Asian currencies traded mixed as the dollar index rose, ahead of the Federal Reserve's anticipated policy decision.",
+          "headline": "Govt to sell SAIL stake worth up to $462 million via OFS: Report",
+          "what_happened": "The Indian government is planning to sell a stake worth up to 42.79 billion rupees ($462.44 million) in state-run Steel Authority of India, via an offer for sale, with the floor price set at 148 rupees per share, CNBC-TV18 reported on Wednesday.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-closes-at-one-week-high-on-foreign-inflows-exporter-hedging/articleshow/136557366.cms",
-          "source_published_at": "2026-12-08T10:39:46+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/govt-to-sell-sail-stake-worth-up-to-462-million-via-ofs-report/articleshow/136596980.cms",
+          "source_published_at": "2026-12-09T14:42:13+00:00"
         },
         {
-          "headline": "The Oracle of Omaha Lives On Through His Lessons: What Warren Buffett Taught Us About Investing",
-          "what_happened": "Warren Buffett, often referred to as the 'Oracle of Omaha,' left the world in December 2026, his legacy firmly etched in the realm of investing. Celebrated for his value investing philosophy, he advocated for a straightforward portfolio consisting of low-cost index funds and bonds. Buffett's teachings encourage investors to brace for market fluctuations while keeping financial commitments in focus, offering wisdom that remains crucial amid today's unpredictable economic landscape.",
+          "headline": "AllCargo Logistics among 5 stocks with high 12-month forward upside, data shows",
+          "what_happened": "Trendlyne data identifies five stocks with estimated 12-month upside potential ranging from 95% to 346%. Allcargo Logistics leads with 346% upside, followed by Sterlite Technologies, Zaggle Prepaid Ocean, Camlin Fine Sciences and PNC Infratech.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/bonds/the-oracle-of-omaha-lives-on-through-his-lessons-what-warren-buffett-taught-us-about-investing/articleshow/136553604.cms",
-          "source_published_at": "2026-12-08T08:46:26+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/allcargo-logistics-among-5-stocks-with-high-12-month-forward-upside-data-shows/slideshow/136595507.cms",
+          "source_published_at": "2026-12-09T13:42:53+00:00"
         },
         {
-          "headline": "Stocks to buy in 2027: Nomura bullish on these 10 sectors, lists top picks",
-          "what_happened": "Nomura expects the Nifty to reach 28,000 by the end of 2027, implying around 9% upside from current levels. The brokerage is bullish on 10 sectors, including banks, telecom, power, pharmaceuticals and IT services. Here is a look at its preferred sectors and top stock picks.",
+          "headline": "Deepinder Goyal, Radhakishan Damani among Hurun’s top 10 self-made entrepreneurs. Who else made it to the list?",
+          "what_happened": "Deepinder Goyal tops Hurun India's self-made 500 rankings for the second consecutive year. Lenskart, Groww, PhonePe, Laurus Labs and Meesho feature among the top 10, with Meesho recording the highest year-on-year market capitalisation growth.​",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-nomura-bullish-on-these-10-sectors-lists-top-picks/slideshow/136554362.cms",
-          "source_published_at": "2026-12-08T08:24:56+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/deepinder-goyal-radhakishan-damani-among-huruns-top-10-self-made-entrepreneurs-who-else-made-it-to-the-list/slideshow/136595070.cms",
+          "source_published_at": "2026-12-09T13:19:32+00:00"
         }
       ]
     },
@@ -161,76 +161,76 @@
       "category": "Technology & AI",
       "stories": [
         {
-          "headline": "Amazon’s testing delivery robots that will carry packages to your door",
-          "what_happened": "Amazon already uses drones to deliver packages to customers' yards, but the company is now field testing a four-legged robot that brings packages from a vehicle parked on the curb to a home's front steps. The robots are designed to work alongside Amazon delivery drivers with the goal of giving them more time to focus […]",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "The Verge",
-          "source_url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
-          "source_published_at": "2026-12-08T14:30:34+00:00"
-        },
-        {
-          "headline": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
-          "what_happened": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+          "headline": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+          "what_happened": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-          "source_published_at": "2026-12-08T14:00:00+00:00"
+          "source_url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+          "source_published_at": "2026-12-09T17:00:00+00:00"
         },
         {
-          "headline": "Roblox’s AI game-making tool is rolling out in the US",
-          "what_happened": "Roblox's Build feature, which lets users create games on their mobile phones with AI prompts, is rolling out in the US starting today. Players age 9 or older who have had their age verified will be eligible to use the tool, according to spokesperson Sophie Jennings. Roblox announced Build earlier this year, initially making it […]",
+          "headline": "The 6G hype cycle has just begun",
+          "what_happened": "The Federal Communications Commission and all the major cellular carriers have started to drum up support for the next big upgrade to our airwaves: 6G. On Wednesday, FCC Commissioner Olivia Trusty announced a new \"6G Now Innovation Series\" that invites wireless carriers, satellite operators, chipmakers, universities, and researchers to share their input on 6G throughout […]",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "The Verge",
-          "source_url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
-          "source_published_at": "2026-12-08T14:00:00+00:00"
+          "source_url": "https://www.theverge.com/tech/1052944/fcc-6g-now-hype-cycle",
+          "source_published_at": "2026-12-09T16:59:24+00:00"
         },
         {
-          "headline": "Life360’s new Apple Watch app tracks kids who don’t have a smartphone",
-          "what_happened": "Life360 is launching an Apple Watch app in the US, allowing parents to track their kids if they don't have a smartphone. With the new app, users can view the location of the Apple Watch on the Life360 Map, in addition to the other people or pets in their Circle. The new app works on […]",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "The Verge",
-          "source_url": "https://www.theverge.com/tech/1051859/life360-apple-watch-app-launch",
-          "source_published_at": "2026-12-08T14:00:00+00:00"
-        },
-        {
-          "headline": "The Verge’s 2026 in review",
-          "what_happened": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM […]",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "The Verge AI",
-          "source_url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
-          "source_published_at": "2026-12-08T13:35:49+00:00"
-        },
-        {
-          "headline": "Anthropic tells companies to check whether simple code will do before building an AI agent",
-          "what_happened": "Anthropic has published a practical guide to taking AI agents into production, based on its work with customers. Building a prototype takes a few days, but most of the effort goes into system access, security reviews, and approvals. The company recommends a five-phase process and says teams should first check whether simple code can do the job. The article Anthropic tells companies to check whether simple code will do before building an AI agent appeared first on The Decoder .",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "The Decoder",
-          "source_url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
-          "source_published_at": "2026-12-08T13:11:17+00:00"
-        },
-        {
-          "headline": "The Commodore Callback is the coolest and most functional flip phone",
-          "what_happened": "Under new ownership, Commodore is back to tackle the burden of constant connection with the Commodore Callback 8020 flip phone.",
+          "headline": "Karta raises $50M Series B to help rich foreigners use American credit cards",
+          "what_happened": "The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime and VanEck.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/12/08/the-commodore-callback-is-the-coolest-and-most-functional-flip-phone/",
-          "source_published_at": "2026-12-08T13:00:00+00:00"
+          "source_url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+          "source_published_at": "2026-12-09T16:44:28+00:00"
         },
         {
-          "headline": "The year the techlash came to city council",
-          "what_happened": "In town meetings across the country this year, citizens got angry - and creative. In Huntington, West Virginia, residents appeared to make enough of a ruckus in an overflow room that it shook the livestream camera. In San Diego, Darth Vader showed up to mock support for Flock surveillance cameras. At a fiscal court meeting […]",
+          "headline": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
+          "what_happened": "Astrocade, a Sequoia-backed startup that lets anyone make a video game by typing a description, says it has tripled to 15 million monthly users and quietly raised another $60 million, but it still has to prove that games made in minutes can keep people playing as Roblox and Google move in on the same idea.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+          "source_published_at": "2026-12-09T16:33:45+00:00"
+        },
+        {
+          "headline": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+          "what_happened": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+          "source_published_at": "2026-12-09T16:30:00+00:00"
+        },
+        {
+          "headline": "The Verge’s guide to the best gifts under $100",
+          "what_happened": "Even in an era of inflation like the one we're living through now, $100 can still buy a lot… if you know where to look. In fact, it's enough to get something useful and well-made, but not so pricey that it's likely to leave you with lingering guilt or lead to insurmountable debt. As reviewers, […]",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "The Verge",
-          "source_url": "https://www.theverge.com/policy/1051418/techlash-2026-data-centers-flock-city-council",
-          "source_published_at": "2026-12-08T13:00:00+00:00"
+          "source_url": "https://www.theverge.com/gadgets/1028004/best-gifts-under-100-2026",
+          "source_published_at": "2026-12-09T16:00:34+00:00"
+        },
+        {
+          "headline": "Microsoft is on a mission to improve PC gaming with Windows",
+          "what_happened": "2026 hasn't quite been the year of the Linux desktop, but it's certainly been one where the frustrations of PC gamers have boiled over enough for people to consider alternatives. Microsoft responded to those frustrations with a promise to fix Windows earlier this year, and it has been gradually improving various parts of the OS […]",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "The Verge",
+          "source_url": "https://www.theverge.com/tech/1052717/microsoft-windows-pc-gaming-improvements-2027",
+          "source_published_at": "2026-12-09T16:00:00+00:00"
+        },
+        {
+          "headline": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+          "what_happened": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+          "source_published_at": "2026-12-09T15:25:26+00:00"
         }
       ]
     },
@@ -238,76 +238,76 @@
       "category": "Healthcare",
       "stories": [
         {
-          "headline": "STAT+: Cytokinetics expands reach of heart drug with international marketing pact",
-          "what_happened": "Cytokinetics announced a new partnership with Medison aimed at expanding sales of its heart drug Myqorzo beyond the U.S., Europe, China, and Japan.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "STAT News",
-          "source_url": "https://www.statnews.com/2026/12/08/biotech-news-cytokinetics-expands-reach-of-heart-drug/?utm_campaign=rss",
-          "source_published_at": "2026-12-08T14:42:15+00:00"
-        },
-        {
-          "headline": "STAT+: Pharmalittle: We’re reading about U.S. biotech restrictions in China, a Lilly obesity pill, and more",
-          "what_happened": "Eli Lilly is advancing a monthly weight loss drug into pivotal studies as it focuses on developing obesity treatments with longer-lasting effects",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "STAT News",
-          "source_url": "https://www.statnews.com/pharmalot/2026/12/08/us-china-biotech-restrictions-lilly-obesity-pill/?utm_campaign=rss",
-          "source_published_at": "2026-12-08T14:41:06+00:00"
-        },
-        {
-          "headline": "Adults with long COVID have $1,800 in added health care costs over 4 years, new data suggest",
-          "what_happened": "Adults who developed long COVID had an estimated $1,805 more in health care costs over nearly four years than adults who didn't develop the condition, according to a study published in JAMA Network Open. The cost difference was largest in the first year after infection and decreased over time.",
+          "headline": "New antiviral drug targets most common coronavirus variants affecting humans and animals",
+          "what_happened": "University of Alberta researchers have developed an antiviral compound that targets 19 of the most common coronaviruses that affect humans, cats, horses and other animals. In their recent paper in the Journal of Medicinal Chemistry, the team shows that the new drug prevents serious illness and death in mice infected with a lethal SARS-CoV-2 virus. They also assess the effectiveness of Paxlovid, a combination of two medications (nirmatrelvir and ritonavir) that is widely used in Canada against COVID-19.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-adults-covid-added-health-years.html",
-          "source_published_at": "2026-12-08T14:40:01+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-antiviral-drug-common-coronavirus-variants.html",
+          "source_published_at": "2026-12-09T17:10:01+00:00"
         },
         {
-          "headline": "STAT+: Anthropic, Google, Microsoft, and OpenAI to fund behavioral science research",
-          "what_happened": "In this edition of STAT's Health Tech: How Hawai’i becoming a hotspot for telehealth, big AI labs funding behavioral science research, and more.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "STAT News",
-          "source_url": "https://www.statnews.com/2026/12/08/ai-labs-fund-chatbot-behavioral-science-research-health-tech/?utm_campaign=rss",
-          "source_published_at": "2026-12-08T14:39:00+00:00"
-        },
-        {
-          "headline": "Study shows one in five children catch norovirus each year",
-          "what_happened": "The first norovirus variant a child picks up shapes their antibody response for years to come, according to a new study led by the London School of Hygiene & Tropical Medicine (LSHTM), along with researchers from the University of Surrey. The researchers found that about 200 in every 1,000 children in England are infected with norovirus each year, many of them without ever falling ill.",
+          "headline": "Genetic scores could help identify breast cancer survivors at higher risk of developing a second tumor",
+          "what_happened": "In 2024 alone, an estimated 2.4 million women worldwide were diagnosed with breast cancer, and 694,000 died of the disease. About 10% of breast cancers are linked to inheriting damaged genes. These cases include those linked to mutations in breast cancer (BRCA) genes such as BRCA1 or BRCA2. Detecting cancer early and understanding a person's genetic predisposition can make a significant difference to treatment.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-children-norovirus-year.html",
-          "source_published_at": "2026-12-08T14:20:10+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-genetic-scores-breast-cancer-survivors.html",
+          "source_published_at": "2026-12-09T17:00:08+00:00"
         },
         {
-          "headline": "Recognize when winter depression disrupts daily life and when to seek help",
-          "what_happened": "For all its wonderful celebrations, wintertime can be a real adjustment for many of us. There are, of course, the practical changes in our routines that go with the shorter days and grayer weather—spending more time inside, checking and rechecking the weather app before heading off to work or school drop-off. But beyond those, the shift in seasons can also have an important impact on our mood and how we feel. And for some, that can lead to a condition called seasonal affective disorder, or SAD.",
+          "headline": "Low-FODMAP diet could ease athletes' gut problems, study finds",
+          "what_happened": "Endurance athletes who struggle with stomach and bowel issues may benefit from temporarily cutting back on certain foods before training sessions or races, according to a University of the Sunshine Coast study.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-winter-depression-disrupts-daily-life.html",
-          "source_published_at": "2026-12-08T14:00:08+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-fodmap-diet-ease-athletes-gut.html",
+          "source_published_at": "2026-12-09T17:00:04+00:00"
         },
         {
-          "headline": "Weight loss and related health benefits can last a decade after bariatric surgery",
-          "what_happened": "The extra weight on a person with obesity increases the burden of several comorbidities, including heart disease, type 2 diabetes, high blood pressure and even certain types of cancer. Diet and exercise are often the first line of defense against obesity, but for many people struggling with the condition, these measures alone may not deliver the desired results. In such cases, bariatric surgery can offer relief.",
+          "headline": "Psychedelic fires up brain mitochondria in mice",
+          "what_happened": "Studies of psychedelics, such as psilocybin, suggest that the drugs may have the potential to help people with depression and other mood disorders by activating brain receptors and altering neural circuitry. Now, new research at Columbia University and McGill University suggests that energy may also be fundamental to the process.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-weight-loss-health-benefits-decade.html",
-          "source_published_at": "2026-12-08T13:31:18+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-psychedelic-brain-mitochondria-mice.html",
+          "source_published_at": "2026-12-09T16:40:08+00:00"
         },
         {
-          "headline": "How age can shape your reaction to the measles",
-          "what_happened": "Since the start of the year, there have been nearly 7,000 cases of measles — triple the number in 2025 — and at least 12 deaths. Learn more:",
+          "headline": "Study links college food insecurity to lower academic performance",
+          "what_happened": "Ginny Lane, an assistant professor in nutrition, keeps close tabs on the contents of three campus refrigerators, and lately they seem to empty almost as soon as they are stocked.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
-          "source_name": "STAT News",
-          "source_url": "https://www.statnews.com/2026/12/08/health-news-how-age-can-shape-your-reaction-to-measles/?utm_campaign=rss",
-          "source_published_at": "2026-12-08T12:51:41+00:00"
+          "source_name": "Medical Xpress",
+          "source_url": "https://medicalxpress.com/news/2026-12-links-college-food-insecurity-academic.html",
+          "source_published_at": "2026-12-09T16:40:03+00:00"
+        },
+        {
+          "headline": "New research identifies emotional impact of inherited retinal diseases",
+          "what_happened": "Patients living with inherited retinal diseases face more than the gradual loss of their vision. They also face significant mental health challenges. New research led by Thiran Jayasundera, chair of the UC Davis Department of Ophthalmology & Vision Science, has identified distinct patterns of emotional distress that can help clinicians better understand, recognize and address the mental health impacts of progressive genetic eye diseases.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Medical Xpress",
+          "source_url": "https://medicalxpress.com/news/2026-12-emotional-impact-inherited-retinal-diseases.html",
+          "source_published_at": "2026-12-09T16:20:04+00:00"
+        },
+        {
+          "headline": "Wildfire risks reach 9 in 10 U.S. nursing homes, climate study finds",
+          "what_happened": "Far from the risk of flames, 90% of America's nursing home residents face dangerous smoke and other second-order effects from growing wildfires, according to the first nationwide study, led by University of Virginia researchers and published in JAMA Network Open. The study highlights a range of wildfire exposures—from the near-universal risk of smoke without filtration to the acute reality that more nursing homes face deadly wildfires and difficult evacuations.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Medical Xpress",
+          "source_url": "https://medicalxpress.com/news/2026-12-wildfire-nursing-homes-climate.html",
+          "source_published_at": "2026-12-09T16:20:02+00:00"
+        },
+        {
+          "headline": "Younger Australians are drinking less while older generations face increasing alcohol harms",
+          "what_happened": "A new analysis of data from the Australian National Drug Strategy Household Survey has found that Australians born since the mid-1990s appear to drink less and do less high-risk drinking than older generations. But their drinking may also be rising faster with age.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Medical Xpress",
+          "source_url": "https://medicalxpress.com/news/2026-12-younger-australians-older-generations-alcohol.html",
+          "source_published_at": "2026-12-09T16:10:01+00:00"
         }
       ]
     },
@@ -315,76 +315,76 @@
       "category": "Crypto Watch",
       "stories": [
         {
-          "headline": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment",
-          "what_happened": "Tether plans to invest in Ethena as the DeFi protocol prepares a USDT-backed lending business for institutional borrowers.",
+          "headline": "Crypto’s Quantum Selloff",
+          "what_happened": "Quantum of Selloff The price of Bitcoin fell by nearly 30% in a 3-day span from Wednesday, December 2nd, as it now sits at its lowest point since early 2024. BTC has now lost nearly half of its value year-to-date. Total crypto market cap also fell to $1.7 trillion, more than 60% lower than its […]",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "The Block",
-          "source_url": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
-          "source_published_at": "2026-12-08T14:43:16+00:00"
+          "source_url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-09-cryptos-quantum-selloff-452615",
+          "source_published_at": "2026-12-09T17:01:58+00:00"
         },
         {
-          "headline": "UBS taps Galaxy to help US wealth clients move crypto into spot ETPs",
-          "what_happened": "Eligible UBS U.S. wealth clients can lend crypto to a Galaxy affiliate for repayment in spot crypto ETP shares.",
+          "headline": "Coinbase now offers stock rewards on credit card purchases, expanding beyond bitcoin",
+          "what_happened": "Coinbase has expanded its Coinbase One credit card rewards beyond bitcoin, allowing users to earn stocks, cash or other supported crypto.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "The Block",
-          "source_url": "https://www.theblock.co/news/business/2026-12-08-ubs-taps-galaxy-to-help-us-wealth-clients-move-crypto-into-spot-etps-451266",
-          "source_published_at": "2026-12-08T14:31:14+00:00"
+          "source_url": "https://www.theblock.co/news/business/2026-12-09-coinbase-stock-rewards-one-credit-card-bitcoin-452656",
+          "source_published_at": "2026-12-09T17:00:00+00:00"
         },
         {
-          "headline": "ECB to start Pontes testing on May 3, 2027, as participants reach 34",
-          "what_happened": "A mid-2027 upgrade will add settlement finality in the Eurosystem DLT and extend settlement hours. The Appia blueprint is targeted for later 2028.",
+          "headline": "Starknet open-sources post-quantum Layer 1 code with plans for early 2027 launch",
+          "what_happened": "Starknet's quantum-resistant base layer is already running on a development network ahead of public testing.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "The Block",
+          "source_url": "https://www.theblock.co/news/ecosystems/2026-12-09-starknet-open-sources-post-quantum-layer-1-code-plans-early-2027-launch-452637",
+          "source_published_at": "2026-12-09T16:42:24+00:00"
+        },
+        {
+          "headline": "Cboe and Ondo Finance sign MOU to explore tokenized equities and ETFs",
+          "what_happened": "Cboe and Ondo will explore bringing Cboe-listed equities and ETFs on-chain for non-US investors and a possible U.S. tokenized stock venue.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "The Block",
+          "source_url": "https://www.theblock.co/news/business/2026-12-09-cboe-ondo-finance-tokenized-equities-etfs-mou-452638",
+          "source_published_at": "2026-12-09T16:34:20+00:00"
+        },
+        {
+          "headline": "Bitcoin reclaims $50K as markets await Fed rate decision",
+          "what_happened": "Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Cointelegraph",
-          "source_url": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source_published_at": "2026-12-08T14:20:01+00:00"
+          "source_url": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_published_at": "2026-12-09T16:27:50+00:00"
         },
         {
-          "headline": "Here’s what happened in crypto today",
-          "what_happened": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Cointelegraph",
-          "source_url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source_published_at": "2026-12-08T14:18:07+00:00"
-        },
-        {
-          "headline": "MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
-          "what_happened": "The self-custodial wallet is tapping MoonPay's rails to let people in Brazil and the U.S. receive salaries and client payments straight into a yield-bearing stablecoin balance.",
+          "headline": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds—But There's a Big If",
+          "what_happened": "Google researchers estimate that networked quantum computers could break Bitcoin's cryptography before transactions are confirmed, but the hardware required to pull off such an attack doesn't exist yet.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Decrypt",
-          "source_url": "https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us",
-          "source_published_at": "2026-12-08T14:01:02+00:00"
+          "source_url": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
+          "source_published_at": "2026-12-09T16:16:03+00:00"
         },
         {
-          "headline": "Zcash poll sees near-unanimous support for quantum security measures",
-          "what_happened": "Zcash developers are accelerating efforts to protect the network against cryptographic threats, but disagree over ZEC holders’ role in determining security response.",
+          "headline": "French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers",
+          "what_happened": "A new bill would criminalize transactions using anonymity-enhancing crypto and make holders declare self-custody wallets over €50,000.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Decrypt",
+          "source_url": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers",
+          "source_published_at": "2026-12-09T15:56:52+00:00"
+        },
+        {
+          "headline": "Polymarket says secured funds and pledges top fundraising target",
+          "what_happened": "The Financial Times reported earlier that investor concerns about competition from Kalshi and political backlash have delayed Polymarket’s proposed $1 billion round.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Cointelegraph",
-          "source_url": "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source_published_at": "2026-12-08T13:43:40+00:00"
-        },
-        {
-          "headline": "Bluprynt opens Explorer registry to show what sits behind tokenized products",
-          "what_happened": "Explorer covers more than 9,700 stablecoins and tokenized real-world assets across more than 100 blockchain networks in 75 jurisdictions.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "The Block",
-          "source_url": "https://www.theblock.co/news/regulation/2026-12-08-bluprynt-opens-explorer-registry-to-show-what-sits-behind-tokenized-products-451169",
-          "source_published_at": "2026-12-08T13:31:02+00:00"
-        },
-        {
-          "headline": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
-          "what_happened": "CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Cointelegraph",
-          "source_url": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source_published_at": "2026-12-08T13:30:00+00:00"
+          "source_url": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_published_at": "2026-12-09T14:41:15+00:00"
         }
       ],
       "watchlist": [
