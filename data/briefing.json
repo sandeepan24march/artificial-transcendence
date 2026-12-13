@@ -1,88 +1,151 @@
 {
   "title": "Daily Intelligence Briefing",
-  "published_at": "2026-12-12T18:45:32.552476+00:00",
+  "published_at": "2026-12-13T18:14:11.116969+00:00",
   "timezone": "Asia/Kolkata",
   "sections": [
     {
       "category": "Finance & Global Economy",
       "stories": [
         {
-          "headline": "G-20 Summit in Miami, Govt shutdown averted, Lutnick to Testify",
-          "what_happened": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Christopher Papakaliatis, Director, Writer, Actor, Adena Friedman, Nasdaq, Chair and CEO, Sadek Wahba, I Squared Capital, Chairman and Managing Partner, Barry Ritholtz, Ritholtz Wealth Management, Co-Founder & CIO, Brian Schimpf, Anduril, Co-Founder & CEO (Source: Bloomberg)",
+          "headline": "Somali Airlines Aircraft Arrive in Mogadishu Ahead of Relaunch",
+          "what_happened": "Three Somali Airlines aircraft landed at Mogadishu’s Aden Adde International Airport on Sunday as Somalia seeks to revive its national carrier, which has been grounded since the outbreak of civil war 35 years ago, state broadcaster SNTV reported.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/videos/2026-12-12/bloomberg-this-weekend-12-12-2026-video",
-          "source_published_at": "2026-12-12T16:51:04+00:00"
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-13/somali-airlines-aircraft-arrive-in-mogadishu-ahead-of-relaunch",
+          "source_published_at": "2026-12-13T16:56:30+00:00"
         },
         {
-          "headline": "Anduril CEO Says US Must Scale Up Weapons Production",
-          "what_happened": "Anduril co-founder and CEO Brian Schimpf tells Bloomberg This Weekend hosts David Gura and Christina Ruffini why expanding US weapons production is critical to countering China’s military buildup and strengthening deterrence. Schimpf also discusses President Donald Trump’s proposed $1.5 trillion defense budget, Anduril’s revenue growth to about $4.5 billion this year and why the company is in no rush to pursue an IPO. (Source: Bloomberg)",
+          "headline": "Vietnam Air to Lease 19 Boeing Airplanes for $3.3 Billion",
+          "what_happened": "Vietnam Airlines JSC has signed contracts to lease 19 Boeing 737 MAX 8 aircraft during President To Lam’s visit to the Group of 20 summit in Miami.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/videos/2026-12-12/anduril-ceo-says-us-must-scale-up-weapons-production-video",
-          "source_published_at": "2026-12-12T15:50:16+00:00"
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-13/vietnam-air-contracts-to-lease-19-boeing-planes-at-3-3-billion",
+          "source_published_at": "2026-12-13T16:42:05+00:00"
         },
         {
-          "headline": "Rubio and Vance Navigate Political Paths Beyond Trump",
-          "what_happened": "Bloomberg News White House correspondent Jeff Mason joins Bloomberg This Weekend hosts David Gura and Lisa Mateo, alongside Christina Ruffini in Miami, to discuss Vice President JD Vance’s business roundtable ahead of the G-20 summit and how Vance and Secretary of State Marco Rubio are positioning themselves ahead of the 2028 presidential election. Mason also examines their differing approaches to the Nvidia controversy and prospects for progress on US trade negotiations with China, Canada and Mexico. (Source: Bloomberg)",
+          "headline": "G20 in Miami, Lutnick in the Hot Seat",
+          "what_happened": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Dan Tannebaum, Oliver Wyman, Global Head of Geostrategy Practice, Michelle Meyer, MasterCard Economics Institute, Chief Economist, Neil Bradley, US Chamber of Commerce, Executive Vice President, Nicholas Burns, Fmr. US Ambassador to China & NATO, Nick Harkaway, Author “The Taper Man”, Rep. Mike Quigley, (D-Illinois), Intelligence Committee, Madison Fernandez, Politico, Reporter & Co-author New York Playbook. (Source: Bloomberg)",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/videos/2026-12-12/rubio-and-vance-navigate-political-paths-beyond-trump-video",
-          "source_published_at": "2026-12-12T15:42:56+00:00"
+          "source_url": "https://www.bloomberg.com/news/videos/2026-12-13/bloomberg-this-weekend-12-13-2026-video",
+          "source_published_at": "2026-12-13T16:39:06+00:00"
         },
         {
-          "headline": "Trump-Xi Meeting Set to Dominate Miami G-20 Summit",
-          "what_happened": "Bloomberg News’ Mario Parker joins Bloomberg This Weekend hosts David Gura and Lisa Mateo, alongside Christina Ruffini in Miami, to preview the G-20 summit and discuss how Nvidia, chip export controls and the US-China trade truce could shape talks between Presidents Donald Trump and Xi Jinping. Parker also examines diplomatic tensions over Russia’s participation and prospects for US trade agreements with Canada and Mexico. (Source: Bloomberg)",
+          "headline": "Bookmarked: News Stories On Our Reading List",
+          "what_happened": "Join hosts David Gura, Lisa Mateo and Alexis Christoforous on Bloomberg This Weekend for Bookmarked, where they share stories that caught their attention over the past week. (Source: Bloomberg)",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/videos/2026-12-12/trump-xi-meeting-set-to-dominate-miami-g-20-summit-video",
-          "source_published_at": "2026-12-12T15:38:32+00:00"
+          "source_url": "https://www.bloomberg.com/news/videos/2026-12-13/bookmarked-news-stories-on-our-reading-list-video",
+          "source_published_at": "2026-12-13T16:00:11+00:00"
         },
         {
-          "headline": "Ritholtz Sees Cybersecurity as a Major Market Risk",
-          "what_happened": "Barry Ritholtz, co-founder and chief investment officer of Ritholtz Wealth Management, joins Bloomberg This Weekend hosts David Gura and Lisa Mateo to discuss market resilience amid Nvidia-related volatility, the Federal Reserve’s latest interest rate increase and declining oil prices. Ritholtz also examines AI-related cybersecurity threats to Bitcoin and how AI adoption on Wall Street could reduce entry-level hiring and create future shortages of experienced professionals. (Source: Bloomberg)",
+          "headline": "Wall Street Fears Deeper ‘Washout’ Is Needed for Stocks Rebound",
+          "what_happened": "For months, investors have looked in vain to a series of pivotal events that they hoped would revive Wall Street’s animal spirits and trigger a year-end rebound in stocks.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/videos/2026-12-12/ritholtz-sees-cybersecurity-as-a-major-market-risk-video",
-          "source_published_at": "2026-12-12T15:36:46+00:00"
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-13/wall-street-fears-deeper-washout-is-needed-for-stocks-rebound",
+          "source_published_at": "2026-12-13T16:00:00+00:00"
         },
         {
-          "headline": "AI Boom Spurs ‘Revenge of the Physical World’",
-          "what_happened": "I Squared Capital founder and Chairman Sadek Wahba joins Bloomberg This Weekend from Miami with host Christina Ruffini to discuss the long-term investment opportunities in AI and the growing demand for power, data centers and physical infrastructure. Wahba explains why his firm favors smaller data center projects, how investors are becoming more selective and why he remains confident in AI’s long-term prospects despite market volatility. (Source: Bloomberg)",
+          "headline": "Mamdani Pushes for Higher Taxes on NYC Millionaires",
+          "what_happened": "Politico reporter and New York Playbook co-author Madison Fernandez tells Bloomberg This Weekend hosts David Gura and Lisa Mateo how New York City Mayor Zohran Mamdani and Governor Kathy Hochul differ in their proposals to raise taxes on wealthy residents. Fernandez discusses how the plans would fund affordable housing, public transportation and universal child care, as well as potential business opposition and the legislative hurdles in Albany. (Source: Bloomberg)",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/videos/2026-12-12/ai-boom-spurs-revenge-of-the-physical-world-video",
-          "source_published_at": "2026-12-12T14:48:12+00:00"
+          "source_url": "https://www.bloomberg.com/news/videos/2026-12-13/mamdani-pushes-for-higher-taxes-on-nyc-millionaires-video",
+          "source_published_at": "2026-12-13T15:54:55+00:00"
         },
         {
-          "headline": "Netflix’s Greek Hit Highlights Global Streaming Appeal",
-          "what_happened": "Christopher Papakaliatis, creator, director and star of Netflix’s Maestro in Blue, joins Bloomberg This Weekend host Lisa Mateo to discuss the Greek television series’ international success ahead of its fourth and final season. Papakaliatis explores the business appeal of international programming for Netflix, the show’s impact on tourism in Greece and his plans to develop an English-language feature film. (Source: Bloomberg)",
+          "headline": "Vance’s Globalism Remarks Set Tone for G20 Summit",
+          "what_happened": "Bloomberg News reporters Eric Martin and Alex Vásquez join Bloomberg This Weekend host Christina Ruffini in Miami to discuss Vice President JD Vance’s remarks on globalization, diminishing expectations for US trade deals with Mexico and Canada and shifting global economic alliances ahead of the G20 summit. They also examine the Trump administration’s strategy toward Venezuela and Cuba, including uncertainty surrounding US energy investments in Venezuela. (Source: Bloomberg)",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/videos/2026-12-12/netflix-s-greek-hit-highlights-global-streaming-appeal-video",
-          "source_published_at": "2026-12-12T14:33:47+00:00"
+          "source_url": "https://www.bloomberg.com/news/videos/2026-12-13/vance-s-globalism-remarks-set-tone-for-g20-summit-video",
+          "source_published_at": "2026-12-13T15:40:17+00:00"
         },
         {
-          "headline": "Plunging US Bank Stocks Flash a Dangerous Sign for Markets",
-          "what_happened": "US banks sit at a unique place in the financial system, reaching consumers, businesses and the Washington policy apparatus. So when the stocks tank, it’s often a worrying sign for markets and the broader economy.",
+          "headline": "Tech Turbulence Is Set to Fuel More Volatility Spikes in 2027",
+          "what_happened": "The tension between fear of missing out on the latest AI developments and concern about profitability is set to persist into 2027, keeping broader equity markets relatively calm even as individual stocks swing wildly.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-12/plunging-bank-stocks-are-a-dangerous-sign-for-market-and-economy",
-          "source_published_at": "2026-12-12T14:30:00+00:00"
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-13/tech-turbulence-is-set-to-fuel-more-volatility-spikes-in-2027",
+          "source_published_at": "2026-12-13T15:00:00+00:00"
         }
       ]
     },
     {
       "category": "Indian Share Market",
       "stories": [
+        {
+          "headline": "Adani Power, HAL, Vedanta among 10 best all-round wealth creators in 5 years, up to 99% CAGR",
+          "what_happened": "Motilal Oswal Financial Services' annual wealth creation study identifies the top 10 all-round wealth creators between 2021 and 2026. Bharat Electronics topped the list, followed by Adani Power and CG Power. GE Vernova T&D recorded the highest total return CAGR of 99%, while Hitachi Energy delivered 78%.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Economic Times Markets",
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-hal-vedanta-among-10-best-all-round-wealth-creators-in-5-years-up-to-99-cagr/slideshow/136698308.cms",
+          "source_published_at": "2026-12-13T09:38:31+00:00"
+        },
+        {
+          "headline": "Market Outlook: Can Nifty bulls reclaim 26,300 this week?",
+          "what_happened": "The Nifty extended its recovery for a third consecutive week, gaining 0.87%, but continues to face resistance around 26,000-26,100. A sustained move above 26,150 could open the way towards 26,300, while a break below 25,550 may weaken the outlook. Technical indicators, sector rotation and volatility trends offer key clues for investors navigating the week ahead.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Economic Times Markets",
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/market-outlook-can-nifty-bulls-reclaim-26300-this-week/articleshow/136697015.cms",
+          "source_published_at": "2026-12-13T08:31:16+00:00"
+        },
+        {
+          "headline": "Adani Power, Oil India among 10 fastest midcap wealth creators over 5 years",
+          "what_happened": "Motilal Oswal Financial Services' latest annual wealth creation study identifies 10 stocks that emerged as the fastest midcap wealth creators between 2021 and 2026. Bharat Electronics topped the list with a 58% total return CAGR, followed by Solar Industries at 57%. Adani Power and Oil India also featured prominently.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Economic Times Markets",
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-oil-india-among-10-fastest-midcap-wealth-creators-over-5-years/slideshow/136696716.cms",
+          "source_published_at": "2026-12-13T07:41:18+00:00"
+        },
+        {
+          "headline": "Up to 99% CAGR in 5 years. Here are the market's 10 fastest wealth creators from 2021-2026",
+          "what_happened": "GE Vernova T&D, Mazagon Dock and Hitachi Energy feature among India's fastest wealth creators over the five-year period from 2021 to 2026. According to Motilal Oswal's 31st Annual Wealth Creation Study, these 10 companies delivered five-year total return CAGRs ranging from 54% to 99%, outperforming broader market benchmarks.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Economic Times Markets",
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-99-cagr-in-5-years-here-are-the-markets-10-fastest-wealth-creators-from-2021-2026/slideshow/136695733.cms",
+          "source_published_at": "2026-12-13T06:22:35+00:00"
+        },
+        {
+          "headline": "MSEDCL IPO may usher in new phase for state-owned power utilities in capital markets: Experts",
+          "what_happened": "MSEDCL's proposed Rs 10,000-crore IPO could encourage other state-owned power utilities to seek market listings. The offering would be India's first listing of a state-owned electricity distribution company, according to its draft papers. MSEDCL plans to use up to Rs 9,500 crore from proceeds to repay or prepay borrowings. It served 28.03 million consumers and reported Rs 1,29,721 crore revenue in FY26, while carrying substantial debt.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Economic Times Markets",
+          "source_url": "https://economictimes.indiatimes.com/markets/ipos/fpos/msedcl-ipo-may-usher-in-new-phase-for-state-owned-power-utilities-in-capital-markets-experts/articleshow/136695207.cms",
+          "source_published_at": "2026-12-13T06:04:56+00:00"
+        },
+        {
+          "headline": "India's 10-year G-sec yield may ease to 7.1% by December-end, 6.75-7% by March 2027: SBI",
+          "what_happened": "SBI Research expects India’s 10-year government bond yield to ease to 7.1 per cent by December 2026. It forecasts a further decline to 6.75–7 per cent by March 2027, based on historical spreads. The current yield is around 7.23 per cent, versus 4.87 per cent for US Treasuries. However, additional Federal Reserve tightening could increase borrowing costs and inflationary pressure.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Economic Times Markets",
+          "source_url": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-g-sec-yield-may-ease-to-7-1-by-december-end-6-75-7-by-march-2027-sbi/articleshow/136695013.cms",
+          "source_published_at": "2026-12-13T06:01:25+00:00"
+        },
+        {
+          "headline": "4 penny stocks plunge up to 73% in six months",
+          "what_happened": "Four penny stocks from the BSE Smallcap index have fallen up to 73% over the past six months. Identified through a screen based on market capitalisation, share price and trading volume, the stocks include Akme Fintrade, Empower India, Kalind and Vikas Lifecare. Here is a look at their six-month performance.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Economic Times Markets",
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/4-penny-stocks-plunge-up-to-73-in-six-months/slideshow/136694051.cms",
+          "source_published_at": "2026-12-13T04:37:57+00:00"
+        },
         {
           "headline": "Titan Company to raise Rs 2,500 crore through NCDs",
           "what_happened": "Titan Company has finalised a Rs 2,500-crore private placement of non-convertible debentures for eligible investors. The offering includes 250,000 debentures, each valued at Rs one lakh, divided into three series. The first two series mature in two years, and the third in three. All carry a deemed allotment date of December 14, 2026, with annual interest payments and principal repayment at maturity.",
@@ -91,69 +154,6 @@
           "source_name": "Economic Times Markets",
           "source_url": "https://economictimes.indiatimes.com/markets/bonds/titan-company-to-raise-rs-2500-crore-through-ncds/articleshow/136680354.cms",
           "source_published_at": "2026-12-12T12:13:14+00:00"
-        },
-        {
-          "headline": "Sebi disposes of 5,077 investor complaints in November, pending cases rise marginally",
-          "what_happened": "SEBI disposed of 5,077 investor complaints through SCORES in November 2026, as 5,154 new complaints arrived. Pending complaints rose 1.31 per cent to 5,976 by month-end, compared with 5,899 recorded at October’s close. Average response time for submitting action taken reports was nine days, while first-level reviews averaged five days in November. Under SCORES 2.0, entities have 21 days to respond, and investors can request reviews within stipulated periods.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-disposes-of-5077-investor-complaints-in-november-pending-cases-rise-marginally/articleshow/136679459.cms",
-          "source_published_at": "2026-12-12T11:38:44+00:00"
-        },
-        {
-          "headline": "Rs 8 lakh crore in 5 years! SBI, Bharti Airtel among biggest wealth creators. How many do you know?",
-          "what_happened": "India's top 100 wealth creators added Rs 122 lakh crore between 2021 and 2026. Bharti Airtel, SBI and ICICI Bank led the list, creating billions in shareholder wealth.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/rs-8-lakh-crore-in-5-years-sbi-bharti-airtel-among-biggest-wealth-creators-how-many-do-you-know/slideshow/136677783.cms",
-          "source_published_at": "2026-12-12T09:50:34+00:00"
-        },
-        {
-          "headline": "10 stocks that delivered the most consistent returns over 5 years, with up to 58% CAGR",
-          "what_happened": "​Motilal Oswal's wealth creation study identifies 10 stocks that consistently outperformed the Nifty over five years. Four are PSUs, with CG Power and BEL leading at 58% CAGR.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/10-stocks-that-delivered-the-most-consistent-returns-over-5-years-with-up-to-58-cagr/slideshow/136677579.cms",
-          "source_published_at": "2026-12-12T09:39:55+00:00"
-        },
-        {
-          "headline": "Stock Watch: 5 unique stocks held by a single mutual fund in November gain up to 119% in FY27",
-          "what_happened": "Five stocks featuring in the November portfolios of just one mutual fund house each have delivered gains of up to 119% in FY27.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/stock-watch-5-unique-stocks-held-by-a-single-mutual-fund-in-november-gain-up-to-119-in-fy27/slideshow/136677398.cms",
-          "source_published_at": "2026-12-12T09:33:56+00:00"
-        },
-        {
-          "headline": "​Beyond the IPO buzz: How Eternal, Swiggy and 5 other new-age stocks fared since listing",
-          "what_happened": "India’s new-age stocks have delivered mixed returns since their IPOs. While Eternal and Meesho have gained 401% and 147%, respectively, over their issue prices, Swiggy and Paytm remain in negative territory. Here’s how seven new-age stocks have fared since listing.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-the-ipo-buzz-how-eternal-swiggy-and-5-other-new-age-stocks-fared-since-listing/slideshow/136677261.cms",
-          "source_published_at": "2026-12-12T09:22:41+00:00"
-        },
-        {
-          "headline": "Concurrent Gainers: 7 stocks that gain for 5 days in a row",
-          "what_happened": "Seven BSE 500 stocks extended their winning streaks for five consecutive trading sessions through December 11, with Capri Global Capital, Apollo Tyres and Craftsman Automation gaining up to 14.60%.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-7-stocks-that-gain-for-5-days-in-a-row/slideshow/136676617.cms",
-          "source_published_at": "2026-12-12T08:48:25+00:00"
-        },
-        {
-          "headline": "Gold, Bitcoin, Nvidia & more: What Jefferies’ Chris Wood said in his latest GREED & fear report",
-          "what_happened": "Jefferies' Chris Wood has weighed in on Bitcoin's correction, gold's outlook, India's earnings growth, Nvidia's AI exposure and quantum computing risks in his latest GREED & fear report.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/gold-bitcoin-nvidia-amp-more-what-jefferies-chris-wood-said-in-his-latest-greed-amp-fear-report/slideshow/136676067.cms",
-          "source_published_at": "2026-12-12T08:14:26+00:00"
         }
       ]
     },
@@ -161,76 +161,76 @@
       "category": "Technology & AI",
       "stories": [
         {
-          "headline": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
-          "what_happened": "OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scenes, Codex keeps refining its work on its own and uses no tokens while in the \"Resting\" state. The trade-off: users may hit their usage limits sooner on some tasks. The article OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts appeared first on The Decoder .",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "The Decoder",
-          "source_url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
-          "source_published_at": "2026-12-12T18:41:18+00:00"
-        },
-        {
-          "headline": "Can Rivian’s adventurous spirit survive the robotaxi era?",
-          "what_happened": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
+          "headline": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+          "what_happened": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
-          "source_published_at": "2026-12-12T18:06:17+00:00"
+          "source_url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+          "source_published_at": "2026-12-13T17:05:00+00:00"
         },
         {
-          "headline": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-          "what_happened": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+          "headline": "There’s more to the AI viking slop that’s circulating the internet",
+          "what_happened": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-          "source_published_at": "2026-12-12T18:00:00+00:00"
+          "source_url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+          "source_published_at": "2026-12-13T16:00:00+00:00"
         },
         {
-          "headline": "I tested a bunch of Switch 2 screen protectors, and these are the best",
-          "what_happened": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed and removed Switch 2 screen protectors […]",
+          "headline": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
+          "what_happened": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort, is available for $499 ($30 off) […]",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "The Verge",
-          "source_url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
-          "source_published_at": "2026-12-12T18:00:00+00:00"
+          "source_url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+          "source_published_at": "2026-12-13T15:34:23+00:00"
         },
         {
-          "headline": "OpenAI reportedly sees major revenue slowdown",
-          "what_happened": "OpenAI reportedly missed most of its revenue targets in November.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-          "source_published_at": "2026-12-12T17:27:55+00:00"
-        },
-        {
-          "headline": "OpenAI’s new water and power numbers are missing the big picture",
-          "what_happened": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "The Verge AI",
-          "source_url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-          "source_published_at": "2026-12-12T17:24:57+00:00"
-        },
-        {
-          "headline": "Ledger tells Taproot users to move funds",
-          "what_happened": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account […]",
+          "headline": "My favorite albums of 2026",
+          "what_happened": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my final weekend media recommendation as I present my favorite albums of 2026. The year was definitely […]",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "The Verge",
-          "source_url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
-          "source_published_at": "2026-12-12T17:20:14+00:00"
+          "source_url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
+          "source_published_at": "2026-12-13T15:30:00+00:00"
         },
         {
-          "headline": "Britain's AI safety watchdog laid out its first playbook for frontier models",
-          "what_happened": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the institute says following the guidelines alone isn't enough to consider a developer safe. The article Britain's AI safety watchdog laid out its first playbook for frontier models appeared first on The Decoder .",
+          "headline": "Sega wants players to vote on what franchise to bring back in 2027",
+          "what_happened": "Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote on their favorites. The page reads: SEGA has created countless titles in its storied history. SEGA Universe brings these games […]",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "The Verge",
+          "source_url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
+          "source_published_at": "2026-12-13T15:28:44+00:00"
+        },
+        {
+          "headline": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+          "what_happened": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game them. The code is available on GitHub. The article Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch appeared first on The Decoder .",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "The Decoder",
-          "source_url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
-          "source_published_at": "2026-12-12T17:18:55+00:00"
+          "source_url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+          "source_published_at": "2026-12-13T15:08:42+00:00"
+        },
+        {
+          "headline": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+          "what_happened": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+          "source_published_at": "2026-12-13T15:00:00+00:00"
+        },
+        {
+          "headline": "Boox’s Picco takes the tiny e-reader crown",
+          "what_happened": "Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper. The Picco is Boox’s attempt to compete with Xteink’s e-readers by trading Android for simplified software that focuses on reading instead of trying to replicate everything a phone […]",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "The Verge",
+          "source_url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+          "source_published_at": "2026-12-13T15:00:00+00:00"
         }
       ]
     },
@@ -238,76 +238,76 @@
       "category": "Healthcare",
       "stories": [
         {
-          "headline": "Study finds genetic deletion linked to gallstone disease",
-          "what_happened": "Researchers from UCLA Health have uncovered new genetic clues that may explain how gallstone disease develops. In a new study published in the Journal of Clinical Investigation, they have identified a DNA deletion in the SULT2A1 gene, which encodes an enzyme involved in bile acid detoxification and steroid hormone metabolism. This deletion is more common among people with European and South Asian ancestry but is nearly absent in East Asian populations, providing important genetic clues about who may be predisposed to the disease.",
+          "headline": "In Consumer Telehealth, the Most Important Line Is One Patients Never See",
+          "what_happened": "The hard part is no longer convincing consumers but building the infrastructure to support them, and the most important piece of that infrastructure is one the patient never sees: the line between the business and the clinical decision. The post In Consumer Telehealth, the Most Important Line Is One Patients Never See appeared first on MedCity News .",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "MedCity News",
+          "source_url": "https://medcitynews.com/2026/12/in-consumer-telehealth-the-most-important-line-is-one-patients-never-see/",
+          "source_published_at": "2026-12-13T14:53:00+00:00"
+        },
+        {
+          "headline": "The High Patient Price of Medicare’s Push to Cut Costs",
+          "what_happened": "A program that saves money in one column only to spend more in another is not fiscal reform. And a program that achieves savings by limiting a patient’s ability to obtain medically appropriate care does not advance the broader public-health mission of Medicare. The post The High Patient Price of Medicare’s Push to Cut Costs appeared first on MedCity News .",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "MedCity News",
+          "source_url": "https://medcitynews.com/2026/12/the-high-patient-price-of-medicares-push-to-cut-costs/",
+          "source_published_at": "2026-12-13T14:10:15+00:00"
+        },
+        {
+          "headline": "Disrupt, then rewire: How electroconvulsive therapy may support the brain's reorganization",
+          "what_happened": "Electroconvulsive therapy (ECT) is among the most effective treatments for severe depression that does not respond to antidepressant medications or other treatment options. During ECT, the brains of patients under anesthesia are electrically stimulated to induce a brief seizure.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-genetic-deletion-linked-gallstone-disease.html",
-          "source_published_at": "2026-12-12T16:30:01+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-disrupt-rewire-electroconvulsive-therapy-brain.html",
+          "source_published_at": "2026-12-13T14:00:03+00:00"
         },
         {
-          "headline": "STAT+: Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
-          "what_happened": "A one-time therapy from Beam Therapeutics that uses CRISPR gene editing eliminated episodes of severe pain in people with sickle cell disease in a key study.",
+          "headline": "MedCity Pivot: A Conversation about Moral Vision in Healthcare",
+          "what_happened": "What if healthcare’s leaders committed to being more moral in 2027? Dr. Sachin Jain, a physician executive, sure hopes so. He argues for them to reclaim the lost moral mantle in healthcare in his new book. The post MedCity Pivot: A Conversation about Moral Vision in Healthcare appeared first on MedCity News .",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "MedCity News",
+          "source_url": "https://medcitynews.com/2026/12/medcity-pivot-a-conversation-about-moral-vision-in-healthcare/",
+          "source_published_at": "2026-12-13T13:30:00+00:00"
+        },
+        {
+          "headline": "STAT+: Fecal microbiota capsules may cut risk of complications in blood cancer treatment",
+          "what_happened": "Data reported at ASH show fewer cases of severe graft vs. host disease in blood cell transplant patients who swallowed fecal microbiota capsules for a week.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "STAT News",
-          "source_url": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss",
-          "source_published_at": "2026-12-12T15:00:00+00:00"
+          "source_url": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/?utm_campaign=rss",
+          "source_published_at": "2026-12-13T12:00:00+00:00"
         },
         {
-          "headline": "Chemotherapy-free regimen outperforms standard first-line chemotherapy for mantle cell lymphoma",
-          "what_happened": "Patients with mantle cell lymphoma (MCL) who received a chemotherapy-free combination of zanubrutinib and rituximab were significantly more likely to be alive without disease progression than those who received standard bendamustine-based chemotherapy, meeting the primary endpoint of a phase 3 trial. The results are scheduled to be presented on Dec. 13, 2026, at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition and published simultaneously in the New England Journal of Medicine.",
+          "headline": "Doctors now urge early measles shots for more babies",
+          "what_happened": "With measles spreading widely, more babies and young children could get their shots earlier under new guidance from the American Academy of Pediatrics (AAP). Normally, kids get their first measles-mumps-rubella (MMR) shot when they are 12 to 15 months old, followed by a second between ages 4 and 6.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-chemotherapy-free-regimen-outperforms-standard.html",
-          "source_published_at": "2026-12-12T13:00:27+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-doctors-urge-early-measles-shots.html",
+          "source_published_at": "2026-12-13T01:30:01+00:00"
         },
         {
-          "headline": "Epcoritamab plus lenalidomide outperforms standard chemoimmunotherapy in phase 3 trial for hard-to-treat lymphoma",
-          "what_happened": "An experimental chemotherapy-free regimen combining epcoritamab with lenalidomide (E-Len) outperformed a standard chemoimmunotherapy by reducing the risk of disease progression or death for patients with relapsed or refractory (R/R) diffuse large B-cell lymphoma (DLBCL) who were ineligible for a stem cell transplant or chimeric antigen receptor T-cell (CAR-T) therapy, according to results of a study scheduled for presentation at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition on Dec. 14 in New Orleans.",
+          "headline": "STAT+: At ASH, excitement over Beam’s sickle cell candidate and advances in multiple myeloma",
+          "what_happened": "The ASH meeting kicked off with promising data on Beam's sickle cell therapy and a debate over whether multiple myeloma might be considered curable.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/?utm_campaign=rss",
+          "source_published_at": "2026-12-12T22:49:42+00:00"
+        },
+        {
+          "headline": "Short-course immunotherapy eliminates detectable multiple myeloma in 92% of patients in clinical trial",
+          "what_happened": "A short course of immunotherapy eliminated detectable residual cancer in 92% of patients with multiple myeloma in a phase 2 clinical trial led by researchers at Sylvester Comprehensive Cancer Center at the University of Miami Miller School of Medicine. All 10 patients who reached the one-year follow-up milestone remained negative for minimal residual disease (MRD), offering early evidence that the targeted treatment could produce lasting responses while reducing the need for prolonged therapy.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-epcoritamab-lenalidomide-outperforms-standard-chemoimmunotherapy.html",
-          "source_published_at": "2026-12-12T13:00:13+00:00"
-        },
-        {
-          "headline": "Still coughing and sniffling after a cold? Here's what's going on",
-          "what_happened": "Even after the worst of your cold is over, a cough, runny nose or congestion can sometimes linger for weeks. These symptoms can be frustrating—especially when it seems like they'll never go away.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-sniffling-cold.html",
-          "source_published_at": "2026-12-12T13:00:11+00:00"
-        },
-        {
-          "headline": "How making stem cells from scratch can help patients heal from muscle injury and disease",
-          "what_happened": "When you pull a muscle while exercising, your body launches a remarkable repair operation. Hidden alongside the injured muscle fibers, specialized stem cells wake up, multiply and help rebuild the damaged tissue.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-stem-cells-patients-muscle-injury.html",
-          "source_published_at": "2026-12-12T13:00:09+00:00"
-        },
-        {
-          "headline": "Drug combination offers longer disease control for patients with hard-to-treat lymphoma",
-          "what_happened": "A combination of loncastuximab tesirine-lpyl and rituximab (Lonca-R) outperformed a standard chemoimmunotherapy regimen for patients with diffuse large B-cell lymphoma (DLBCL) who did not respond to their initial therapy or relapsed after it, according to results from the phase 3 LOTIS-5 trial to be presented at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-drug-combination-longer-disease-patients.html",
-          "source_published_at": "2026-12-12T13:00:07+00:00"
-        },
-        {
-          "headline": "Tiny vesicles may help Alzheimer's-linked tau clumps form, not just carry them",
-          "what_happened": "Alzheimer's disease (AD) is a neurodegenerative condition that causes progressive memory loss and a decline in mental functions. This condition has been linked with the gradual and abnormal accumulation of tau aggregates. Tau is a protein that typically helps to stabilize microtubules, hollow tubes that help to maintain the shape of cells. In AD, however, this protein can aggregate, forming unusual clumps and tangles that contribute to nerve cell damage.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-tiny-vesicles-alzheimer-linked-tau.html",
-          "source_published_at": "2026-12-12T13:00:04+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-short-immunotherapy-multiple-myeloma-patients.html",
+          "source_published_at": "2026-12-12T22:00:04+00:00"
         }
       ]
     },
@@ -315,22 +315,22 @@
       "category": "Crypto Watch",
       "stories": [
         {
-          "headline": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
-          "what_happened": "About 40 minutes after the attack began, the attacker's wallet posted an onchain message bragging about the exploit: \"gg no re see you on x.com.\"",
+          "headline": "Sanctioned Russian firm A7 swapped Moscow cash for Tether’s USDT in $10 billion scheme: FT",
+          "what_happened": "A7 also ran a business where customers would bring stacks of cash to a Moscow skyscraper and get USDT in return.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "The Block",
-          "source_url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
-          "source_published_at": "2026-12-12T16:12:33+00:00"
+          "source_url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
+          "source_published_at": "2026-12-13T17:01:42+00:00"
         },
         {
-          "headline": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
-          "what_happened": "AI models are finding bugs in crypto code and cryptography, a boon for auditors that could also help attackers find weaknesses first.",
+          "headline": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+          "what_happened": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Decrypt",
-          "source_url": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
-          "source_published_at": "2026-12-12T15:01:03+00:00"
+          "source_url": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+          "source_published_at": "2026-12-13T15:01:03+00:00"
         },
         {
           "headline": "Here’s what happened in crypto today",
@@ -339,52 +339,52 @@
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Cointelegraph",
           "source_url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source_published_at": "2026-12-12T13:19:00+00:00"
+          "source_published_at": "2026-12-13T14:25:00+00:00"
         },
         {
-          "headline": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
-          "what_happened": "Crypto comes with mathematical proofs and guarantees that fiat currencies can’t provide, he said.",
+          "headline": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+          "what_happened": "“For the average citizen, online sports betting is inescapable,” the report said.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Cointelegraph",
-          "source_url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source_published_at": "2026-12-12T12:02:00+00:00"
+          "source_url": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_published_at": "2026-12-13T12:15:00+00:00"
         },
         {
-          "headline": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
-          "what_happened": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
+          "headline": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+          "what_happened": "Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Cointelegraph",
-          "source_url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source_published_at": "2026-12-12T09:13:00+00:00"
+          "source_url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_published_at": "2026-12-13T10:11:00+00:00"
         },
         {
-          "headline": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
-          "what_happened": "Board looking at architecture that allows changing the cryptography algorithms frequently and easily.",
+          "headline": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+          "what_happened": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Cointelegraph",
-          "source_url": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source_published_at": "2026-12-12T06:44:00+00:00"
+          "source_url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_published_at": "2026-12-13T07:07:00+00:00"
         },
         {
-          "headline": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
-          "what_happened": "In today's newsletter, Ledger confirms Bitcoin app flaw; BitGo CEO says bitcoin would recover 'pretty fast' from a Satoshi coin dump; and more.",
+          "headline": "Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’",
+          "what_happened": "Tim Ruffing said the new attack OpenAI and Anthropic found could potentially carry a big one-time cost, after which breaking each key could be cheap.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "The Block",
-          "source_url": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
-          "source_published_at": "2026-12-12T05:40:00+00:00"
+          "source_url": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
+          "source_published_at": "2026-12-12T21:12:07+00:00"
         },
         {
-          "headline": "US lawmaker moves to block CFTC’s prediction market framework",
-          "what_happened": "Rep. Dina Titus is seeking to overturn the CFTC’s entire event contracts rule, arguing that it undermines state and tribal authority over sports betting.",
+          "headline": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+          "what_happened": "Bitcoin and Hyperliquid funds were the only two of 15 categories to post weekly inflows, and U.S. spot crypto ETFs took in about $493.3 million combined.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Cointelegraph",
-          "source_url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source_published_at": "2026-12-11T21:52:25+00:00"
+          "source_name": "The Block",
+          "source_url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+          "source_published_at": "2026-12-12T19:01:02+00:00"
         }
       ],
       "watchlist": [
