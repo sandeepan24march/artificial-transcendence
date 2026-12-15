@@ -1,82 +1,82 @@
 {
   "title": "Daily Intelligence Briefing",
-  "published_at": "2026-12-14T19:52:51.188935+00:00",
+  "published_at": "2026-12-15T23:38:46.703063+00:00",
   "timezone": "Asia/Kolkata",
   "sections": [
     {
       "category": "Finance & Global Economy",
       "stories": [
         {
-          "headline": "Trump, Xi at Odds Over Tariffs as G20 Begins",
-          "what_happened": "Doug Rediker, managing partner at advisory firm International Capital Strategy and a former US representative at the IMF, talked about G20 expectations, AI and Russia’s war with Ukraine. (Source: Bloomberg)",
+          "headline": "Bond Market Recession Signal, Inverted Yield Curve, Isn’t Scary This Time",
+          "what_happened": "For the first time in about two years, the bond market’s favorite recession indicator is close to flashing a warning sign — except this time, it’s not really scaring anybody.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/videos/2026-12-14/trump-xi-at-odds-over-tariffs-as-g20-begins",
-          "source_published_at": "2026-12-14T19:17:19+00:00"
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-15/bond-market-recession-signal-inverted-yield-curve-isn-t-scary-this-time",
+          "source_published_at": "2026-12-15T23:30:11+00:00"
         },
         {
-          "headline": "RBC Sees Below-Consensus 12% Advance in Canadian Stocks in 2027",
-          "what_happened": "Royal Bank of Canada’s capital markets division forecasts a below-consensus advance for the country’s benchmark stock index next year, expecting volatility and waning fund flows to weigh on shares.",
+          "headline": "Trump Predicts ‘Very Positive’ Change for Cuba in Next Two Years",
+          "what_happened": "President Donald Trump predicted “very positive” changes for Cuba in the next two years, after previously floating the possibility of a US military intervention to remove the nation’s Communist regime.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-14/rbc-sees-below-consensus-12-advance-in-canadian-stocks-in-2027",
-          "source_published_at": "2026-12-14T18:59:23+00:00"
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-15/trump-predicts-very-positive-change-for-cuba-in-next-two-years",
+          "source_published_at": "2026-12-15T23:25:31+00:00"
         },
         {
-          "headline": "G20 Summit Brings World Leaders to Trump's Florida Resort",
-          "what_happened": "US President Donald Trump kicked off the G20 at his Florida resort Monday, welcoming leaders, including Xi Jinping, Sanae Takaichi and Narendra Modi. (Source: Bloomberg)",
+          "headline": "Westpac CEO Warns Credit Stress Rising in Home, Business Lending",
+          "what_happened": "Westpac Banking Corp. has warned that signs of stress are rising across its major lending arms, as weak confidence, slowing growth and a housing slump weigh on the economy.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/videos/2026-12-14/g20-summit-brings-world-leaders-to-trump-s-resort-video",
-          "source_published_at": "2026-12-14T18:23:56+00:00"
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-15/westpac-ceo-warns-credit-stress-rising-in-home-business-lending",
+          "source_published_at": "2026-12-15T23:03:30+00:00"
         },
         {
-          "headline": "WTO Trade Barometer Shows Resilience into 2027",
-          "what_happened": "Stamatis Tsantanis , CEO of Seanergy, joined Bloomberg's Paul Sweeney and Scarlet Fu to discuss how ongoing global conflicts and AI are impacting global shipping. Marine shipping enters 2027 on sharply different earnings paths after Middle East disruptions boosted rates and shares in 2026. Tankers should stay supported by longer trade routes, Red Sea diversions and tight effective vessel supply, even as geopolitical premiums ease. Dry bulk will likely remain historically strong as longer-haul trade and rising Simandou iron-ore exports offset fleet growth that outpaces demand. Containerliners face the most pressure as a gradual Suez return rel",
+          "headline": "Latest Oil Market News and Analysis for Dec. 16",
+          "what_happened": "Oil steadied near a four-month low on further signs that crude is flowing through the Strait of Hormuz despite ongoing attacks on tankers.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/videos/2026-12-14/wto-trade-barometer-shows-resilience-into-2027-video",
-          "source_published_at": "2026-12-14T18:16:42+00:00"
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-15/latest-oil-market-news-and-analysis-for-dec-16",
+          "source_published_at": "2026-12-15T23:01:19+00:00"
         },
         {
-          "headline": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
-          "what_happened": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "BBC Business",
-          "source_url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
-          "source_published_at": "2026-12-14T17:52:09+00:00"
-        },
-        {
-          "headline": "Wall St erases gains as AI fears resurface; chips slide - Reuters",
-          "what_happened": "Wall St erases gains as AI fears resurface; chips slide Reuters",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Reuters Business (Google News RSS)",
-          "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5",
-          "source_published_at": "2026-12-14T17:51:35+00:00"
-        },
-        {
-          "headline": "IMF Says Zimbabwe’s Performance Under Program Has Been Strong",
-          "what_happened": "The International Monetary Fund said it had reached agreement with Zimbabwe on the third review of the southern African country’s staff-monitored program, noting its performance “has been strong.”",
+          "headline": "Holiday Spirit Proving No Match for Stagflation in Philippines",
+          "what_happened": "Stagflation has put a damper on holiday cheer in the Philippines, with punishing price hikes and a bleak economic outlook forcing Filipinos to scrimp on everything from gifts to their Christmas dinners.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-14/imf-says-zimbabwe-s-performance-under-program-has-been-strong",
-          "source_published_at": "2026-12-14T17:45:58+00:00"
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-15/holiday-spirit-proving-no-match-for-stagflation-in-philippines",
+          "source_published_at": "2026-12-15T23:00:00+00:00"
         },
         {
-          "headline": "Venezuela Oil Production Hits a Multi-Year High, Rodríguez Says",
-          "what_happened": "Venezuela’s oil production has climbed steadily since the US ousted former President Nicolás Maduro earlier this year, reaching a level not seen since 2019, the country’s acting leader said.",
+          "headline": "Absci CEO on Latest Hair-Loss Drug Trial and Road Ahead",
+          "what_happened": "Absci CEO Sean McClain says the company’s hair-loss drug, ABS-201, targets the prolactin receptor, a pathway distinct from the one targeted by established treatments such as Rogaine and Propecia. He said the treatment may reactivate dormant follicles, reverse hair-follicle miniaturization and produce new hairs, including thicker growth over time. He speaks with Romaine Bostick on \"The Close.\" (Source: Bloomberg)",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-14/venezuela-oil-production-hits-a-multi-year-high-rodriguez-says",
-          "source_published_at": "2026-12-14T17:42:40+00:00"
+          "source_url": "https://www.bloomberg.com/news/videos/2026-12-15/absci-ceo-on-latest-hair-loss-drug-trial-and-road-ahead-video",
+          "source_published_at": "2026-12-15T22:27:28+00:00"
+        },
+        {
+          "headline": "Asian Stocks to Fall on Rate Worries, Bitcoin Dips: Markets Wrap",
+          "what_happened": "Asian stocks were poised to decline after signs of persistent US inflation reinforced expectations for further Federal Reserve interest-rate hikes. Oil traded near a four-month low.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Bloomberg Markets",
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
+          "source_published_at": "2026-12-15T22:06:31+00:00"
+        },
+        {
+          "headline": "Xi and Lula Eye Deeper Ties on Critical Minerals, AI at G20",
+          "what_happened": "Chinese leader Xi Jinping and Brazilian President Luiz Inácio Lula da Silva signaled a push to deepen cooperation in critical minerals and artificial intelligence during talks on the sidelines of the Group of 20 summit in Miami.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Bloomberg Markets",
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-15/lula-seeks-deeper-ties-with-xi-in-critical-minerals-ai-at-g20",
+          "source_published_at": "2026-12-15T21:48:45+00:00"
         }
       ]
     },
@@ -84,76 +84,76 @@
       "category": "Indian Share Market",
       "stories": [
         {
-          "headline": "Analysts turn bullish on Anthropic shares after IPO, set target price up to $175",
-          "what_happened": "At least nine brokerages, including Goldman Sachs and Morgan Stanley, initiated bullish coverage on Anthropic, setting price targets between $148 and $175. Analysts cited enterprise AI demand and technological strengths, while warning about infrastructure costs, competition and adoption risks.",
+          "headline": "JP Morgan, Jefferies cut S&P 500 targets as AI risks and Fed uncertainty cloud outlook",
+          "what_happened": "J.P. Morgan and Jefferies have lowered their 2027 year end S&P 500 targets amid growing concerns over Federal Reserve policy, AI investment risks and market valuations. While both brokerages continue to expect earnings growth, their revised forecasts signal a more cautious outlook for US equities as the market rally loses momentum.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/analysts-turn-bullish-on-anthropic-shares-after-ipo-set-target-price-up-to-175/slideshow/136733721.cms",
-          "source_published_at": "2026-12-14T15:37:55+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/j-p-morgan-jefferies-cut-sp-500-targets-as-ai-risks-and-fed-uncertainty-cloud-outlook/articleshow/136767535.cms",
+          "source_published_at": "2026-12-15T17:37:25+00:00"
         },
         {
-          "headline": "Why US stocks are rising today? AI stocks, chipmakers lead Wall Street rebound",
-          "what_happened": "Wall Street's main indexes climbed on Monday as technology and semiconductor shares rebounded from last week's declines. Investors revisited concerns over AI spending and financing ahead of results from Micron and Oracle. Tesla, Amazon, Alphabet, Micron and Broadcom gained, while Nvidia was nearly flat amid funding risks and export-control worries. Healthcare stocks slipped after Bristol Myers Squibb's blood thinner failed a trial, while banks bounced after ten consecutive losing sessions.",
+          "headline": "Sebi demands Rs 10.3 cr from Avadhut Sathe, academy over unregistered advisory services",
+          "what_happened": "Sebi issued recovery notices demanding Rs 10.3 crore from Avadhut Sathe Academy and its founder for unpaid penalties and interest imposed in October. It warned that failure to pay within 15 days could prompt asset sales, bank account attachment, or arrest and detention. Separately, a Mumbai special court took cognisance of alleged non-compliance with Sebi’s earlier order for Rs 546.17 crore in refunds, plus interest, and a two-year market ban.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-today-us-stocks-open-muted-as-ai-sector-seesaws-after-losses/articleshow/136732099.cms",
-          "source_published_at": "2026-12-14T14:39:52+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-demands-rs-10-3-cr-from-avadhut-sathe-academy-over-unregistered-advisory-services/articleshow/136763214.cms",
+          "source_published_at": "2026-12-15T14:51:50+00:00"
         },
         {
-          "headline": "US Stock Market Live: US stocks fall ahead of Oracle results as dollar strengthens",
+          "headline": "US stocks waver as Oracle rally offsets losses in financial and healthcare shares",
+          "what_happened": "Wall Street traded mixed Tuesday as Oracle's 9.4% rally, following an upbeat revenue outlook and $42 billion in contracts with Google and Meta, offset losses in financial and healthcare shares. Technology stocks advanced, while Nvidia fell amid doubts about AI investment returns. November producer prices eased, but services inflation remained a concern.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Economic Times Markets",
+          "source_url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-higher-as-oracle-results-rekindle-ai-trade/articleshow/136762815.cms",
+          "source_published_at": "2026-12-15T14:37:53+00:00"
+        },
+        {
+          "headline": "Sebi proposes uniform dormancy rules for demat, trading accounts",
+          "what_happened": "Sebi proposes extending demat-account dormancy from 12 to 24 months, matching trading accounts. Debit freezes could follow five years of inactivity, while credits remain allowed and investors receive prior notice. Zero-balance demat accounts without linked trading accounts may close after seven inactive years, subject to safeguards. The proposals aim to align classifications, simplify compliance and reduce fraud risks. Public comments are due January 4; depository data will inform the recommendation.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Economic Times Markets",
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-uniform-dormancy-rules-for-demat-trading-accounts/articleshow/136760758.cms",
+          "source_published_at": "2026-12-15T13:29:01+00:00"
+        },
+        {
+          "headline": "US Stock Market Highlights: Dow falls over 700 pts as energy shares slide, Oracle rally fails to lift tech sentiment",
           "what_happened": "Read the original report for details.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-broadcom-micron-marvell-technology-coreweave-anthopic-tesla-rhythm-pharmaceuticals-astrazeneca-ai-stocks-producer-inflation-retail-sales-federal-reserve-interest-rate-treasury-yield-earnings-news-14th-december-2026/liveblog/136729745.cms",
-          "source_published_at": "2026-12-14T13:08:43+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-oracle-nvidia-tesla-microsoft-alphabet-cloudflare-mic-ron-broadcom-ai-stocks-earnings-treasury-yields-federal-reserve-inflation-news-15th-december-2026/liveblog/136760477.cms",
+          "source_published_at": "2026-12-15T13:10:39+00:00"
         },
         {
-          "headline": "Extending equity market hours not a priority for Sebi, focus on improving liquidity:Sources",
-          "what_happened": "SEBI is not prioritising longer equity-market hours, citing ecosystem costs and operational demands for participants. Longer sessions could help investors track global markets, but benefits must be weighed against expenses. Sources warned that extended hours could dilute liquidity, weaken price discovery and raise manipulation risks. Sebi said improving cash-market liquidity remains its immediate priority, although activity doubled in three years.",
+          "headline": "Fed Rate Hike Casts a Shadow on Commodities: What It Means for commodities in 2027",
+          "what_happened": "The US Federal Reserve’s 25-basis-point rate hike and signal of two further increases in 2027 reinforce its inflation-fighting stance. Higher-for-longer rates could strengthen the dollar, lift bond yields and pressure gold, silver, crude oil and industrial metals.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/extending-equity-market-hours-not-a-priority-for-sebi-focus-on-improving-liquiditysources/articleshow/136729151.cms",
-          "source_published_at": "2026-12-14T12:55:07+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/fed-rate-hike-casts-a-shadow-on-commodities-what-it-means-for-commodities-in-2027/articleshow/136759615.cms",
+          "source_published_at": "2026-12-15T12:55:07+00:00"
         },
         {
-          "headline": "Sebi weighs rules for pre-IPO trading platform to ensure they don't become substitute for listing",
-          "what_happened": "Sebi is exploring a pre-IPO trading platform that would complement, not replace, public listings. It is assessing models, including multiple platforms, and expects public consultation after finalizing its framework. The system could make trading transparent during the three-day gap between share allotment and listing, while safeguarding investors, supporting orderly markets, and preventing companies from using it to avoid going public.",
+          "headline": "BlackRock fund to invest additional $162.7 million in India's Aditya Birla Renewables",
+          "what_happened": "Grasim Industries said BlackRock’s infrastructure fund will invest a further 15 billion rupees in Aditya Birla Renewables, while Grasim will contribute another 6 billion rupees, according to a company filing. The funding follows BlackRock Global Infrastructure Partners’ 20-billion-rupee minority investment last year. Aditya Birla Renewables has also agreed to acquire Shell’s Sprng Energy, expanding its portfolio to 9.3 gigawatts as India pursues its 2030 clean-energy goals.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-weighs-rules-for-pre-ipo-trading-platform-to-ensure-they-dont-become-substitute-for-listing/articleshow/136729115.cms",
-          "source_published_at": "2026-12-14T12:53:15+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/blackrock-fund-to-invest-additional-162-7-million-in-indias-aditya-birla-renewables/articleshow/136759136.cms",
+          "source_published_at": "2026-12-15T12:35:18+00:00"
         },
         {
-          "headline": "India bonds gain as inflation print undershoots forecasts",
-          "what_happened": "Indian bonds rallied Monday after November inflation came in below forecasts, easing pressure for aggressive rate hikes. Traders expect the Reserve Bank to tighten by 25 basis points, not 50, over upcoming meetings. The benchmark 2036 bond yield fell nearly 2.5 basis points, and the new issue also declined. Lower oil prices and US Treasury yields lifted sentiment, while a banker sees scope for long-bond buying next month.",
+          "headline": "India 10-year bond yield at 3-week low on lower oil prices, steady Treasury yields",
+          "what_happened": "Indian government bonds rose Tuesday, with benchmark yields easing as crude and Treasury yields softened. Benchmark yield ended at 7.1934%, its lowest in three weeks after shedding six basis points. Brent prices fell amid expected supply surplus, while November inflation reached 6.17%, above RBI's ceiling. The rupee rose 0.2% after India and the United States signed an interim trade agreement.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-gain-as-inflation-print-undershoots-forecasts/articleshow/136728933.cms",
-          "source_published_at": "2026-12-14T12:51:19+00:00"
-        },
-        {
-          "headline": "India-Canada $50 Billion Trade Deal: Which Stocks Stand to Gain the Most?",
-          "what_happened": "Read the original report for details.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/stocks/india-canada-50-billion-trade-deal-which-stocks-stand-to-gain-the-most/videoshow/136728288.cms",
-          "source_published_at": "2026-12-14T12:25:01+00:00"
-        },
-        {
-          "headline": "PI Industries among 13 stocks that hit 52-week low and slipped up to 22% in a month",
-          "what_happened": "Thirteen BSE 500 stocks touched fresh 52-week lows on Monday despite the Sensex closing marginally lower. India Cements, Inox Wind, Kaynes Technology and PI Industries were among the biggest recent losers, declining sharply over the past month.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/pi-industries-among-13-stocks-that-hit-52-week-low-and-slipped-up-to-22-in-a-month/slideshow/136728836.cms",
-          "source_published_at": "2026-12-14T12:08:13+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/bonds/india-10-year-bond-yield-at-3-week-low-on-lower-oil-prices-steady-treasury-yields/articleshow/136759062.cms",
+          "source_published_at": "2026-12-15T12:32:19+00:00"
         }
       ]
     },
@@ -161,76 +161,76 @@
       "category": "Technology & AI",
       "stories": [
         {
-          "headline": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
-          "what_happened": "OpenAI has scrapped its separate \"Work\" mode, bringing more sophisticated agent features directly into regular ChatGPT conversations. For complex tasks, ChatGPT automatically switches to a higher reasoning level or suggests doing so. ChatGPT and Codex will now share a token allowance. Text-only chats in \"Instant\" mode remain unlimited, but higher reasoning levels draw on the shared allowance. The article OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat appeared first on The Decoder .",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "The Decoder",
-          "source_url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
-          "source_published_at": "2026-12-14T19:48:19+00:00"
-        },
-        {
-          "headline": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-          "what_happened": "Skydive allows you to control your computer by speaking to OpenAI's models",
+          "headline": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+          "what_happened": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-          "source_published_at": "2026-12-14T19:38:11+00:00"
+          "source_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "source_published_at": "2026-12-15T23:35:00+00:00"
         },
         {
-          "headline": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-          "what_happened": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-          "source_published_at": "2026-12-14T19:32:28+00:00"
-        },
-        {
-          "headline": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
-          "what_happened": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
-          "source_published_at": "2026-12-14T19:20:57+00:00"
-        },
-        {
-          "headline": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
-          "what_happened": "Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
-          "source_published_at": "2026-12-14T19:13:47+00:00"
-        },
-        {
-          "headline": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-          "what_happened": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
+          "headline": "Gemini’s computer use is now free on Mac",
+          "what_happened": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "The Verge",
-          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-          "source_published_at": "2026-12-14T19:00:00+00:00"
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "source_published_at": "2026-12-15T21:45:14+00:00"
         },
         {
-          "headline": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
-          "what_happened": "Google is turning Gemini into an everyday assistant that can act on its own. The new Gemini agent brings questions, plans, and background tasks into one ongoing conversation, connects to Google apps, and checks in each morning without being asked. The agent is launching in four countries first, while Gemini 4 Live is rolling out worldwide in more than 70 languages. The article Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant appeared first on The Decoder .",
+          "headline": "Nvidia is latest to challenge Jev with its first open weight decision model",
+          "what_happened": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
-          "source_name": "The Decoder",
-          "source_url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
-          "source_published_at": "2026-12-14T18:52:49+00:00"
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+          "source_published_at": "2026-12-15T21:34:10+00:00"
         },
         {
-          "headline": "Apple’s iOS 27.3 update expands Siri AI",
-          "what_happened": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS […]",
+          "headline": "The New York Times reaches AI licensing deal with Google",
+          "what_happened": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement […]",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "The Verge AI",
-          "source_url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-          "source_published_at": "2026-12-14T18:32:19+00:00"
+          "source_url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+          "source_published_at": "2026-12-15T21:09:49+00:00"
+        },
+        {
+          "headline": "A new kind of cyberattack is targeting coding agents",
+          "what_happened": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+          "source_published_at": "2026-12-15T20:49:47+00:00"
+        },
+        {
+          "headline": "Skylight’s latest smart calendars have returned to their best price of the year",
+          "what_happened": "Whether you’re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, the 15-inch model has returned to its all-time low of $269.99 ($50 off) at Amazon, Walmart, and Best Buy. You can also buy it […]",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "The Verge",
+          "source_url": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
+          "source_published_at": "2026-12-15T20:30:00+00:00"
+        },
+        {
+          "headline": "Will a cuter robot get physical AI into homes faster?",
+          "what_happened": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+          "source_published_at": "2026-12-15T20:28:45+00:00"
+        },
+        {
+          "headline": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
+          "what_happened": "Anthropic has twice refused to give the UK Parliament an unredacted copy of METR's safety report. The company declined even to let lawmakers review it in confidence, offering a meeting instead. METR says the redacted passages cover its most important findings about how much progress Anthropic has actually made. The article Anthropic rejects UK Parliament's second request for unredacted AI safety report appeared first on The Decoder .",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "The Decoder",
+          "source_url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
+          "source_published_at": "2026-12-15T19:56:35+00:00"
         }
       ]
     },
@@ -238,76 +238,76 @@
       "category": "Healthcare",
       "stories": [
         {
-          "headline": "Google reviews help uncover hidden risks of monkey bites",
-          "what_happened": "From feeding monkeys on vacation to sharing videos of close encounters with animals at home, people regularly document interactions that may carry a risk of disease transmission, and often without realizing it. Now, researchers have demonstrated how these everyday digital footprints could help scientists identify potentially risky human–animal encounters, map geographical hotspots and improve efforts to anticipate emerging infectious diseases.",
+          "headline": "Regular tree nut intake linked to lower type 2 diabetes risk",
+          "what_happened": "Regularly eating tree nuts, such as walnuts, is associated with particular gut microbes and favorable metabolic activity, which, in turn, are strongly linked to less weight gain and a lower risk of developing type 2 diabetes, finds research published online in the gastroenterology journal Gut. Eight bacterial species associated with nut intake are linked to a favorable metabolic profile in healthy people, the findings indicate.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-google-uncover-hidden-monkey.html",
-          "source_published_at": "2026-12-14T19:40:04+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-regular-tree-nut-intake-linked.html",
+          "source_published_at": "2026-12-15T23:30:08+00:00"
         },
         {
-          "headline": "US cuts to HIV funds could lead to 200,000 AIDS deaths, more cervical cancer in Kenya, analysis finds",
-          "what_happened": "Kenya's high court struck down a bilateral health agreement with the United States this week, a move that threatens to further disrupt access to vital HIV funding in the East African country of more than 57 million people.",
+          "headline": "Doctors warn of the severity of champagne cork injuries amid seasonal festivities",
+          "what_happened": "As seasonal festivities get underway, doctors writing in the journal BMJ Case Reports warn of the severity of injuries caused by errant champagne corks after treating a man struck in the eye by a flying cork, leading to retinal detachment and the attendant risk of permanent vision loss.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-hiv-funds-aids-deaths-cervical.html",
-          "source_published_at": "2026-12-14T19:40:01+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-doctors-severity-champagne-cork-injuries.html",
+          "source_published_at": "2026-12-15T23:30:06+00:00"
         },
         {
-          "headline": "STAT+: Who’s making nine figures in health care, and the hospital scene in GTA 6",
-          "what_happened": "We reveal the highest-paid CEOs in health care, in this week's Health Care Inc. newsletter.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "STAT News",
-          "source_url": "https://www.statnews.com/2026/12/14/health-care-ceo-compensation-humana-medicare-advantage-strategy-health-care-inc/?utm_campaign=rss",
-          "source_published_at": "2026-12-14T19:37:06+00:00"
-        },
-        {
-          "headline": "Food color additives draw new scrutiny for links to high blood pressure and heart disease",
-          "what_happened": "Beyond sugar, salt and fat content, what are the health implications of chemical contaminants from food processing or packaging and color additives in food? Two studies conducted by researchers from Inserm, INRAE, CNAM, Sorbonne Paris Nord University and Paris Cité University, as part of the Nutritional Epidemiology Research Team (Cress-Eren), provide new data.",
+          "headline": "Emergency department visits fall by a quarter on Christmas Day—but the sickest patients still come",
+          "what_happened": "Adult attendances at NHS A&E departments fell by about a quarter on Christmas Day 2024, according to a study of more than 8.7 million visits. The biggest reductions were among walk-in patients and less urgent cases. Emergency ambulance arrivals and the most urgent cases showed no clear change.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-food-additives-scrutiny-links-high.html",
-          "source_published_at": "2026-12-14T19:20:08+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-emergency-department-fall-quarter-christmas.html",
+          "source_published_at": "2026-12-15T23:30:01+00:00"
         },
         {
-          "headline": "How Lyme disease evades the immune system—and why it matters",
-          "what_happened": "Lyme disease is the most common tick-borne infection in the Northern Hemisphere. While most cases are caught early and can be treated with antibiotics, a long-term or recurring infection can cause severe neurological, cardiovascular, arthritic and dermatologic symptoms ranging from facial palsy to heart palpitations to long-term cognitive difficulties.",
+          "headline": "Circumstances may limit farm families' ability to keep their children safe",
+          "what_happened": "Across the U.S., roughly 33 children are seriously injured in agriculture-related incidents every day, and one child dies about every three days, according to the National Children's Center for Rural and Agricultural Health and Safety. In Pennsylvania, six children have died on farms this year. Safety practices have been developed over the years, but many farm families have yet to adopt them, according to a team at Penn State that investigated why. The reasons, the researchers found, are often beyond the families' control—but the families want help.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-lyme-disease-evades-immune.html",
-          "source_published_at": "2026-12-14T19:20:03+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-circumstances-limit-farm-families-ability.html",
+          "source_published_at": "2026-12-15T23:20:08+00:00"
         },
         {
-          "headline": "Wearable patch could help detect heat-related kidney injury in outdoor workers",
-          "what_happened": "As heat-related kidney injury affects outdoor workers at 30 times the national average, Emory University researchers have helped develop a wearable patch to identify renal damage before health complications occur.",
+          "headline": "A newly identified group of cells may take over brown fat renewal in adulthood",
+          "what_happened": "Brown fat, a specialized tissue that burns calories to produce heat in cold conditions, plays an important role in metabolism. But as people age, brown fat tends to shrink and become less active. How the body replenishes and maintains this tissue throughout life has remained unclear.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-wearable-patch-kidney-injury-outdoor.html",
-          "source_published_at": "2026-12-14T19:00:08+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-newly-group-cells-brown-fat.html",
+          "source_published_at": "2026-12-15T23:20:06+00:00"
         },
         {
-          "headline": "When drugs hurt patients, whose responsibility is it? Going over risks and benefits is only one step",
-          "what_happened": "In a video often used to teach physicians how to discuss end-of-life issues with patients, a doctor gets frustrated with a patient. The patient does not see his prospects the way his doctor does. You can tell the doctor figures his patient did not understand what he explained about the low odds that further treatment would bring him relief. He reiterates that the patient will need an oxygen tank and will experience other burdens.",
+          "headline": "WellTheory and Rightway Partner for Autoimmune Care Support",
+          "what_happened": "Through a new partnership, Rightway employer clients can provide WellTheory’s 12-month virtual care program through their benefits ecosystem. The post WellTheory and Rightway Partner for Autoimmune Care Support appeared first on MedCity News .",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "MedCity News",
+          "source_url": "https://medcitynews.com/2026/12/welltheory-and-rightway-partner-for-autoimmune-care-support/",
+          "source_published_at": "2026-12-15T23:16:58+00:00"
+        },
+        {
+          "headline": "Harmful fats released during inflammation may damage insulin-producing cells in type 1 diabetes",
+          "what_happened": "In a healthy metabolism, glucose is the body's main source of energy. After a meal, blood sugar levels rise and the pancreas releases insulin. The hormone acts like a \"key\": It enables glucose to pass from the blood into the body's cells, where it is used to produce energy.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-drugs-patients-responsibility-benefits.html",
-          "source_published_at": "2026-12-14T19:00:04+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-fats-inflammation-insulin-cells-diabetes.html",
+          "source_published_at": "2026-12-15T23:00:09+00:00"
         },
         {
-          "headline": "Touching grass for just five minutes might help relieve stress",
-          "what_happened": "How do you like to de-stress? Perhaps with a good book in a quiet corner, a long soak in a warm bath or a leisurely walk in the park. Another way to unwind and ease anxiety could be to simply touch grass. A new study published in the Journal of Behavior Therapy and Experimental Psychiatry reports that placing the palm of your hand on grass for just five minutes may help lower blood pressure and promote feelings of calm and relaxation.",
+          "headline": "DNA repeats reveal a missing step in the genetic origins of Friedreich ataxia",
+          "what_happened": "Researchers at the University of Oklahoma have identified genetic changes that help explain how Friedreich ataxia, a rare inherited neurological disorder, developed and why it is much more common among people with certain ancestral backgrounds.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-grass-minutes-relieve-stress.html",
-          "source_published_at": "2026-12-14T18:50:01+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-dna-reveal-genetic-friedreich-ataxia.html",
+          "source_published_at": "2026-12-15T23:00:06+00:00"
         }
       ]
     },
@@ -315,76 +315,76 @@
       "category": "Crypto Watch",
       "stories": [
         {
-          "headline": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
-          "what_happened": "The firm added 7,578 ETH to reach 4.99% of supply, leaving it within a week's buy of the 5% cap Tom Lee has vowed to stop at—even as a falling ETH price shrinks the dollar value of its hoard.",
+          "headline": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
+          "what_happened": "The popular streamer is building a Roblox game by yelling at AI agents, threatening to fire them, and throwing money at them. Welcome to rage coding.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Decrypt",
-          "source_url": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
-          "source_published_at": "2026-12-14T19:36:04+00:00"
+          "source_url": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
+          "source_published_at": "2026-12-15T22:32:00+00:00"
         },
         {
-          "headline": "Dario Amodei Consults His Horse on Big Decisions, and the Internet Is Having a Field Day",
-          "what_happened": "Anthropic’s CEO told TIME that he talks through big decisions with his horse. Calypso now has a parody account with tens of thousands of followers and a thriving meme ecosystem.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Decrypt",
-          "source_url": "https://decrypt.co/385085/dario-amodei-consults-horse-big-decisions-internet-having-field-day",
-          "source_published_at": "2026-12-14T19:09:41+00:00"
-        },
-        {
-          "headline": "Drift’s $150M recovery plan falls apart as successor exchange shuts down",
-          "what_happened": "The decentralized exchange, relaunched as Velocity, is shutting down after failing to generate enough trading revenue to unlock recovery funding from Tether and other partners.",
+          "headline": "Here’s what happened in crypto today",
+          "what_happened": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Cointelegraph",
-          "source_url": "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source_published_at": "2026-12-14T18:18:19+00:00"
+          "source_url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_published_at": "2026-12-15T22:31:49+00:00"
         },
         {
-          "headline": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
-          "what_happened": "The hardware wallet maker disclosed two more sets of leaked customer records, some dating back to 2021, as third-party security incidents continue to plague the crypto self-custody industry.",
+          "headline": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
+          "what_happened": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Decrypt",
-          "source_url": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
-          "source_published_at": "2026-12-14T17:46:03+00:00"
+          "source_name": "Cointelegraph",
+          "source_url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_published_at": "2026-12-15T22:02:20+00:00"
         },
         {
-          "headline": "Jack Mallers pushes back against freezing Satoshi’s bitcoin: ‘We do not confiscate people’s property’",
-          "what_happened": "Mallers warned that compromising property rights would make Bitcoin (BTC) forever irrelevant to the world.",
+          "headline": "DOJ charges alleged facilitator of multimillion-dollar crypto scam center in Myanmar",
+          "what_happened": "The U.S. also sanctioned Laos Mobile for allegedly providing internet services to crypto scam centers.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "The Block",
-          "source_url": "https://www.theblock.co/news/ecosystems/2026-12-14-jack-mallers-pushes-back-against-freezing-satoshi-bitcoin-we-do-not-confiscate-peoples-property-455324",
-          "source_published_at": "2026-12-14T17:40:15+00:00"
+          "source_url": "https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701",
+          "source_published_at": "2026-12-15T21:56:53+00:00"
         },
         {
-          "headline": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-          "what_happened": "Bitcoin fell 1.4% on Monday after ending a nine-week losing streak, while US stocks moved higher and crypto liquidations topped $177 million.",
+          "headline": "WisdomTree secures SEC relief for tokenized ETF shares",
+          "what_happened": "The regulatory relief could open new trading and settlement channels for the $16 trillion US ETF industry without requiring issuers to create separate funds.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Cointelegraph",
-          "source_url": "https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source_published_at": "2026-12-14T17:27:42+00:00"
+          "source_url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_published_at": "2026-12-15T21:47:40+00:00"
         },
         {
-          "headline": "Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
-          "what_happened": "The MetaMask CEO told Decrypt that machine intelligence will make crypto usable for the next billion users, starting with its own wallet.",
+          "headline": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
+          "what_happened": "Risk adviser LlamaRisk wants to halt new borrowing of four tokens, including LINK and GNO, across several Aave markets to limit exposure to bad debt.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Cointelegraph",
+          "source_url": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_published_at": "2026-12-15T21:10:26+00:00"
+        },
+        {
+          "headline": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
+          "what_happened": "The Zcash Foundation released Zebra 8.0.0, setting the stage for Thursday's network upgrade, which introduces quantum-resistant signatures for transparent payments and begins retiring the cryptocurrency's older Sapling shielded privacy pool.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Decrypt",
-          "source_url": "https://decrypt.co/385064/joe-lubin-says-youll-soon-be-talking-to-your-metamask-as-ai-becomes-cryptos-ui",
-          "source_published_at": "2026-12-14T17:21:18+00:00"
+          "source_url": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
+          "source_published_at": "2026-12-15T20:46:03+00:00"
         },
         {
-          "headline": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
-          "what_happened": "Researchers uncovered an AI-assisted hacking campaign targeting dozens of U.S. government agencies, days after Microsoft released a patch for the vulnerability.",
+          "headline": "Bank of England lays out final terms for sterling stablecoins",
+          "what_happened": "Stablecoin issuers would gain access to central bank liquidity but face a $51.3 billion issuance cap and restrictions on income from reserves.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Decrypt",
-          "source_url": "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government",
-          "source_published_at": "2026-12-14T17:06:54+00:00"
+          "source_name": "Cointelegraph",
+          "source_url": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_published_at": "2026-12-15T20:44:48+00:00"
         }
       ],
       "watchlist": [
