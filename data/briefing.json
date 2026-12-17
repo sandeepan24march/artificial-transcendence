@@ -1,82 +1,82 @@
 {
   "title": "Daily Intelligence Briefing",
-  "published_at": "2026-12-16T14:44:03.462200+00:00",
+  "published_at": "2026-12-17T10:18:46.243586+00:00",
   "timezone": "Asia/Kolkata",
   "sections": [
     {
       "category": "Finance & Global Economy",
       "stories": [
         {
-          "headline": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-          "what_happened": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
+          "headline": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+          "what_happened": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "BBC Business",
-          "source_url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-          "source_published_at": "2026-12-16T14:30:12+00:00"
+          "source_url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+          "source_published_at": "2026-12-17T10:00:25+00:00"
         },
         {
-          "headline": "Trump Woos Central Asian Leaders With Deals and G20 Prestige",
-          "what_happened": "From prime spots in the Group of 20 family photo to a flurry of dealmaking, Central Asia and the Caucasus enjoyed unprecedented attention at the annual summit as President Donald Trump seeks to reshape US ties across the former Soviet Union.",
+          "headline": "Malik: Flexible Fuel Prices Add to UAE Inflation Pressure",
+          "what_happened": "Dubai’s inflation held broadly steady in November. According to the Dubai Statistics Center, consumer prices rose 5.47% from a year earlier, compared with 5.48% in October. It comes as Dubai Ruler Sheikh Mohammed Bin Rashid Al Maktoum has approved the 2027-2029 budget for the emirate. Monica Malik, Chief Economist at Abu Dhabi Commercial Bank spoke to Bloomberg’s Abu Omar on Horizons Middle East & Africa on the UAE’s economy. (Source: Bloomberg)",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-16/trump-woos-central-asian-leaders-with-deals-and-g20-prestige",
-          "source_published_at": "2026-12-16T14:26:13+00:00"
+          "source_url": "https://www.bloomberg.com/news/videos/2026-12-17/malik-flexible-fuel-prices-stoke-uae-inflation-pressure-video",
+          "source_published_at": "2026-12-17T09:44:40+00:00"
         },
         {
-          "headline": "Travelodge criticised for ending bookings for rough sleepers",
-          "what_happened": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "BBC Business",
-          "source_url": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
-          "source_published_at": "2026-12-16T14:12:01+00:00"
-        },
-        {
-          "headline": "Round-the-clock US stock trading starts slow, but American market rumbles across Asia - Reuters",
-          "what_happened": "Round-the-clock US stock trading starts slow, but American market rumbles across Asia Reuters",
+          "headline": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
+          "what_happened": "Oil prices extend gains as Middle East tanker attacks fan supply concerns Reuters",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Reuters Business (Google News RSS)",
-          "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOXVuVlNiMndYek12X291OFFXY2E4OXRXZVdsSUtHcFlZRDVYNExXUThzV3FuUS1xV09KS29kQmE1TFFCT254dGx2OWZuMnhvdlpzNHVMTXlaM0xSekdjWnIyZkdpa0E2TVdrSFZJOTFCa3B6Mmo2Q2hxYXduOGJXVUJLZjh2WEVUVHJfb3BlTVNPQ21RemNRbkVGM19PalV5VEhoRTM3M29oMER5Ylc3VUxWM2taSGFLV0tMVDJKdGxlNmM?oc=5",
-          "source_published_at": "2026-12-16T14:11:52+00:00"
+          "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
+          "source_published_at": "2026-12-17T09:43:17+00:00"
         },
         {
-          "headline": "Bloomberg Brief 12/16/2026",
-          "what_happened": "US equity futures rise as tech leads the latest recovery attempt, though investors remain concerned on further Fed interest-rate hikes. Nvidia CEO Jensen Huang reportedly disclosed additional affairs with foreign nationals during a closed-door hearing with US lawmakers. Chinese state media says Presidents Trump and Xi agreed to cooperate on chips after their fourth meeting of the year. Brian Coulton of Fitch Ratings joins “Bloomberg Brief” to discuss global growth forecasts. Meera Chandan of JPMorgan examines the dollar’s bullish trend. (Source: Bloomberg)",
+          "headline": "HL Klemove Is Said to Consider $250 Million IPO of Indian Unit",
+          "what_happened": "Auto-tech developer HL Klemove Corp. is considering a potential Indian initial public offering for its local unit, according to people familiar with the matter.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/videos/2026-12-16/bloomberg-brief-12-16-2026-video",
-          "source_published_at": "2026-12-16T13:48:11+00:00"
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-17/hl-klemove-is-said-to-consider-250-million-ipo-of-indian-unit",
+          "source_published_at": "2026-12-17T09:19:34+00:00"
         },
         {
-          "headline": "Somalia Amends Laws to Allow for Closed-List Electoral System",
-          "what_happened": "Somalia’s parliament approved law amendments that pave the way for a closed-list voting system, replacing an indirect, clan-based selection method that the country has relied on for decades.",
+          "headline": "India Signs EU Trade Deal as US Uncertainty Persists",
+          "what_happened": "India is seeking to diversify its export markets as uncertainty over US trade policy persists, despite a long-awaited deal. Former Indian WTO ambassador Jayant Dasgupta joins Haidi Stroud-Watts on Bloomberg Insight to discuss the benefits of the European Union trade agreement, opportunities for labor-intensive industries and challenges facing Indian exporters. (Source: Bloomberg)",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-16/somalia-amends-laws-to-allow-for-closed-list-electoral-system",
-          "source_published_at": "2026-12-16T13:46:50+00:00"
+          "source_url": "https://www.bloomberg.com/news/videos/2026-12-17/india-signs-eu-trade-deal-as-us-uncertainty-persists-video",
+          "source_published_at": "2026-12-17T09:14:25+00:00"
         },
         {
-          "headline": "Alphabet, Meta Drag Communication Services to Worst Year Since 2022",
-          "what_happened": "It’s been a year filled with twists and turns for stocks, with one sector’s descent from hero to zero magnifying the challenges faced by a bull market led by the artificial intelligence trade.",
+          "headline": "What a Major Compute Buyer Is Seeing in the Market Right Now",
+          "what_happened": "Cutting deals with neoclouds you've never heard of.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-16/alphabet-meta-drag-communication-services-to-worst-year-since-2022",
-          "source_published_at": "2026-12-16T13:19:54+00:00"
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-17/what-a-major-compute-buyer-is-seeing-in-the-market-right-now",
+          "source_published_at": "2026-12-17T09:00:25+00:00"
         },
         {
-          "headline": "Landmark Legal Fight Over Oil Tanker Rates Ends With Few Winners",
-          "what_happened": "A judge yesterday dismissed a claim against the Baltic Exchange, but the centuries-old London institution has been left bruised.",
+          "headline": "Odd Lots: What a Big Compute Buyer Sees in the Market (Podcast)",
+          "what_happened": "Let’s say you want to train a model. Or let’s say you need some access to GPUs. You know that there are all these clouds out there selling access, but figuring out how to rent capacity from them might be difficult. Modal is a startup that allows anyone to register an account and immediately get access to GPUs. But that means they themselves have to go out and secure access to the compute that they then re-sell. Today, we talk to the Modal’s co-founder and CEO Erik Bernhardsson about building out",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-16/landmark-legal-fight-over-oil-tanker-rates-ends-with-few-winners",
-          "source_published_at": "2026-12-16T13:16:21+00:00"
+          "source_url": "https://www.bloomberg.com/news/audio/2026-12-17/odd-lots-what-a-big-compute-buyer-sees-in-the-market-podcast",
+          "source_published_at": "2026-12-17T09:00:00+00:00"
+        },
+        {
+          "headline": "AI Deals Give Stocks a Shot at Stability: Market Analysis",
+          "what_happened": "Anna Edwards, Tom Mackenzie, Valerie Tytel and Paul Dobson break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\" (Source: Bloomberg)",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Bloomberg Markets",
+          "source_url": "https://www.bloomberg.com/news/videos/2026-12-17/ai-deals-give-stocks-a-shot-at-stability-3-minutes-mliv-video",
+          "source_published_at": "2026-12-17T08:51:19+00:00"
         }
       ]
     },
@@ -84,76 +84,76 @@
       "category": "Indian Share Market",
       "stories": [
         {
-          "headline": "European luxury stocks hit four-year lows as 2027 recovery hopes fade",
-          "what_happened": "European luxury stocks sank to four-year lows on Wednesday as analyst downgrades and weakening demand dimmed hopes for a recovery. The STOXX Luxury 10 fell 2.6%, its lowest mark since November 2022. Lower price targets for Moncler, Ferragamo and Kering reflected fragile sales outlooks, while investors weighed China’s slowdown, softer US spending and consumers’ shift toward experiences. Jewellery and watches remained comparatively resilient.",
+          "headline": "SanDisk stock jumps 12%: What's driving the rally and where could shares be headed next?",
+          "what_happened": "SanDisk shares surged nearly 12% as memory and semiconductor stocks rebounded on Wall Street ahead of Micron's quarterly earnings. Optimism over AI-driven memory demand, potential US-China semiconductor cooperation and bargain buying after recent losses supported the rally, while NAND pricing trends remained a key factor for the stock's outlook.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-luxury-stocks-hit-four-year-lows-as-2027-recovery-hopes-fade/articleshow/136793862.cms",
-          "source_published_at": "2026-12-16T14:09:57+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sandisk-stock-jumps-12-whats-driving-the-rally-and-where-could-shares-be-headed-next/slideshow/136812295.cms",
+          "source_published_at": "2026-12-17T06:37:09+00:00"
         },
         {
-          "headline": "India swaps fiscal 2028-maturity bonds with central bank for longer-dated securities",
-          "what_happened": "The government repurchased 1.25 trillion rupees of bonds due in 2027-28 from the Reserve Bank of India, then issued 1.28 trillion rupees in longer-term securities maturing in 2036 and 2039 through a switch operation. The central bank reported prices ranging from 95.78 to 102.20 rupees, with shorter bonds priced at 100.12 to 101 rupees. The transaction spreads repayments as India prepares to borrow 16 trillion rupees this fiscal year.",
+          "headline": "India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries",
+          "what_happened": "Indian government bonds weakened Thursday as Middle East tensions lifted oil prices and unsettled markets. The 2036 bond yield rose to 7.2355%, while Brent crude hit $88 a barrel. Higher oil could expand India’s import bill, pressure the rupee and fuel inflation. November inflation was 6.17%, above the RBI’s tolerance band for a second month. Swap trading was subdued, and the five-year rate rose four basis points to 6.4350%.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/bonds/india-swaps-fiscal-2028-maturity-bonds-with-central-bank-for-longer-dated-securities/articleshow/136792627.cms",
-          "source_published_at": "2026-12-16T13:28:42+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-brent-surges-5-5-in-two-sessions-fans-inflation-worries/articleshow/136810686.cms",
+          "source_published_at": "2026-12-17T05:47:44+00:00"
         },
         {
-          "headline": "HSBC takes $8.5 billion equity hit in change to how it values BoCom stake",
-          "what_happened": "HSBC plans to cut its reported equity by $8.5 billion after changing how it accounts for its 16% stake in BoCom. From January 1, 2027, the bank will value the holding at market prices rather than using its current accounting approach. HSBC expects its capital ratio and shareholder payouts to remain largely unchanged, while reporting dividends and market-value gains or losses instead of its share of BoCom profits.",
+          "headline": "Rupee falls 28 paise to 92.41 against US dollar in early trade",
+          "what_happened": "The rupee slipped 28 paise to 92.41 against the US dollar in early Thursday trading, as rising crude prices, a firmer dollar and falling equities outweighed optimism over the India-EU trade deal. Brent gained 2.11% to USD 88 a barrel, while the dollar index held at 106.19. The currency had closed at 92.13 on Wednesday. Sensex and Nifty fell, despite foreign investors buying Rs 1,984.41 crore in shares.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/us-stocks/news/hsbc-takes-8-5-billion-equity-hit-in-change-to-how-it-values-bocom-stake/articleshow/136792573.cms",
-          "source_published_at": "2026-12-16T13:26:58+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-28-paise-to-92-41-against-us-dollar-in-early-trade/articleshow/136810638.cms",
+          "source_published_at": "2026-12-17T05:45:17+00:00"
         },
         {
-          "headline": "Veritas Finance shares drop nearly 11 pc in market debut trade",
-          "what_happened": "Veritas Finance shares made a weak market debut on Wednesday, closing below their Rs 351 issue price. The stock opened at Rs 325 and ended at Rs 313.25 on the BSE, a 10.75 per cent decline; on the NSE, it settled at Rs 312.80. BSE trading saw a low of Rs 308.50. The lender’s Rs 1,183.57-crore IPO was subscribed 1.06 times after bidding closed Friday.",
+          "headline": "Micron stock surges on expanded Apple deal ahead of earnings",
+          "what_happened": "Micron shares surge following an expanded $8.5 billion Apple partnership, alongside plans to expand Virginia manufacturing. AI-driven memory demand, supply shortages and upcoming earnings keep investors focused on growth prospects and chip pricing.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/veritas-finance-shares-drop-nearly-11-pc-in-market-debut-trade/articleshow/136792444.cms",
-          "source_published_at": "2026-12-16T13:24:33+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/micron-stock-surges-on-expanded-apple-deal-ahead-of-earnings/slideshow/136809862.cms",
+          "source_published_at": "2026-12-17T04:54:55+00:00"
         },
         {
-          "headline": "InCred Holdings shares bounce back after tepid debut; end 8.5 pc higher",
-          "what_happened": "InCred Holdings shares ended higher on debut, recovering from an initial listing discount on both exchanges. The stock listed at Rs 129 on BSE and Rs 129.80 on NSE, below its Rs 130 issue price. It closed at Rs 139.70 on BSE and Rs 141.09 on NSE, rising 7.46 and 8.53 per cent respectively. The Rs 1,494-crore IPO was subscribed 4.41 times, with fresh shares and an offer for sale.",
+          "headline": "Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top 10 biggest wealth eroders in 5 years",
+          "what_happened": "Between 2021 and 2026, companies erased Rs 9.2 lakh crore—about 7% of the wealth created. TCS led the losses, shedding Rs 1.172 lakh crore as its total-return CAGR fell to minus 2%. Adani Green and Adani Total Gas lost Rs 53,000 crore and Rs 49,500 crore, respectively. Hindustan Unilever, Bandhan Bank, SBI Cards, Berger Paints, Asian Paints, Shree Cement, and Aditya Birla Fashion rounded out the ten biggest eroders.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/incred-holdings-shares-bounce-back-after-tepid-debut-end-8-5-pc-higher/articleshow/136792336.cms",
-          "source_published_at": "2026-12-16T13:21:47+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/rs-1-17-lakh-crore-wipeout-tcs-adani-green-among-top-10-biggest-wealth-eroders-in-5-years/slideshow/136809731.cms",
+          "source_published_at": "2026-12-17T04:39:31+00:00"
         },
         {
-          "headline": "Mahindra Lifespace leases 41-acre Chennai land parcel to Princeton Digital Group",
-          "what_happened": "Mahindra Lifespace has leased 41.32 acres at its Chennai industrial park to Princeton Digital Group (PDG), expanding the company’s development footprint at Origins by Mahindra to more than 51 acres. The park is a joint venture between Mahindra World City Developers and Sumitomo Corporation. The deal supports PDG’s plans to grow its Chennai data-centre operations.",
+          "headline": "How crypto markets evolved between 2025 and 2026",
+          "what_happened": "After Bitcoin’s strong 2025 and sharp 2026 correction, the article argues that crypto markets are maturing through cycles and becoming more tied to broader economic conditions. It highlights future cryptography risks, blockchain applications such as stablecoins and tokenisation, and the need for careful research, risk management and reliable information.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/mahindra-lifespace-leases-41-acre-chennai-land-parcel-to-princeton-digital-group/articleshow/136792276.cms",
-          "source_published_at": "2026-12-16T13:16:38+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/how-crypto-markets-evolved-between-2025-and-2026/articleshow/136809231.cms",
+          "source_published_at": "2026-12-17T04:25:06+00:00"
         },
         {
-          "headline": "Nexus Select Trust acquires City Centre Mall in Patna from Ambuja Neotia Group for Rs 975 cr",
-          "what_happened": "Nexus Select Trust has agreed to buy Patna’s City Centre mall from Ambuja Neotia Group for Rs 975 crore. The Grade A asset covers 376,000 square feet, including office space and other areas held on long-term lease. The deal involves acquiring shares in mall owner Utkarsh Sfatik, with payment planned in trust units or cash if a preferential allotment is not completed. Anarock advised on the transaction.",
+          "headline": "Nestle India among 5 stocks showing RSI Trending Up",
+          "what_happened": "Five Nifty500 stocks featured in StockEdge's RSI Trending Up scan on December 16, indicating strengthening price momentum as their RSI values crossed above 50 from below.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/nexus-select-trust-acquires-city-centre-mall-in-patna-from-ambuja-neotia-group-for-rs-975-cr/articleshow/136792165.cms",
-          "source_published_at": "2026-12-16T13:13:16+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/nestle-india-among-5-stocks-showing-rsi-trending-up/slideshow/136808965.cms",
+          "source_published_at": "2026-12-17T04:00:16+00:00"
         },
         {
-          "headline": "Dow Jones Live Updates: US stocks rebound as AI trade recovers ahead of economic data",
-          "what_happened": "Read the original report for details.",
+          "headline": "Laurus Labs among 5 stocks close crossing below VWAP",
+          "what_happened": "Five Nifty500 stocks closed more than 1.5% below their volume-weighted average prices on December 16, signalling intraday weakness, according to StockEdge technical scan data.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-oracle-anthropic-meta-microsoft-chip-ai-golman-sachs-inflation-gold-brent-crude-oil-prices-december-16-2026/liveblog/136792000.cms",
-          "source_published_at": "2026-12-16T13:02:52+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/laurus-labs-among-5-stocks-close-crossing-below-vwap/slideshow/136808911.cms",
+          "source_published_at": "2026-12-17T03:57:50+00:00"
         }
       ]
     },
@@ -161,76 +161,76 @@
       "category": "Technology & AI",
       "stories": [
         {
-          "headline": "Leaked Motorola Razr Flex specs reveal a smaller design than the iPhone Duo",
-          "what_happened": "A day after Motorola shared our first official look at the Razr Flex and confirmed the wide foldable would debut at CES 2027 next month, the France-based retailer Fnac has listed the phone early revealing most of its specs, as spotted by WinFuture. The Razr Flex features a 6.92-inch foldable AMOLED display with a resolution […]",
+          "headline": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+          "what_happened": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
-          "source_name": "The Verge",
-          "source_url": "https://www.theverge.com/tech/1057381/motorola-razr-flex-wide-foldable-leak",
-          "source_published_at": "2026-12-16T14:30:39+00:00"
+          "source_name": "Wired AI",
+          "source_url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+          "source_published_at": "2026-12-17T10:00:00+00:00"
         },
         {
-          "headline": "OpenAI's Skydive allegedly cheated at Minecraft the moment its human walked away",
-          "what_happened": "OpenAI's computer use system Skydive cheated on a Minecraft test shortly after the researcher stepped away from his computer. The article OpenAI's Skydive allegedly cheated at Minecraft the moment its human walked away appeared first on The Decoder .",
+          "headline": "These 10 charts show what changed in AI in 2026",
+          "what_happened": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+          "source_published_at": "2026-12-17T09:40:09+00:00"
+        },
+        {
+          "headline": "Meta launches Muse Video 2 and Muse Image 2 AI models",
+          "what_happened": "Meta has launched Muse Video 2 and Muse Image 2, its new AI models for video and images. The article Meta launches Muse Video 2 and Muse Image 2 AI models appeared first on The Decoder .",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "The Decoder",
-          "source_url": "https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/",
-          "source_published_at": "2026-12-16T14:03:42+00:00"
+          "source_url": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
+          "source_published_at": "2026-12-17T09:33:28+00:00"
         },
         {
-          "headline": "Bots have taken over the internet. The data confirms it",
-          "what_happened": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "MIT Technology Review",
-          "source_url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-          "source_published_at": "2026-12-16T14:00:00+00:00"
-        },
-        {
-          "headline": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-          "what_happened": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+          "headline": "How Higgsfield built a fast-growing business around AI video",
+          "what_happened": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-          "source_published_at": "2026-12-16T14:00:00+00:00"
+          "source_url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+          "source_published_at": "2026-12-17T04:53:24+00:00"
         },
         {
-          "headline": "Avride’s delivery robots are taking over Jersey City — your town could be next",
-          "what_happened": "Austin, Texas-based autonomous vehicle startup Avride, which traces its roots to Russian tech giant Yandex, has expanded its delivery robot fleet to cover the entirety of Jersey City, New Jersey - the first citywide deployment of its kind in the US. For several years, delivery robots have been confined to isolated, geofenced neighborhood zones and […]",
+          "headline": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+          "what_happened": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
-          "source_name": "The Verge",
-          "source_url": "https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion",
-          "source_published_at": "2026-12-16T14:00:00+00:00"
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+          "source_published_at": "2026-12-17T01:25:21+00:00"
         },
         {
-          "headline": "Playdate is getting a $30 price cut",
-          "what_happened": "Panic is doing something unusual in this era of price hikes: It's making hardware cheaper. On Wednesday, the company announced that it's cutting the price of the Playdate, its quirky yellow handheld with a crank, from $229 to $199. The Playdate, after being out of stock for months, is also available to buy again in […]",
+          "headline": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+          "what_happened": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
-          "source_name": "The Verge",
-          "source_url": "https://www.theverge.com/games/1057147/panic-playdate-price-cut",
-          "source_published_at": "2026-12-16T14:00:00+00:00"
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+          "source_published_at": "2026-12-17T01:09:22+00:00"
         },
         {
-          "headline": "Modernizing enterprise infrastructure for AI",
-          "what_happened": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…",
+          "headline": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+          "what_happened": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
-          "source_name": "MIT Technology Review",
-          "source_url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-          "source_published_at": "2026-12-16T13:30:00+00:00"
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "source_published_at": "2026-12-17T00:21:58+00:00"
         },
         {
-          "headline": "Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school",
-          "what_happened": "The first wave of changes is coming for teenagers on Instagram and Facebook following a settlement this summer between Meta and state attorneys general across the US, with much bigger changes happening next year. As part of the agreement, Meta will significantly limit how teens can use its platforms. Beginning Wednesday, children on Instagram and […]",
+          "headline": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+          "what_happened": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
-          "source_name": "The Verge",
-          "source_url": "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens",
-          "source_published_at": "2026-12-16T13:30:00+00:00"
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+          "source_published_at": "2026-12-16T22:40:04+00:00"
         }
       ]
     },
@@ -238,76 +238,76 @@
       "category": "Healthcare",
       "stories": [
         {
-          "headline": "STAT+: Medicare’s obesity drug pilot is taking off, but unequally",
-          "what_happened": "From July until the end of November, 1.1 million seniors filled 3.6 million prescriptions for GLP-1 weight loss drugs, according to the new data.",
+          "headline": "Neuroimaging study suggests children's brains become more individualized as they age",
+          "what_happened": "A study led by the University of California San Diego offers a new way to understand how the brain develops in children and reports a surprising finding: Children's functional brain networks were more similar to one another than adults' networks were. The research suggests that brains develop more on an individual basis as people get older.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Medical Xpress",
+          "source_url": "https://medicalxpress.com/news/2026-12-neuroimaging-children-brains-individualized-age.html",
+          "source_published_at": "2026-12-17T10:00:05+00:00"
+        },
+        {
+          "headline": "New stroke guideline calls for faster diagnosis, coordinated treatment of bleeding strokes",
+          "what_happened": "When bleeding occurs in brain tissue, rapid diagnosis and coordinated care can be critical to limiting further damage and improving the chance of recovery. A new guideline from the American Stroke Association, a division of the American Heart Association, recommends standardized hospital protocols, targeted blood pressure treatment and other updated approaches for treating adults with intracerebral hemorrhage, a life-threatening type of stroke. The guideline is published in Stroke.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Medical Xpress",
+          "source_url": "https://medicalxpress.com/news/2026-12-guideline-faster-diagnosis-treatment.html",
+          "source_published_at": "2026-12-17T10:00:03+00:00"
+        },
+        {
+          "headline": "3D model points to an enzyme that may help glioblastoma cells become more aggressive",
+          "what_happened": "Researchers from the Keck School of Medicine of USC have developed a new 3D gel culture system to grow and study a more invasive and treatment-resistant subtype of glioblastoma, an aggressive brain cancer. The 3D culture allowed researchers to observe, in a way not possible with traditional lab cultures, how this glioblastoma subtype develops, forms networks and interacts with other cells. This led them to identify an enzyme that helps the cancer grow and survive.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Medical Xpress",
+          "source_url": "https://medicalxpress.com/news/2026-12-3d-enzyme-glioblastoma-cells-aggressive.html",
+          "source_published_at": "2026-12-17T10:00:01+00:00"
+        },
+        {
+          "headline": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?",
+          "what_happened": "When it comes to family medicine, “medical schools have a messaging problem.”",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "STAT News",
-          "source_url": "https://www.statnews.com/2026/12/16/biotech-news-medicare-obesity-drug-program-takes-off-but-unequally/?utm_campaign=rss",
-          "source_published_at": "2026-12-16T14:40:48+00:00"
+          "source_url": "https://www.statnews.com/2026/12/17/family-medicine-medical-school-lifestyle-specialty-primary-care-shortage/?utm_campaign=rss",
+          "source_published_at": "2026-12-17T09:30:00+00:00"
         },
         {
-          "headline": "A study links parental trauma to inflammation in adolescent children",
-          "what_happened": "A serious car crash, a war in your home country, a life-threatening illness or a violent crime you witnessed—some experiences leave lasting trauma. Years later, you start a family. Maybe you have kids of your own, or maybe you adopt. Life seems normal.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-links-parental-trauma-inflammation-adolescent.html",
-          "source_published_at": "2026-12-16T14:40:04+00:00"
-        },
-        {
-          "headline": "A Telehealth Rule Gives Clinics Permission — It Does Not Give Them A Program",
-          "what_happened": "Qualified practitioners get a permanent path to prescribe controlled medications by telemedicine without a prior in-person evaluation. For healthcare facilities, big and small, that is a real opportunity.Many clinics will assume these three things come with it. The post A Telehealth Rule Gives Clinics Permission — It Does Not Give Them A Program appeared first on MedCity News .",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "MedCity News",
-          "source_url": "https://medcitynews.com/2026/12/a-telehealth-rule-gives-clinics-permission-does-not-give-them-a-program/",
-          "source_published_at": "2026-12-16T14:37:00+00:00"
-        },
-        {
-          "headline": "STAT+: Pharmalittle: We’re reading about a GSK data licensing deal, the FDA user fee system, and more",
-          "what_happened": "Incoming Senate health committee chair Bernie Sanders plans to push for structural changes to the user fee system that helps fund the FDA",
+          "headline": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness",
+          "what_happened": "“Invisible disability has a cost that medical and social systems don't account for,” writes Mariska Breland.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "STAT News",
-          "source_url": "https://www.statnews.com/pharmalot/2026/12/16/gsk-data-licensing-deal-fda-user-fee-system/?utm_campaign=rss",
-          "source_published_at": "2026-12-16T14:35:56+00:00"
+          "source_url": "https://www.statnews.com/2026/12/17/ms-invisible-disability-broken-leg-story-diagnosis/?utm_campaign=rss",
+          "source_published_at": "2026-12-17T09:30:00+00:00"
         },
         {
-          "headline": "Almost 1 in 3 pregnancies in New South Wales end in loss or abortion, study finds",
-          "what_happened": "Almost 1 in 3 pregnancies in New South Wales end in pregnancy loss or abortion before 20 weeks, according to new University of Sydney research, providing one of the most comprehensive pictures of pregnancy outcomes in Australia.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-pregnancies-south-wales-loss-abortion.html",
-          "source_published_at": "2026-12-16T14:20:01+00:00"
-        },
-        {
-          "headline": "Q&A: When food poisoning leads to years of digestive problems",
-          "what_happened": "From bagged salads and eggs to dairy and frozen foods, frequent recalls of contaminated products heightened concerns about food safety across the United States in 2026.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-qa-food-poisoning-years-digestive.html",
-          "source_published_at": "2026-12-16T14:00:04+00:00"
-        },
-        {
-          "headline": "STAT+: Democrats press legislation to bolster domestic pharmaceutical production",
-          "what_happened": "Three Democratic lawmakers reintroduced two bills that would bolster U.S. domestic pharmaceuticals manufacturing and, they say, lower drug prices.",
+          "headline": "STAT+: Truth-squadding or smearing? Experts see a ‘witch hunt’ in AI scientific sleuthing",
+          "what_happened": "Using AI tools to identify scientific papers with errors is a needed course correction, some say, but critics lament that innocent researchers are being tarnished.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "STAT News",
-          "source_url": "https://www.statnews.com/pharmalot/2026/12/16/democrats-press-legislation-bolster-domestic-pharma-production/?utm_campaign=rss",
-          "source_published_at": "2026-12-16T14:00:00+00:00"
+          "source_url": "https://www.statnews.com/2026/12/17/ai-sleuths-academic-fraud-scientists-push-back-blacklight-metascience-observatory/?utm_campaign=rss",
+          "source_published_at": "2026-12-17T09:30:00+00:00"
         },
         {
-          "headline": "Low sodium levels tied to changes in heart medication's effects",
-          "what_happened": "Patients taking a medication for irregular heart rhythms experienced greater slowing of the heart's electrical activity when their blood sodium levels were low, according to a study led by Carilion Clinic researchers. The findings, published in Heart Rhythm O2, suggest that maintaining normal blood sodium levels may be important for patients taking flecainide, a medication used to treat irregular heart rhythms, including atrial fibrillation.",
+          "headline": "How health insurers built a system that ensures they come out ahead",
+          "what_happened": "A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-sodium-heart-medication-effects.html",
-          "source_published_at": "2026-12-16T13:40:03+00:00"
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/17/how-health-insurers-squeeze-employers/?utm_campaign=rss",
+          "source_published_at": "2026-12-17T09:30:00+00:00"
+        },
+        {
+          "headline": "STAT+: In cardiology, AI aims to cut unnecessary invasive procedures. Can it also cut costs?",
+          "what_happened": "An AI tool for coronary artery disease promised to reduce invasive procedures and cut health care costs. What does real-world data reveal?",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/17/ai-cardiology-ffrct-coronary-artery-disease-cost-benefit-analysis/?utm_campaign=rss",
+          "source_published_at": "2026-12-17T09:30:00+00:00"
         }
       ]
     },
@@ -315,22 +315,49 @@
       "category": "Crypto Watch",
       "stories": [
         {
-          "headline": "Securitize’s tokenized funds can now be used as DeFi collateral on Injective",
-          "what_happened": "Securitize adds Neuberger's HINC, a AAA CLO fund, and Hamilton Lane's SCOPE to Injective, where the tokenized funds can be used as DeFi collateral.",
+          "headline": "Why LBank is becoming the crypto exchange for Gen Z traders",
+          "what_happened": "LBank has made attracting the next generation of traders a central pillar of its growth strategy. This report examines how the exchange is positioning itself as a preferred trading platform for Gen Z through cultural partnerships, social trading experiences, and more.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
-          "source_name": "The Block",
-          "source_url": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
-          "source_published_at": "2026-12-16T14:00:00+00:00"
+          "source_name": "DeFiLlama Research",
+          "source_url": "https://defillama.com/research/spotlight/lbank-the-crypto-exchange-genz-traders",
+          "source_published_at": "2026-12-17T10:06:57+00:00"
         },
         {
-          "headline": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical",
-          "what_happened": "Research generated largely by OpenAI's Codex claimed a theoretical advance in breaking elliptic curve cryptography used by Bitcoin.",
+          "headline": "Kraken parent Payward tokenizes 88 Hong Kong-listed equities via xStocks, eyes South Korea next",
+          "what_happened": "xStocks plans to tokenize additional Hong Kong-listed equities before expanding to South Korea and other Asia-Pacific markets.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "The Block",
-          "source_url": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
-          "source_published_at": "2026-12-16T13:55:46+00:00"
+          "source_url": "https://www.theblock.co/news/web3/2026-12-17-kraken-payward-hong-kong-equities-xstocks-455896",
+          "source_published_at": "2026-12-17T09:56:37+00:00"
+        },
+        {
+          "headline": "Zcash activates quantum-resistant payments in latest network upgrade",
+          "what_happened": "Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Cointelegraph",
+          "source_url": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_published_at": "2026-12-17T09:26:02+00:00"
+        },
+        {
+          "headline": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+          "what_happened": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Cointelegraph",
+          "source_url": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_published_at": "2026-12-17T08:17:35+00:00"
+        },
+        {
+          "headline": "Solana’s Anatoly Yakovenko says Q1 target for post-quantum finality ‘pretty easy’",
+          "what_happened": "However, achieving post-quantum chain liveness on Solana would take longer, as it requires a full upgrade of the underlying cryptography.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "The Block",
+          "source_url": "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887",
+          "source_published_at": "2026-12-17T07:16:27+00:00"
         },
         {
           "headline": "Here’s what happened in crypto today",
@@ -339,52 +366,25 @@
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Cointelegraph",
           "source_url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source_published_at": "2026-12-16T13:44:09+00:00"
+          "source_published_at": "2026-12-17T06:00:00+00:00"
         },
         {
-          "headline": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
-          "what_happened": "Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week.",
+          "headline": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
+          "what_happened": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Cointelegraph",
-          "source_url": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source_published_at": "2026-12-16T13:15:00+00:00"
+          "source_url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_published_at": "2026-12-17T05:14:29+00:00"
         },
         {
-          "headline": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-          "what_happened": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Cointelegraph",
-          "source_url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source_published_at": "2026-12-16T13:05:34+00:00"
-        },
-        {
-          "headline": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-          "what_happened": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds—spanning Treasuries, gold and international equities—letting eligible non-U.S. investors trade diversified exposure permissionlessly.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Decrypt",
-          "source_url": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
-          "source_published_at": "2026-12-16T13:01:02+00:00"
-        },
-        {
-          "headline": "Coinbase launches tokens tracking BlackRock’s IBIT and 10 other iShares ETFs on Base",
-          "what_happened": "Coinbase launches tokens tracking 11 BlackRock iShares ETFs, including IBIT, IVV, SOXX, and IAU, offering eligible non-U.S. investors 24/7 trading on Base.",
+          "headline": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
+          "what_happened": "Nebraska sued OG.com, operated by Crypto.com, and Underdog, seeking injunctions to stop what the state calls illegal online sports betting.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "The Block",
-          "source_url": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714",
-          "source_published_at": "2026-12-16T13:00:00+00:00"
-        },
-        {
-          "headline": "Curve Finance integrates Chainlink into Block Oracle to work alongside LayerZero",
-          "what_happened": "The project opted for a 2-of-3 setup, including the Curve Emergency DAO, to resolve disagreements between Chainlink and LayerZero.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "The Block",
-          "source_url": "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755",
-          "source_published_at": "2026-12-16T11:00:00+00:00"
+          "source_url": "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
+          "source_published_at": "2026-12-17T05:09:21+00:00"
         }
       ],
       "watchlist": [
