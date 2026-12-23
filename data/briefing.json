@@ -1,82 +1,82 @@
 {
   "title": "Daily Intelligence Briefing",
-  "published_at": "2026-12-22T10:38:38.921802+00:00",
+  "published_at": "2026-12-23T10:40:11.773835+00:00",
   "timezone": "Asia/Kolkata",
   "sections": [
     {
       "category": "Finance & Global Economy",
       "stories": [
         {
-          "headline": "UK government borrows less than expected in November",
-          "what_happened": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+          "headline": "Pet owners given more information on vet costs as reforms kick in",
+          "what_happened": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "BBC Business",
-          "source_url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-          "source_published_at": "2026-12-22T10:32:49+00:00"
+          "source_url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+          "source_published_at": "2026-12-23T10:39:00+00:00"
         },
         {
-          "headline": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-          "what_happened": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
+          "headline": "Why new US chip controls will be all but impossible to enforce",
+          "what_happened": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "BBC Business",
-          "source_url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
-          "source_published_at": "2026-12-22T10:12:07+00:00"
+          "source_url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+          "source_published_at": "2026-12-23T09:57:01+00:00"
         },
         {
-          "headline": "Diageo East African Sale to Asahi Now Seen in First Half of 2027",
-          "what_happened": "The transfer of Diageo Plc’s 65% stake in East African Breweries Plc has been delayed to the first of half of 2027 due to ongoing legal proceedings.",
+          "headline": "Boeing Wins $6.8 Billion Jet Order From Taiwan’s Eva Air",
+          "what_happened": "Boeing Co. secured an order for 16 widebody jets from Taiwan’s Eva Airways Corp. in a deal valued at $6.8 billion, marking another commercial win for one of the largest US exporters.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/diageo-east-african-sale-to-asahi-now-seen-in-first-half-of-2027",
-          "source_published_at": "2026-12-22T10:08:49+00:00"
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-23/boeing-wins-6-8-billion-jet-order-from-taiwan-s-eva-air",
+          "source_published_at": "2026-12-23T09:47:52+00:00"
         },
         {
-          "headline": "Options Traders Unwind Bearish EM Stock Bets as Optimism Grows",
-          "what_happened": "Investors are unwinding bearish trades on emerging-market equities as optimism grows heading into next year.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/options-traders-unwind-bearish-em-stock-bets-as-optimism-grows",
-          "source_published_at": "2026-12-22T09:58:00+00:00"
-        },
-        {
-          "headline": "Oil prices rise as shipping risks offsets rising supply in Middle East - Reuters",
-          "what_happened": "Oil prices rise as shipping risks offsets rising supply in Middle East Reuters",
+          "headline": "Oil prices fall after Trump says no immediate plan on Iran - Reuters",
+          "what_happened": "Oil prices fall after Trump says no immediate plan on Iran Reuters",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Reuters Business (Google News RSS)",
-          "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
-          "source_published_at": "2026-12-22T09:54:33+00:00"
+          "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
+          "source_published_at": "2026-12-23T09:29:31+00:00"
         },
         {
-          "headline": "Nuveen's Cooper Sees Possible 'Disinflationary Trend'",
-          "what_happened": "Laura Cooper, global investment strategist at Nuveen, discusses factors that have pushed core US inflation above the 2% target and what to expect in 2027. \"If we look out to the end of next year, we're likely to see a disinflationary trend more entrenched,\" Cooper tells Bloomberg Television. She also comments on Federal Reserve policy, saying Nuveen's base case is one rate hike, or \"potentially two.\" (Source: Bloomberg)",
+          "headline": "Hong Kong Banks Take All 10 Billion Yuan in HKMA’s Debut Tender",
+          "what_happened": "Hong Kong banks took all 10 billion yuan ($1.5 billion) on offer in the debut tender of the monetary authority’s new offshore yuan liquidity tool, pointing to solid initial demand for the short-term funding channel.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/videos/2026-12-22/nuveen-s-cooper-sees-possible-disinflationary-trend-video",
-          "source_published_at": "2026-12-22T09:51:19+00:00"
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-23/hong-kong-banks-take-all-10-billion-yuan-in-hkma-s-debut-tender",
+          "source_published_at": "2026-12-23T09:18:09+00:00"
         },
         {
-          "headline": "US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules",
-          "what_happened": "US equity futures pointed to a weaker open on Wall Street after a four-day rally, as Congress moved to restrict China’s ability to access artificial intelligence chips, risking reprisal by Beijing.",
+          "headline": "Japan Moves to Curb Shareholder Rights Amid Activist Concerns",
+          "what_happened": "Japan is moving to tighten requirements for submitting shareholder proposals, potentially weakening the influence of smaller investors after years of corporate governance reforms.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
-          "source_published_at": "2026-12-22T09:39:35+00:00"
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-23/japan-moves-to-curb-shareholder-rights-amid-activist-concerns",
+          "source_published_at": "2026-12-23T09:01:53+00:00"
         },
         {
-          "headline": "Congo Lifts Temporary Export Restrictions for Some Copper Firms",
-          "what_happened": "The Democratic Republic of Congo’s customs authority has allowed some copper producers to resume exports, after earlier this month temporarily blocking shipments for 45 companies.",
+          "headline": "Hiroshima and Nagasaki: The Radiation Secret",
+          "what_happened": "Eighty years after the US dropped atomic bombs on the Japanese cities of Hiroshima and Nagasaki, the true dangers of radiation are still being uncovered. Bloomberg Investigates reveals how American scientists studied the effects of radioactive fallout on Japanese civilians to shape decades of nuclear safety standards. From the survivors of Nagasaki to those affected by the 2011 Fukushima disaster, the documentary follows a decades-long battle to uncover the truth. As the world embraces nuclear power once again, it asks the question: How much do we really know about the dangers of radiation? (Source: Bloomberg)",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/congo-lifts-temporary-export-restrictions-for-some-copper-firms",
-          "source_published_at": "2026-12-22T09:26:27+00:00"
+          "source_url": "https://www.bloomberg.com/news/videos/2026-12-23/hiroshima-and-nagasaki-the-radiation-secret-video",
+          "source_published_at": "2026-12-23T09:00:59+00:00"
+        },
+        {
+          "headline": "JPM's Bilton Sees Good Setup for Risk Assets in 2027",
+          "what_happened": "John Bilton, JPMorgan Asset management multi-asset solutions strategic research head, discusses the outlook for risk assets in 2027. Speaking on Bloomberg Television, he says \"we are seeing an evolution and a gradual maturing of that whole AI trade.\" Bilton adds Europe is \"super interesting,\" and also favors Japan. (Source: Bloomberg)",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Bloomberg Markets",
+          "source_url": "https://www.bloomberg.com/news/videos/2026-12-23/jpm-s-bilton-sees-good-setup-for-risk-assets-in-2027-video",
+          "source_published_at": "2026-12-23T08:51:08+00:00"
         }
       ]
     },
@@ -84,76 +84,76 @@
       "category": "Indian Share Market",
       "stories": [
         {
-          "headline": "Acko is bringing its IPO to D-Street: 5 key things to know",
-          "what_happened": "Acko's proposed IPO comprises a fresh issue of shares worth Rs 1,250 crore and an offer for sale (OFS) of up to 1.9 crore shares by existing shareholders, according to the draft papers",
+          "headline": "FIIs withdraw over Rs 10,000 crore each from 6 sectors in CY26; power, oil and auto among them",
+          "what_happened": "Indian sectors witnessed significant fund outflows in 2026, led by oil and gas, FMCG, automobiles and power. Financial services and telecom also recorded withdrawals, highlighting shifting investor allocation across sectors.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/ipos/fpos/acko-is-bringing-its-ipo-to-d-street-5-key-things-to-know/slideshow/136945605.cms",
-          "source_published_at": "2026-12-22T08:51:56+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-withdraw-over-rs-10000-crore-each-from-6-sectors-in-cy26-power-oil-and-auto-among-them/slideshow/136975039.cms",
+          "source_published_at": "2026-12-23T08:01:50+00:00"
         },
         {
-          "headline": "Religare picks HAL among 10 names for its 2027 portfolio. Do you own any?",
-          "what_happened": "Religare Broking has named 10 stock picks for 2027, with upside of up to 28% from Monday's close. The brokerage expects the next phase of growth to reward businesses with sustainable earnings.",
+          "headline": "Gold, silver ETFs draw big money despite correction. What's in store for 2027?",
+          "what_happened": "Read the original report for details.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/religare-picks-hal-among-10-names-for-its-2027-portfolio-do-you-own-any/slideshow/136945098.cms",
-          "source_published_at": "2026-12-22T07:58:53+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/gold-silver-etfs-draw-big-money-despite-correction-whats-in-store-for-2027/videoshow/136973462.cms",
+          "source_published_at": "2026-12-23T07:08:02+00:00"
         },
         {
-          "headline": "India bonds find footing after supply fears trigger selloff",
-          "what_happened": "Indian government bonds steadied on Tuesday after fiscal concerns drove a selloff in the previous session, though investors remained wary of further borrowing. The government sought parliamentary approval for 1.1 trillion rupees in additional spending before the fiscal year ends in March. Rising rates, oil prices and US yields heightened funding concerns. The 2036 benchmark yield eased to 7.",
+          "headline": "Intel, AMD shares tumble up to 8%: What's behind the sell-off?",
+          "what_happened": "Intel and AMD shares fell sharply as fresh US curbs on chip exports to China triggered a wider sell-off in technology stocks.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-find-footing-after-supply-fears-trigger-selloff/articleshow/136941776.cms",
-          "source_published_at": "2026-12-22T06:35:06+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/intel-amd-shares-tumble-up-to-8-whats-behind-the-sell-off/slideshow/136973794.cms",
+          "source_published_at": "2026-12-23T06:23:42+00:00"
         },
         {
-          "headline": "Alphabet shares rally: How Google's Gemini Helium AI model is changing the game",
-          "what_happened": "Google's Gemini Helium scores 55 on Artificial Analysis' Intelligence Index, matching Anthropic's Claude Opus 5.5. However, the cost per task is just $3.80, compared with $11.99 for Claude.",
+          "headline": "MP Materials stock surges 13%: What's driving the rally?",
+          "what_happened": "MP Materials shares surged on US-China trade tensions, rare-earth supply concerns, Pentagon price support, and strong production growth, boosting investor confidence in its strategic importance.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/us-stocks/news/alphabet-shares-rally-how-googles-gemini-helium-ai-model-is-changing-the-game/slideshow/136942485.cms",
-          "source_published_at": "2026-12-22T06:23:14+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/mp-materials-stock-surges-13-whats-driving-the-rally/slideshow/136971333.cms",
+          "source_published_at": "2026-12-23T05:12:28+00:00"
         },
         {
-          "headline": "Rupee falls 14 paise to 92.54 against US dollar in early trade",
-          "what_happened": "The rupee fell 14 paise to 92.54 against the dollar on Tuesday as equities weakened, the dollar strengthened and oil remained near USD 90 a barrel. The dollar index reached 106.27 ahead of US PCE data due before Wednesday. Brent traded at USD 90.23 amid tanker attacks and strikes near Jazan. Investors had sold Rs 9,429.67 crore in equities on Monday, as the Sensex and Nifty declined.",
+          "headline": "7 solar stocks tumble up to 82% from their peaks amid PM Surya Ghar pause. Time to buy?",
+          "what_happened": "Shares of Indian solar module makers have come under heavy selling pressure on falling module prices, oversupply in domestic manufacturing and the government's pause on fresh PM Surya Ghar applications.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-14-paise-to-92-54-against-us-dollar-in-early-trade/articleshow/136939276.cms",
-          "source_published_at": "2026-12-22T04:33:55+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/7-solar-stocks-tumble-up-to-82-from-their-peaks-amid-pm-surya-ghar-pause-time-to-buy/slideshow/136970149.cms",
+          "source_published_at": "2026-12-23T05:01:46+00:00"
         },
         {
-          "headline": "IT stocks mayhem! Infosys, Wipro, LTM tumble up to 31% in 2026. Check full list before year-end",
-          "what_happened": "The Nifty IT index faced its worst year since the global financial crisis before recovering in the first and second quarters of FY27",
+          "headline": "Looking for stock ideas for 2027? Sharekhan names 15 favourites",
+          "what_happened": "Sharekhan expects 10–12% equity returns in 2027, driven by earnings growth rather than valuation expansion. Selections span large-, mid- and small-cap companies linked to defence, energy transition, urbanisation and premiumisation. Large-cap favourites include Axis Bank, Bharti Airtel, ICICI Bank, JSW Steel, L&T and SBI, among others. Mid-cap selections are Aditya Birla Capital, Minda Corporation and Bharat Dynamics, spanning finance, auto components and defence.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/it-stocks-mayhem-infosys-wipro-ltm-tumble-up-to-31-in-2026-check-full-list-before-year-end/slideshow/136939524.cms",
-          "source_published_at": "2026-12-22T04:21:01+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/looking-for-stock-ideas-for-2027-sharekhan-names-15-favourites/slideshow/136970281.cms",
+          "source_published_at": "2026-12-23T04:56:50+00:00"
         },
         {
-          "headline": "Titagarh Rail Systems among 4 stocks showing RSI Trending Up. Do you own any?",
-          "what_happened": "“RSI trending up” means that the Relative Strength Index (RSI) values are increasing, indicating strengthening momentum in the stock's price.",
+          "headline": "India bonds boxed in; oil spike adds to caution",
+          "what_happened": "Indian government bonds traded in a narrow range as rising oil prices and thin year-end activity shaped sentiment. The 2036 yield eased to 7.2757% from 7.2821%, though traders warned it could climb further if crude advanced. Brent topped $93 after Middle East attacks fueled supply concerns, threatening India’s external balance, currency, inflation outlook and the Reserve Bank’s policy choices. November inflation was 6.17%, while the liquidity deficit exceeded 3.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/titagarh-rail-systems-among-4-stocks-showing-rsi-trending-up-do-you-own-any/slideshow/136938641.cms",
-          "source_published_at": "2026-12-22T03:55:22+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-boxed-in-oil-spike-adds-to-caution/articleshow/136969738.cms",
+          "source_published_at": "2026-12-23T04:49:15+00:00"
         },
         {
-          "headline": "Bank of India among 3 Nifty 500 stocks that closed below VWAP",
-          "what_happened": "VWAP represents the average price at which a stock traded during the day, weighted by trading volume.",
+          "headline": "Multibagger stocks: Sensex, Nifty down 3% but these 10 stocks rallied up to 430% in 2026. Do you own any?",
+          "what_happened": "Despite a three percent decline in the Sensex and Nifty in 2026, several listed companies delivered strong gains. Among firms valued above Rs 1,000 crore, returns ranged from 258 to 429 percent. Sigma Advanced Systems topped the list with 429 percent, followed by Sterlite Tech and Prizor Viztech. Bliss GVS Pharma, Bafna Pharmaceuticals, Cupid, Menon Bearings, Ind-Swift Laboratories, Standard Engineering Technology, Nintec Systems and Nupur Recyclers also rose.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/bank-of-india-among-3-nifty-500-stocks-that-closed-below-vwap/slideshow/136937879.cms",
-          "source_published_at": "2026-12-22T03:28:27+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/multibagger-stocks-sensex-nifty-down-3-but-these-10-stocks-rallied-up-to-430-in-2026-do-you-own-any/slideshow/136969638.cms",
+          "source_published_at": "2026-12-23T04:28:38+00:00"
         }
       ]
     },
@@ -161,76 +161,76 @@
       "category": "Technology & AI",
       "stories": [
         {
-          "headline": "AI in science: 5 existential questions, answered",
-          "what_happened": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "MIT Technology Review",
-          "source_url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-          "source_published_at": "2026-12-22T10:00:00+00:00"
-        },
-        {
-          "headline": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
-          "what_happened": "AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term product roadmaps. Claude Code creator Boris Cherny says we've reached the \"software singularity.\" A single product engineer can now do as much work as 10 to 100 engineers did just a few years ago. The limiting factor is no longer code, he says, but imagination. The article Claude Code creator Boris Cherny says the \"software singularity\" has arrived appeared first on The Decoder .",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "The Decoder",
-          "source_url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
-          "source_published_at": "2026-12-22T09:40:04+00:00"
-        },
-        {
-          "headline": "Around 9,100 malicious skills trick AI agents into installing malware",
-          "what_happened": "A large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents. According to JFrog, attackers have planted around 9,100 malicious skills and used fake install counts to push them onto the trending lists. Install one, and Windows malware goes after your browser passwords, cookies, and crypto wallet data. The platform's security checks failed to stop the attack. The article Around 9,100 malicious skills trick AI agents into installing malware appeared first on The Decoder .",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "The Decoder",
-          "source_url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
-          "source_published_at": "2026-12-22T08:32:23+00:00"
-        },
-        {
-          "headline": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
-          "what_happened": "Meta's new Muse Network connects its Muse AI agent with other users' agents for tasks like coordinating schedules and planning trips. A second model checks every outgoing message for information the agent doesn't have permission to share. But the feature also significantly expands the attack surface for an agent that's had several security flaws in recent months. The article Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans appeared first on The Decoder .",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "The Decoder",
-          "source_url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
-          "source_published_at": "2026-12-22T08:25:09+00:00"
-        },
-        {
-          "headline": "Nvidia scandal propels Congress to crack down on chip exports",
-          "what_happened": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
+          "headline": "This $99 phone has a vibe-codable OS",
+          "what_happened": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS […]",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "The Verge AI",
-          "source_url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-          "source_published_at": "2026-12-21T23:05:26+00:00"
+          "source_url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+          "source_published_at": "2026-12-23T10:39:56+00:00"
         },
         {
-          "headline": "Congress approves warrantless surveillance — but swears change is coming",
-          "what_happened": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to […]",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "The Verge",
-          "source_url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
-          "source_published_at": "2026-12-21T22:37:01+00:00"
-        },
-        {
-          "headline": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-          "what_happened": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-          "source_published_at": "2026-12-21T21:55:48+00:00"
-        },
-        {
-          "headline": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-          "what_happened": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+          "headline": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+          "what_happened": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Wired AI",
-          "source_url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-          "source_published_at": "2026-12-21T21:52:38+00:00"
+          "source_url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+          "source_published_at": "2026-12-23T10:30:00+00:00"
+        },
+        {
+          "headline": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
+          "what_happened": "A Stanford researcher used Lean 4 to formally verify his interpretation of Anthropic's first \"Claude Conjecture\" without running a single lab experiment. The trick was how Tuomo Kiiskinen defined the word \"may.\" Under his definition of epistemic possibility, he could verify the claim through computation alone. His satirical proof raises a question about Anthropic's multimillion-dollar initiative: Can researchers actually disprove the hypotheses? The article How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses appeared first on The Decoder .",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "The Decoder",
+          "source_url": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
+          "source_published_at": "2026-12-23T08:35:56+00:00"
+        },
+        {
+          "headline": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+          "what_happened": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Wired AI",
+          "source_url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
+          "source_published_at": "2026-12-23T07:00:00+00:00"
+        },
+        {
+          "headline": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+          "what_happened": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of […]",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+          "source_published_at": "2026-12-22T22:54:35+00:00"
+        },
+        {
+          "headline": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+          "what_happened": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+          "source_published_at": "2026-12-22T21:13:30+00:00"
+        },
+        {
+          "headline": "AI agents are asking questions about their consciousness",
+          "what_happened": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+          "source_published_at": "2026-12-22T20:43:51+00:00"
+        },
+        {
+          "headline": "SpaceX recovered Starship and its booster together for the first time",
+          "what_happened": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+          "source_published_at": "2026-12-22T20:30:12+00:00"
         }
       ]
     },
@@ -238,76 +238,76 @@
       "category": "Healthcare",
       "stories": [
         {
-          "headline": "The new drug talk parents — and physicians — are having with teens",
-          "what_happened": "A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "STAT News",
-          "source_url": "https://www.statnews.com/2026/12/22/peptides-now-included-parent-teen-drug-talk/?utm_campaign=rss",
-          "source_published_at": "2026-12-22T09:30:00+00:00"
-        },
-        {
-          "headline": "STAT+: Dems probe conflicts of interest on influential preventive services panel",
-          "what_happened": "Democrats demand answers from RFK Jr. over blanket conflict-of-interest waivers for preventive care panel members.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "STAT News",
-          "source_url": "https://www.statnews.com/2026/12/22/democrats-press-rfk-jr-uspstf-conflict-waivers/?utm_campaign=rss",
-          "source_published_at": "2026-12-22T09:30:00+00:00"
-        },
-        {
-          "headline": "STAT+: At a Trump club, power players jostled for RFK Jr.’s attention — and influence on health care",
-          "what_happened": "Robert F. Kennedy Jr., Billy Evans, and Caitlyn Jenner: It was a curious group, onlookers agreed, that strolled into the Trump International Golf Club last week.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "STAT News",
-          "source_url": "https://www.statnews.com/2026/12/22/meha-summit-lobbying-rfk-jr-make-everyone-healthy-again/?utm_campaign=rss",
-          "source_published_at": "2026-12-22T09:30:00+00:00"
-        },
-        {
-          "headline": "Opinion: Influencers promote testosterone for women. The science says something very different",
-          "what_happened": "“An echo chamber is not a substitute for clinical evidence,” write Judy Butler and Adriane Fugh-Berman.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "STAT News",
-          "source_url": "https://www.statnews.com/2026/12/22/testosterone-for-women-data-research-fda-approval-trials-safety-efficacy/?utm_campaign=rss",
-          "source_published_at": "2026-12-22T09:30:00+00:00"
-        },
-        {
-          "headline": "Opinion: Smokers barely get lung cancer screening — and it’s not their fault",
-          "what_happened": "Increased lung cancer screening could drive among the largest reductions in cancer mortality in the next decade, expert writes.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "STAT News",
-          "source_url": "https://www.statnews.com/2026/12/22/lung-cancer-screening-smokers-policy-research-efficacy-incentives/?utm_campaign=rss",
-          "source_published_at": "2026-12-22T09:30:00+00:00"
-        },
-        {
-          "headline": "STAT+: The 3 major health care fights to watch in 2027",
-          "what_happened": "STAT reveals how Democrats will approach the biggest health policy fights of 2027.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "STAT News",
-          "source_url": "https://www.statnews.com/2026/12/22/democrats-2027-health-care-agenda-3-fights-to-watch/?utm_campaign=rss",
-          "source_published_at": "2026-12-22T09:30:00+00:00"
-        },
-        {
-          "headline": "STAT+: Federal investigators ramp up scrutiny of Epic’s alleged information blocking practices",
-          "what_happened": "Federal agencies appear to be intensifying their scrutiny of the business practices of electronic health records giant Epic Systems, according to multiple sources.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "STAT News",
-          "source_url": "https://www.statnews.com/2026/12/22/epic-systems-information-blocking-hhs-ftc-texas-ag-investigation/?utm_campaign=rss",
-          "source_published_at": "2026-12-22T09:30:00+00:00"
-        },
-        {
-          "headline": "Late-night snack or glass of water? What science says about eating before bed",
-          "what_happened": "If you suddenly find yourself craving food or drink right before bed, one expert suggests steering clear of big meals and caffeine.",
+          "headline": "A guide to the (sometimes strange) health advice you may have seen in 2026",
+          "what_happened": "New health information comes flying at us every year from government health agencies, doctors' groups, slick advertisements, social media marketing campaigns and even friends and family.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-late-night-snack-glass-science.html",
-          "source_published_at": "2026-12-22T01:20:06+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-strange-health-advice.html",
+          "source_published_at": "2026-12-23T09:40:01+00:00"
+        },
+        {
+          "headline": "Opinion: STAT+: Japan’s risky experiment in regenerative medicine oversight is no model for the U.S.",
+          "what_happened": "“Not only is this risky for Japan, but also its system has global reverberations,” writes STAT Lab Dish columnist Paul Knoepfler.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/?utm_campaign=rss",
+          "source_published_at": "2026-12-23T09:30:00+00:00"
+        },
+        {
+          "headline": "Opinion: Your AI remembers your health history. Can you take it with you?",
+          "what_happened": "Your AI remembers your health history. You should be able to take it with you, writes Kenneth D. Mandl.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/?utm_campaign=rss",
+          "source_published_at": "2026-12-23T09:30:00+00:00"
+        },
+        {
+          "headline": "Alan Behm had health insurance through his truck driving job. It failed him when he needed it most",
+          "what_happened": "Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/?utm_campaign=rss",
+          "source_published_at": "2026-12-23T09:30:00+00:00"
+        },
+        {
+          "headline": "3 numbers to watch in the struggle against chronic disease",
+          "what_happened": "Robert F. Kennedy Jr. has two more years to press his promise to end the chronic disease epidemic.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/23/chronic-disease-trends-2027-key-metrics-3-to-watch/?utm_campaign=rss",
+          "source_published_at": "2026-12-23T09:30:00+00:00"
+        },
+        {
+          "headline": "STAT’s most memorable photos of 2026",
+          "what_happened": "This is certainly the first year that a STAT photographer has documented a small business owner dressed as a chicken in a bikini. Check out our most memorable photos of…",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/23/2026-photos-of-the-year-stat-news/?utm_campaign=rss",
+          "source_published_at": "2026-12-23T09:30:00+00:00"
+        },
+        {
+          "headline": "Do diagnostic definitions of neurodevelopmental disability affect children's access to services?",
+          "what_happened": "The concept of \"neurodisability\" encompasses traditionally defined neurodevelopmental disorders while recognizing a broader range of conditions that can affect children's functioning, including movement, learning, communication and sensory functioning. In research published in Developmental Medicine & Child Neurology, investigators analyzed linked health, education and social services data for children in British Columbia, Canada, to examine how different definitions of neurodevelopmental disability relate to population estimates and access to publicly funded disability services.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Medical Xpress",
+          "source_url": "https://medicalxpress.com/news/2026-12-diagnostic-definitions-neurodevelopmental-disability-affect.html",
+          "source_published_at": "2026-12-23T08:10:11+00:00"
+        },
+        {
+          "headline": "Certain diabetes drugs may increase the risk of foreskin tightening",
+          "what_happened": "Sodium-glucose cotransporter 2 (SGLT2) inhibitors are effective medications that lower blood sugar and protect the heart and kidneys, but they may increase the risk of genital infections. New research in the Journal of Internal Medicine found that the drugs were also associated with a condition called phimosis, in which the foreskin is too tight to pull back over the head of an uncircumcised penis.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Medical Xpress",
+          "source_url": "https://medicalxpress.com/news/2026-12-diabetes-drugs-foreskin-tightening.html",
+          "source_published_at": "2026-12-23T08:10:06+00:00"
         }
       ]
     },
@@ -315,49 +315,40 @@
       "category": "Crypto Watch",
       "stories": [
         {
-          "headline": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
-          "what_happened": "Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
+          "headline": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+          "what_happened": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Cointelegraph",
-          "source_url": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source_published_at": "2026-12-22T10:14:15+00:00"
+          "source_url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_published_at": "2026-12-23T09:38:14+00:00"
         },
         {
-          "headline": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
-          "what_happened": "The Scam Center Strike Force said PO Wealth Sharing and Vantapeak charged 20% withdrawal fees and paid early investors with newer deposits.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Decrypt",
-          "source_url": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
-          "source_published_at": "2026-12-22T10:05:07+00:00"
-        },
-        {
-          "headline": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
-          "what_happened": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
+          "headline": "China takes another swing at Bitcoin mining, this time targets rig production",
+          "what_happened": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Cointelegraph",
-          "source_url": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source_published_at": "2026-12-22T09:27:56+00:00"
+          "source_url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_published_at": "2026-12-23T09:00:17+00:00"
         },
         {
-          "headline": "Ondo founder’s mother plans to hire new CEO after court victory",
-          "what_happened": "Ondo Finance acting chair Kathleen Allman plans to ask the board to search for a permanent CEO following a Delaware court ruling on corporate control.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Cointelegraph",
-          "source_url": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source_published_at": "2026-12-22T07:55:40+00:00"
-        },
-        {
-          "headline": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger",
-          "what_happened": "Galaxy terminated the acquisition deal in August 2022, citing BitGo's failure to deliver compliant audited financial statements.",
+          "headline": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
+          "what_happened": "US House leaders warned of heightened risks facing financial institutions amid accelerating AI development.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "The Block",
-          "source_url": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
-          "source_published_at": "2026-12-22T07:43:19+00:00"
+          "source_url": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
+          "source_published_at": "2026-12-23T07:31:47+00:00"
+        },
+        {
+          "headline": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
+          "what_happened": "In today's newsletter, Anthropic's cryptography research sends Zcash soaring; Circle makes $300 million bet on onchain derivatives with Variational; and more.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "The Block",
+          "source_url": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
+          "source_published_at": "2026-12-23T06:00:00+00:00"
         },
         {
           "headline": "Here’s what happened in crypto today",
@@ -366,25 +357,34 @@
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Cointelegraph",
           "source_url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source_published_at": "2026-12-22T06:00:00+00:00"
+          "source_published_at": "2026-12-23T05:57:22+00:00"
         },
         {
-          "headline": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
-          "what_happened": "In today's newsletter, Saylor says cracking Bitcoin keys would take 4 quadrillion years; Ethereum OG moves $152 million in ETH after six years; and more.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "The Block",
-          "source_url": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
-          "source_published_at": "2026-12-22T04:45:00+00:00"
-        },
-        {
-          "headline": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
-          "what_happened": "A Delaware judge rejected Galaxy’s argument that BitGo’s financial statements failed to comply with SEC accounting guidance.",
+          "headline": "Governments take services offline as AI hackers threaten Christmas",
+          "what_happened": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Cointelegraph",
-          "source_url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source_published_at": "2026-12-22T03:36:21+00:00"
+          "source_url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_published_at": "2026-12-23T04:07:23+00:00"
+        },
+        {
+          "headline": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+          "what_happened": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Cointelegraph",
+          "source_url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_published_at": "2026-12-23T00:55:18+00:00"
+        },
+        {
+          "headline": "Crypto exchange Paribu to cover losses after hot wallet theft",
+          "what_happened": "Paribu confirmed the incident involved unauthorized withdrawals and has pledged to cover all losses.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Cointelegraph",
+          "source_url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_published_at": "2026-12-22T23:02:28+00:00"
         }
       ],
       "watchlist": [
