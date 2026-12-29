@@ -1,82 +1,82 @@
 {
   "title": "Daily Intelligence Briefing",
-  "published_at": "2026-12-28T12:07:53.947179+00:00",
+  "published_at": "2026-12-29T11:28:48.164983+00:00",
   "timezone": "Asia/Kolkata",
   "sections": [
     {
       "category": "Finance & Global Economy",
       "stories": [
         {
-          "headline": "Charley Ellis on Investing Errors",
-          "what_happened": "Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates and author of 'Great American Investments: A History of the Bold Initiatives that Shaped a Nation.' They discuss the payoffs of American's biggest public investments, why most people over-estimate their own talents, and the power of long-horizon discipline and compounding over active management. (Source: Bloomberg)",
+          "headline": "Global Warming Has Lombard Odier Urging Clients to Look at Water",
+          "what_happened": "Lombard Odier tells wealthy clients to seek opportunities in water infrastructure.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/videos/2026-12-28/charley-ellis-on-investing-errors-video",
-          "source_published_at": "2026-12-28T12:01:24+00:00"
+          "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-29/global-warming-has-lombard-odier-urging-clients-to-look-at-water",
+          "source_published_at": "2026-12-29T11:21:20+00:00"
         },
         {
-          "headline": "US Strikes Cuban Military Sites: What Comes Next?",
-          "what_happened": "The US launched an airstrike on a Cuban naval shipyard, a major escalation in the Trump administration's push to weaken the country's Communist regime. George Pollack, partner and senior analyst at Signum Global, explains the potential next moves from the Trump administration and Cuban leadership. (Source: Bloomberg)",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/videos/2026-12-28/us-strikes-cuban-military-sites-what-comes-next-video",
-          "source_published_at": "2026-12-28T11:43:42+00:00"
-        },
-        {
-          "headline": "CLO Market’s ‘Next Version’ Fueled by Wall Street-Backed Startup",
-          "what_happened": "The collateralized loan obligation — a vehicle that packages leveraged loans into bonds — has long been a bastion of old-school credit picking. Now, at least one manager is handing much of that work to algorithms.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-28/clo-market-s-next-version-fueled-by-wall-street-backed-startup",
-          "source_published_at": "2026-12-28T11:30:00+00:00"
-        },
-        {
-          "headline": "US Strike on Cuba Sends Dollar Higher, Equity Futures Lower",
-          "what_happened": "The dollar rose after the US launched a “precision” strike on Cuba.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-28/us-strike-on-cuba-sends-dollar-higher-equity-futures-lower",
-          "source_published_at": "2026-12-28T11:26:57+00:00"
-        },
-        {
-          "headline": "Oil futures stabilise after spike from US strike on Cuba - Reuters",
-          "what_happened": "Oil futures stabilise after spike from US strike on Cuba Reuters",
+          "headline": "German rescuers search for six people in rubble of collapsed building - Reuters",
+          "what_happened": "German rescuers search for six people in rubble of collapsed building Reuters",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Reuters Business (Google News RSS)",
-          "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
-          "source_published_at": "2026-12-28T11:21:04+00:00"
+          "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbzNKWlVrSEpqZkFxcTB5QTdpR0hGX2Q3OUMtLTJISmF2dk42VU1NRjhuaVhkT2FDbEkzMWYtNC1hdVZSTWktekp6NWlpY0VDN1c5a1pFdlNWeTRpZjkybkhnZTNPVFlFQlZ4bm9fZ0JLcEdSUDlabkhsS0YyaTFHVjV5TGtFYTMwY05ZTm1vUlJvZG9uV0FGRUhjbW9URm0tZU83VThIZ3h3MmRFWVQ4QjlNSWk?oc=5",
+          "source_published_at": "2026-12-29T10:51:30+00:00"
         },
         {
-          "headline": "Cuba Strike and AI Chip Curbs Send Emerging-Market Stocks Lower",
-          "what_happened": "Emerging-market stocks and currencies fell after the US launched a strike on Cuba and President Donald Trump signaled he will let a bill restricting China’s access to AI chips become law, reviving trade tensions.",
+          "headline": "South Africa’s Rand Hits Record Correlation With Gold Prices",
+          "what_happened": "South Africa’s currency is tracking gold prices more closely than ever.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-28/cuba-strike-and-ai-chip-curbs-send-emerging-market-stocks-lower",
-          "source_published_at": "2026-12-28T10:54:15+00:00"
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-29/south-africa-s-rand-hits-record-correlation-with-gold-prices",
+          "source_published_at": "2026-12-29T10:36:56+00:00"
         },
         {
-          "headline": "Megaspeed Charged in Singapore Probe of Nvidia Diversion",
-          "what_happened": "Singapore has brought criminal charges against Megaspeed and granted the company’s request for an eight-week extension before the next court hearing. (Source: Bloomberg)",
+          "headline": "Tech Lifts Emerging Market Stocks as Dollar Haven Bid Fades",
+          "what_happened": "Emerging-market stocks bounced back from Monday’s losses, led by technology shares, as concerns over the US strike on Cuba and chip-export controls eased.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/videos/2026-12-28/megaspeed-charged-in-singapore-probe-of-nvidia-diversion-video",
-          "source_published_at": "2026-12-28T09:37:49+00:00"
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-29/tech-lifts-emerging-market-stocks-as-dollar-haven-bid-fades",
+          "source_published_at": "2026-12-29T10:31:20+00:00"
         },
         {
-          "headline": "US Stock Futures Drop as China Curbs, Cuba Strike Hit Sentiment",
-          "what_happened": "US equity futures fell after President Donald Trump said he won’t block new legislation that curbs China’s access to AI chips and on news that the US launched an airstrike on military sites in Cuba.",
+          "headline": "Oil prices rise as Hormuz tanker attacks revive supply concerns - Reuters",
+          "what_happened": "Oil prices rise as Hormuz tanker attacks revive supply concerns Reuters",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Reuters Business (Google News RSS)",
+          "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
+          "source_published_at": "2026-12-29T09:21:13+00:00"
+        },
+        {
+          "headline": "China’s Economic Support to Cuba Faces Test After US Strikes",
+          "what_happened": "Cuba’s economy has been crippled by decades of US sanctions and a recent oil embargo, but one country has helped cushion the blow: China.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Bloomberg Markets",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment",
-          "source_published_at": "2026-12-28T09:37:00+00:00"
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-29/china-s-economic-support-to-cuba-faces-test-after-us-strikes",
+          "source_published_at": "2026-12-29T08:42:34+00:00"
+        },
+        {
+          "headline": "European Stocks Pare Gains in Thin Trade as Oil Prices Climb",
+          "what_happened": "European stocks erased earlier gains on Tuesday as oil prices climbed. Year-end trading volumes were thin, at about one quarter of the three-month average.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Bloomberg Markets",
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-29/european-stocks-close-in-on-record-high-as-ai-sentiment-improves",
+          "source_published_at": "2026-12-29T08:41:14+00:00"
+        },
+        {
+          "headline": "Trump’s Cuba Strikes Test US Primacy",
+          "what_happened": "President Donald Trump launched predawn airstrikes against a Cuban naval shipyard on Monday and threatened further attacks if talks with Havana stall, even as defense experts questioned his claim that the island’s fledgling drone program posed a serious danger to the US. (Source: Bloomberg)",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Bloomberg Markets",
+          "source_url": "https://www.bloomberg.com/news/videos/2026-12-29/trump-s-cuba-strikes-test-us-primacy-video",
+          "source_published_at": "2026-12-29T06:48:51+00:00"
         }
       ]
     },
@@ -84,76 +84,76 @@
       "category": "Indian Share Market",
       "stories": [
         {
-          "headline": "Fine Organic Industries among 4 stocks hitting 52-week highs; stock rallies up to 33% in a month",
-          "what_happened": "Four BSE 500 stocks, including Fine Organic Industries, Engineers India and Honasa Consumer, touched fresh 52-week highs on Monday, with gains of up to 33% over a month.",
+          "headline": "Rupee slides 2 paise to settle at 93.60 against US dollar",
+          "what_happened": "The rupee fell two paise to 93.60 against the dollar on Tuesday as market pressures mounted. A stronger dollar and rising crude prices, amid Middle East tensions and the Cuba strike, weighed on the currency. Trading ranged from 93.42 to 93.78, while FII buying helped cushion losses. Brent crude stood at USD 90.95 per barrel, and the dollar index reached 106.45.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/fine-organic-industries-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-33-in-a-month/slideshow/137108343.cms",
-          "source_published_at": "2026-12-28T11:20:47+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slides-2-paise-to-settle-at-93-60-against-us-dollar/articleshow/137137186.cms",
+          "source_published_at": "2026-12-29T10:46:52+00:00"
         },
         {
-          "headline": "Upbeat dollar drags rupee to one-month low, forward premiums slide",
-          "what_happened": "The rupee fell 0.6% to 93.4950 per dollar on Monday, its biggest one-day fall since July. Risk aversion lifted the dollar after President Donald Trump said US forces struck sites in Havana. Demand from oil companies and business clients added pressure, while currencies across Asia also weakened. Forward premiums on dollar-rupee contracts fell to 3.89%, as traders linked bank swaps to the RBI.",
+          "headline": "FIIs favourite! IT among 10 sectors that attracted foreign money in CY26",
+          "what_happened": "FIIs invested in nearly 10 sectors in CY26 so far, with seven attracting inflows of over Rs 1,000 crore. Consumer Services led with Rs 19,591 crore, followed by Services and Others. IT, Metals & Mining, Consumer Durables and Capital Goods also received net foreign investment, according to NSDL data.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/forex/forex-news/upbeat-dollar-drags-rupee-to-one-month-low-forward-premiums-slide/articleshow/137107008.cms",
-          "source_published_at": "2026-12-28T10:42:29+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-favourite-it-among-10-sectors-that-attracted-foreign-money-in-cy26/slideshow/137137159.cms",
+          "source_published_at": "2026-12-29T10:30:34+00:00"
         },
         {
-          "headline": "Housing sales rise 1% to 3.99 lakh units in 2026; value up 2% to Rs 6.13 lakh cr: Anarock",
-          "what_happened": "Housing sales across seven Indian cities rose 1% in 2026 to 399,035 units. Sales value increased 2% to Rs 6.13 lakh crore, and average prices climbed 7%. Developers launched 469,640 homes, lifting fresh supply 12% to a record. Bengaluru and Hyderabad recorded growth, while Pune, Chennai, Kolkata and MMR declined or stayed nearly flat. Delhi-NCR prices rose 12%, with 44% of supply priced above Rs 2.5 crore.",
+          "headline": "Motilal Oswal spots the next big winners for 2027! 10 stocks across 4 themes to buy",
+          "what_happened": "Motilal Oswal expects the Nifty to rise in 2027, with earnings per share forecast to grow 17%. Valuations stand at 18.6 times forward earnings, below the decade average, as the brokerage names ten stocks across four themes. BSE and RBL Bank represent financialisation, with target prices suggesting gains of 21% and 18%, respectively, from Monday's closes.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/digital-real-estate/housing-sales-rise-1-to-3-99-lakh-units-in-2026-value-up-2-to-rs-6-13-lakh-cr-anarock/articleshow/137106118.cms",
-          "source_published_at": "2026-12-28T10:12:01+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/motilal-oswal-spots-the-next-big-winners-for-2027-10-stocks-across-4-themes-to-buy/slideshow/137130928.cms",
+          "source_published_at": "2026-12-29T06:45:11+00:00"
         },
         {
-          "headline": "European shares muted as energy gains offset tech losses",
-          "what_happened": "European shares were flat Monday in a holiday-shortened week, with STOXX 600 up 0.09%. Energy shares advanced as attacks on Middle East infrastructure and tankers lifted oil prices, stoking supply concerns. Technology stocks fell after Trump weighed in on a China AI chip bill. Trump said US forces struck Havana military facilities.",
+          "headline": "NSE, Jio Platforms among 50 stocks to see lock-in expiries in January. Do you own any?",
+          "what_happened": "Nuvama estimates about 50 Indian stocks will see pre-listing shareholder lock-ins expire in January 2027. Through March, 149 stocks are projected to unlock shares worth more than $100 billion. January names include SBI Funds Management, HDB Financial Services, Anthem Biosciences, Jio Platforms and NSE, alongside Oravel Stays, Atomberg Technologies and Carlsberg India. Eligibility permits sales but does not signal that shareholders will sell; SBI’s January tranche totals 143.63 crore shares.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-muted-as-energy-gains-offset-tech-losses/articleshow/137105985.cms",
-          "source_published_at": "2026-12-28T10:08:29+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/nse-jio-platforms-among-50-stocks-to-see-lock-in-expiries-in-january-do-you-own-any/slideshow/137130271.cms",
+          "source_published_at": "2026-12-29T06:18:56+00:00"
         },
         {
-          "headline": "Japan's Nikkei ends lower on chip industry worries",
-          "what_happened": "Japan’s Nikkei slipped 0.49% on Monday as chip shares weakened amid industry uncertainty and geopolitical developments, while the Topix edged up 0.14% in subdued trading with few market cues. Advantest, Tokyo Electron and Kioxia declined after Trump supported legislation affecting China’s access to AI chips. Nichirei rallied on takeover speculation, and Sumitomo Mitsui rose over its Yes Bank plans, as Middle East tensions persisted.",
+          "headline": "Alphabet Stock: Why Google parent shares are under pressure",
+          "what_happened": "Alphabet shares fell as investors questioned the returns on its heavy AI spending, with capital expenditure of roughly $200 billion weighing on free cash flow. Tighter US curbs on AI chip exports, due from January 1, and year-end profit-booking amid geopolitical tensions added to the pressure on tech stocks.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-ends-lower-on-chip-industry-worries/articleshow/137105944.cms",
-          "source_published_at": "2026-12-28T10:03:58+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/alphabet-stock-why-google-parent-shares-are-under-pressure/slideshow/137130345.cms",
+          "source_published_at": "2026-12-29T06:05:12+00:00"
         },
         {
-          "headline": "RBI measures on debt to draw foreign money, lower borrowing costs for firms: Report",
-          "what_happened": "RBI introduced a flexible route for foreign investment in corporate debt, removing investment limits and maturity requirements. NRIs, OCIs and overseas investors can buy eligible bonds without portfolio-investor registration. Foreign investors hold Rs 2.67 trillion in bonds, about 5% of India’s corporate market. Analysts expect gradual inflows, first toward AAA-rated issuers, while tax-adjusted returns could attract AA-rated buyers. Currency, hedging costs and liquidity will shape decisions.",
+          "headline": "Higher US yields, oil drag India bonds in muted trade",
+          "what_happened": "Indian government bonds weakened early Tuesday as rising US Treasury yields and crude oil prices pressured markets. Monday’s trading volume fell to a four-year low, with 118 billion rupees exchanged, CCIL data showed. Brent and 10-year US yields climbed, lifting the 2036 benchmark to 7.2843%. A state debt auction, possible extra spending and awaited borrowing calendars fueled supply worries; liquidity remained in deficit as overnight index swap rates rose.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/bonds/rbi-measures-on-debt-to-draw-foreign-money-lower-borrowing-costs-for-firms-report/articleshow/137104017.cms",
-          "source_published_at": "2026-12-28T09:00:23+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/bonds/higher-us-yields-oil-drag-india-bonds-in-muted-trade/articleshow/137128180.cms",
+          "source_published_at": "2026-12-29T05:06:07+00:00"
         },
         {
-          "headline": "Year-end lull, oil risks curb India bond moves",
-          "what_happened": "Indian government bonds traded on Monday as trading at year end slowed and oil prices stayed above $90. The 2036 bond yield fell to 7.2616%, while traders forecast a 7.22%-7.30% range for the week. Oil prices and a 3.3 trillion rupee liquidity deficit limited appetite, while inflation exceeded the central bank's tolerance limit. November retail inflation reached 6.",
+          "headline": "USA Rare Earth stock jumps: What's driving the rally?",
+          "what_happened": "USA Rare Earth shares surged 13% amid renewed US-China trade tensions and potential Chinese export restrictions, boosting investor interest despite weak earnings, production challenges and ongoing commercialisation risks.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/bonds/year-end-lull-oil-risks-curb-india-bond-moves/articleshow/137098667.cms",
-          "source_published_at": "2026-12-28T05:52:12+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/us-stocks/news/usa-rare-earth-stock-jumps-whats-driving-the-rally/slideshow/137128324.cms",
+          "source_published_at": "2026-12-29T05:00:45+00:00"
         },
         {
-          "headline": "IPO mobilisation hits record Rs 1.97 lakh cr in 2026; Rs 3.56 lakh cr in pipeline for 2027",
-          "what_happened": "India’s primary market set a new record in 2026, raising Rs 1.97 lakh crore through 138 IPOs. Jio Platforms and NSE accounted for Rs 52,782 crore, with domestic and foreign investors supporting activity. Fresh share issues and shareholder sales contributed roughly equal sums, while SME offerings drew interest. Average mainboard listing gains were 14.25 per cent, and a Rs 3.56 lakh crore pipeline points to further fundraising in 2027.",
+          "headline": "Olectra Greentech among 4 stocks showing RSI Trending Up. Do you own any?",
+          "what_happened": "Four Nifty500 stocks that gained over 4.5% on December 28 featured in StockEdge's RSI Trending Up scan, as their Relative Strength Index crossed above 50 from below.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Economic Times Markets",
-          "source_url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-mobilisation-hits-record-rs-1-97-lakh-cr-in-2026-rs-3-56-lakh-cr-in-pipeline-for-2027/articleshow/137098601.cms",
-          "source_published_at": "2026-12-28T05:47:35+00:00"
+          "source_url": "https://economictimes.indiatimes.com/markets/stocks/news/olectra-greentech-among-4-stocks-showing-rsi-trending-up-do-you-own-any/slideshow/137127965.cms",
+          "source_published_at": "2026-12-29T04:48:00+00:00"
         }
       ]
     },
@@ -161,76 +161,76 @@
       "category": "Technology & AI",
       "stories": [
         {
-          "headline": "The AI race to where?",
-          "what_happened": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […]",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "The Verge AI",
-          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-          "source_published_at": "2026-12-28T12:00:00+00:00"
-        },
-        {
-          "headline": "The Pixel Tag is almost the best Android tracker around",
-          "what_happened": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware: the Pixel Tag. Was […]",
+          "headline": "Anthropic removes Claude feature that silently scanned your devices",
+          "what_happened": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "The Verge",
-          "source_url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
-          "source_published_at": "2026-12-28T12:00:00+00:00"
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "source_published_at": "2026-12-29T11:11:29+00:00"
         },
         {
-          "headline": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
-          "what_happened": "Starting in January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager. Google Ads already has similar restrictions, but Google says there's no blanket ban on AI agents. The article Google will ban AI agents from accessing its ad manager platforms starting in January 2027 appeared first on The Decoder .",
+          "headline": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+          "what_happened": "OpenAI is telling employees to prioritize revenue over user growth as it targets an IPO in the first half of 2027, according to the Financial Times. President Greg Brockman is urging staff to use computing power more efficiently, while most investors are balking at the company's $1.25 trillion target valuation. Like rival Anthropic, OpenAI is under pressure to show how much more it can grow. The article OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO appeared first on The Decoder .",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "The Decoder",
-          "source_url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-          "source_published_at": "2026-12-28T11:45:23+00:00"
+          "source_url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+          "source_published_at": "2026-12-29T11:00:10+00:00"
         },
         {
-          "headline": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
-          "what_happened": "Today's AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could explain why AI hasn't yet upended the economy. For now, human teams have an edge thanks to what the researchers call \"mosaic intelligence.\" But once AI gets good enough at coordinating, company size, employment, and wages could all change abruptly. The article Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say appeared first on The Decoder .",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "The Decoder",
-          "source_url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
-          "source_published_at": "2026-12-28T11:11:06+00:00"
-        },
-        {
-          "headline": "Math Drama Is Officially the Sexiest Drama",
-          "what_happened": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
+          "headline": "Get Ready for AI in Your Brain",
+          "what_happened": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Wired AI",
-          "source_url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
-          "source_published_at": "2026-12-28T11:00:00+00:00"
+          "source_url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+          "source_published_at": "2026-12-29T11:00:00+00:00"
         },
         {
-          "headline": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
-          "what_happened": "AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences. An analysis of 1.4 million preprints found that the use of certain research practices on arXiv rose as much as 16-fold in 2026. The increase was especially pronounced in papers that showed signs of AI use. The article AI agents and AI-assisted peer reviews are standardizing statistical methods across science appeared first on The Decoder .",
+          "headline": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+          "what_happened": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, compared with 64 percent for fixed teams, and cost just over 40 percent less. Whether agent teams are worth using in the first place is still up for debate. The article AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest appeared first on The Decoder .",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "The Decoder",
-          "source_url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
-          "source_published_at": "2026-12-28T10:24:36+00:00"
+          "source_url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+          "source_published_at": "2026-12-29T10:16:13+00:00"
         },
         {
-          "headline": "The Most Dangerous People on the Internet in 2026",
-          "what_happened": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
+          "headline": "Amazon's Health AI points out potential security flaws in its own code",
+          "what_happened": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger. The article Amazon's Health AI points out potential security flaws in its own code appeared first on The Decoder .",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "The Decoder",
+          "source_url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+          "source_published_at": "2026-12-29T10:01:39+00:00"
+        },
+        {
+          "headline": "The Worst Hacks of 2026",
+          "what_happened": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Wired AI",
-          "source_url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
-          "source_published_at": "2026-12-28T10:00:00+00:00"
+          "source_url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+          "source_published_at": "2026-12-29T10:00:00+00:00"
         },
         {
-          "headline": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
-          "what_happened": "Donald Trump has warned that tighter US chip export controls could trigger World War III, according to Axios. He argues the bill would make a Chinese attack on Taiwan inevitable and push Beijing to build its own chip industry. Trump says he won't sign the Export Controls Modernization Act, but he hasn't announced a veto either. The bill could still become law by year's end. The article Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack appeared first on The Decoder .",
+          "headline": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+          "what_happened": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required. There's no preview for Android or Apple Watch apps, and you'll still need a Mac with Xcode to install your app. The article OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser appeared first on The Decoder .",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "The Decoder",
-          "source_url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
-          "source_published_at": "2026-12-28T09:00:37+00:00"
+          "source_url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+          "source_published_at": "2026-12-29T09:35:14+00:00"
+        },
+        {
+          "headline": "AI’s gift to workers in 2027 could be more security holes to patch",
+          "what_happened": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+          "source_published_at": "2026-12-28T22:30:28+00:00"
         }
       ]
     },
@@ -238,76 +238,76 @@
       "category": "Healthcare",
       "stories": [
         {
-          "headline": "Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic",
-          "what_happened": "“Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.”",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "STAT News",
-          "source_url": "https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/?utm_campaign=rss",
-          "source_published_at": "2026-12-28T09:30:00+00:00"
-        },
-        {
-          "headline": "Opinion: HIV prevention is being held back by American health policy",
-          "what_happened": "“HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.”",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "STAT News",
-          "source_url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss",
-          "source_published_at": "2026-12-28T09:30:00+00:00"
-        },
-        {
-          "headline": "California extending genetic privacy protections to life and disability insurance on Jan. 1",
-          "what_happened": "A California law going into effect on January 1 will make it the second state to close major gaps left by federal rules against genetic discrimination by insurers.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "STAT News",
-          "source_url": "https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/?utm_campaign=rss",
-          "source_published_at": "2026-12-28T09:30:00+00:00"
-        },
-        {
-          "headline": "STAT+: 3 major trends to watch in telehealth",
-          "what_happened": "3 major trends to watch in telehealth: insurance coverage policy, what's next after the drug-first marketing trend, and the role of AI.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "STAT News",
-          "source_url": "https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/?utm_campaign=rss",
-          "source_published_at": "2026-12-28T09:30:00+00:00"
-        },
-        {
-          "headline": "We wish we’d written that: STAT staffers share their favorite stories of 2026",
-          "what_happened": "STAT staffers are sharing their favorite stories of 2026 — that they wish they had written.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "STAT News",
-          "source_url": "https://www.statnews.com/2026/12/28/stat-staff-jealousy-list-2026/?utm_campaign=rss",
-          "source_published_at": "2026-12-28T09:30:00+00:00"
-        },
-        {
-          "headline": "Leisure-time exercise linked to lower risk of depression, anxiety and PTSD",
-          "what_happened": "The various health benefits of physical activity are widely known and well-documented. In addition to helping with weight management and improving the function of the heart, lungs, muscles and bones, exercise can improve people's mood and contribute to their mental health.",
+          "headline": "Cannabis-linked psychosis shows a distinct pattern of symptoms",
+          "what_happened": "The high that comes with cannabis has made it the most widely used illicit substance globally. An estimated 256 million people ages 15–64, or 4.8% of the global population in that age group, used cannabis in 2024. This widespread use also brings concerns about its effects on mental health. Cannabis-associated psychosis (CAP) is one such concern, since cannabis use is a well-established, dose-dependent risk factor for psychotic disorders.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-leisure-linked-depression-anxiety-ptsd.html",
-          "source_published_at": "2026-12-27T13:00:02+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-cannabis-linked-psychosis-distinct-pattern.html",
+          "source_published_at": "2026-12-29T11:20:02+00:00"
         },
         {
-          "headline": "Ebola death toll in DR Congo tops 7,000",
-          "what_happened": "The Ebola epidemic striking the Democratic Republic of Congo has killed more than 7,000 people out of nearly 14,000 confirmed cases, according to the latest data from local health authorities, reviewed by AFP on Saturday.",
+          "headline": "Can your body warn you before you start making more mistakes?",
+          "what_happened": "One of the digits from 1 to 8 is missing. Read the line once, cover it with your hand and try to name the missing digit.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-ebola-death-toll-dr-congo.html",
-          "source_published_at": "2026-12-26T20:54:49+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-body.html",
+          "source_published_at": "2026-12-29T10:40:01+00:00"
         },
         {
-          "headline": "Your biological age could change by years between breakfast and bedtime",
-          "what_happened": "Aging clocks that estimate a person's biological age based on what the chemical tags on DNA look like or which genes are active in the body mostly rely on samples to make those estimates. Throughout the day, our bodies undergo several biochemical changes as part of the processes that keep the system up and running. Some of those changes might leave traces in our blood. Researchers from Rice University in Houston, Texas, were curious whether these changes over 24 hours have any bearing on the results of blood-based biological age tests.",
+          "headline": "Opinion: We taught Americans to quit smoking. We can do the same for drugs",
+          "what_happened": "Access to drug prevention education often depends on where a young person goes to school.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss",
+          "source_published_at": "2026-12-29T09:30:00+00:00"
+        },
+        {
+          "headline": "STAT+: As health AI exploded in 2026, here’s how researchers met the moment with evidence",
+          "what_happened": "STAT asked experts about the most important research in clinical AI published in 2026. Here are the papers they nominated, and why.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/?utm_campaign=rss",
+          "source_published_at": "2026-12-29T09:30:00+00:00"
+        },
+        {
+          "headline": "3 questions about drug and addiction policy to watch",
+          "what_happened": "Overdoses are back to pre-pandemic levels. But addiction experts worry about treatment cuts and new trends in the drug supply.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/?utm_campaign=rss",
+          "source_published_at": "2026-12-29T09:30:00+00:00"
+        },
+        {
+          "headline": "Opinion: STAT+: Why I’m so hopeful about the future of dementia",
+          "what_happened": "“I think we’re getting closer to talking about dementia for what it is: a problem of the mind,” writes Jason Karlawish.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/29/dementia-experience-mind-theory-autonomy-holidays/?utm_campaign=rss",
+          "source_published_at": "2026-12-29T05:30:00+00:00"
+        },
+        {
+          "headline": "Burns, vision problems reported with popular LED face masks",
+          "what_happened": "Popular at-home face masks that use light to treat wrinkles and acne are under federal review after reports of burns and vision problems. The U.S. Food and Drug Administration (FDA) announced Dec. 22 that it is looking into injuries tied to two products: the Shark CryoGlow and the Shark CryoGlow Plus LED face masks.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Medical Xpress",
-          "source_url": "https://medicalxpress.com/news/2026-12-biological-age-years-breakfast-bedtime.html",
-          "source_published_at": "2026-12-26T20:20:01+00:00"
+          "source_url": "https://medicalxpress.com/news/2026-12-vision-problems-popular-masks.html",
+          "source_published_at": "2026-12-28T23:20:02+00:00"
+        },
+        {
+          "headline": "Organized prostate cancer testing cuts MRI and biopsy waits by more than half in Stockholm",
+          "what_happened": "Men in Stockholm's organized prostate cancer testing program received important follow-up examinations sooner when prostate cancer was suspected than men tested outside the program, according to a study from Karolinska Institutet.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Medical Xpress",
+          "source_url": "https://medicalxpress.com/news/2026-12-prostate-cancer-mri-biopsy-stockholm.html",
+          "source_published_at": "2026-12-28T21:00:03+00:00"
         }
       ]
     },
@@ -315,76 +315,76 @@
       "category": "Crypto Watch",
       "stories": [
         {
-          "headline": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
-          "what_happened": "Regulators finished most of the GENIUS Act rulebook and big banks lined up to issue coins, but stablecoin supply shrank over the year.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Decrypt",
-          "source_url": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
-          "source_published_at": "2026-12-28T12:01:03+00:00"
-        },
-        {
-          "headline": "Can crypto self-custody survive the next decade?",
-          "what_happened": "After a turbulent year for crypto self-custody, experts see a need for stronger hardware wallet security and less reliance on traditional recovery phrases.",
+          "headline": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
+          "what_happened": "Bitcoin rebounded 25% from its December low of $40,800, but investors continued to realize losses as previously purchased coins changed hands at lower prices.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Cointelegraph",
-          "source_url": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source_published_at": "2026-12-28T12:00:00+00:00"
+          "source_url": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_published_at": "2026-12-29T11:00:20+00:00"
         },
         {
-          "headline": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
-          "what_happened": "HMRC expects standard tokenized fund transfers to qualify for existing tax relief, provided ownership changes are reflected in official registers.",
+          "headline": "Crypto’s biggest market winners and losers of 2026",
+          "what_happened": "Buybacks and privacy propelled projects like Hyperliquid, Pump.fun, Zcash and Monero, while Bitcoin, XRP and the Trump-linked WLFI struggled throughout 2026.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Cointelegraph",
-          "source_url": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source_published_at": "2026-12-28T11:56:31+00:00"
+          "source_url": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_published_at": "2026-12-29T11:00:00+00:00"
         },
         {
-          "headline": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
-          "what_happened": "Nomura plans to continue expanding its digital asset business despite selling Laser Digital, which incurred trading losses in late 2025.",
+          "headline": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+          "what_happened": "Russia’s new crypto tax law requires intermediaries to withhold taxes from 2028, following legislation introducing progressive rates of 13% to 22%.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Cointelegraph",
-          "source_url": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source_published_at": "2026-12-28T11:39:47+00:00"
+          "source_url": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_published_at": "2026-12-29T10:35:56+00:00"
         },
         {
-          "headline": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
-          "what_happened": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.",
+          "headline": "Lido plans January governance vote for post-quantum staking transition",
+          "what_happened": "Lido’s proposed migration would require node operators to register quantum-resistant keys or risk losing about 73 days of staking rewards.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "Cointelegraph",
-          "source_url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source_published_at": "2026-12-28T10:36:35+00:00"
+          "source_url": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_published_at": "2026-12-29T09:42:18+00:00"
         },
         {
-          "headline": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
-          "what_happened": "The Binance-controlled South Korean exchange also resumed accepting sell orders and plans to restore buy orders in stages following a hacking threat.",
-          "why_it_matters": "See the original source for context.",
-          "what_to_watch": "Follow the source for further developments.",
-          "source_name": "Cointelegraph",
-          "source_url": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source_published_at": "2026-12-28T10:02:14+00:00"
-        },
-        {
-          "headline": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
-          "what_happened": "The FSC plans to form a public-private consultative body in January 2027 and begin work on an industry-wide roadmap and guidelines.",
+          "headline": "Artemis shuts down crypto business following acquisition by Token Terminal",
+          "what_happened": "Artemis co-founder Jon Ma said the company discontinued its crypto services, including Classic Terminal and Artemis Sheets Plugin.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "The Block",
-          "source_url": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
-          "source_published_at": "2026-12-28T09:51:23+00:00"
+          "source_url": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
+          "source_published_at": "2026-12-29T09:17:57+00:00"
         },
         {
-          "headline": "Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability",
-          "what_happened": "Nomura reportedly plans to continue its cryptocurrency business through collaboration with Marex after the sale of Laser Digital.",
+          "headline": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+          "what_happened": "CoinShares’ James Butterfill said the year’s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Cointelegraph",
+          "source_url": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_published_at": "2026-12-29T08:29:09+00:00"
+        },
+        {
+          "headline": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
+          "what_happened": "South Korea's Fair Trade Commission also announced plans to allow liquidity providers to reduce concentration in large crypto exchanges.",
           "why_it_matters": "See the original source for context.",
           "what_to_watch": "Follow the source for further developments.",
           "source_name": "The Block",
-          "source_url": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
-          "source_published_at": "2026-12-28T09:45:58+00:00"
+          "source_url": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
+          "source_published_at": "2026-12-29T08:12:31+00:00"
+        },
+        {
+          "headline": "Coinbase hacker began prepping 19 months before attack: BitOK",
+          "what_happened": "Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 in stablecoins.",
+          "why_it_matters": "See the original source for context.",
+          "what_to_watch": "Follow the source for further developments.",
+          "source_name": "Cointelegraph",
+          "source_url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_published_at": "2026-12-29T04:57:30+00:00"
         }
       ],
       "watchlist": [
